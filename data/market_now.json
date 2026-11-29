@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T14:18:53+00:00",
+  "generated_at": "2026-11-29T14:21:53+00:00",
   "open_postings": 563,
   "open_postings_before_merging": 648,
-  "classified_open_postings": 551,
+  "classified_open_postings": 557,
   "by_major_group": [
     {
       "code": "2",
@@ -17,17 +17,17 @@
     {
       "code": "3",
       "title": "Technicians and Associate Professionals",
-      "postings": 78
+      "postings": 80
     },
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 59
+      "postings": 57
     },
     {
       "code": "1",
       "title": "Managers",
-      "postings": 50
+      "postings": 54
     },
     {
       "code": "4",
@@ -37,7 +37,7 @@
     {
       "code": "9",
       "title": "Elementary Occupations",
-      "postings": 20
+      "postings": 22
     },
     {
       "code": "8",
@@ -53,23 +53,23 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 271
+      "postings": 272
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 132
+      "postings": 135
     },
     {
       "gradient": "Exposed: Gradient 3",
-      "postings": 58
+      "postings": 57
     },
     {
       "gradient": "Exposed: Gradient 2",
-      "postings": 54
+      "postings": 55
     },
     {
       "gradient": "Exposed: Gradient 1",
-      "postings": 28
+      "postings": 30
     },
     {
       "gradient": "Exposed: Gradient 4",
@@ -84,7 +84,7 @@
     {
       "isco_code": "2221",
       "title": "Nursing Professionals",
-      "postings": 32,
+      "postings": 31,
       "genai_exposure_2025": 0.25,
       "gradient_2025": "Not Exposed"
     },
@@ -98,7 +98,7 @@
     {
       "isco_code": "5223",
       "title": "Shop Sales Assistants",
-      "postings": 19,
+      "postings": 20,
       "genai_exposure_2025": 0.38,
       "gradient_2025": "Exposed: Gradient 1"
     },
@@ -112,16 +112,16 @@
     {
       "isco_code": "7233",
       "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
-      "postings": 15,
+      "postings": 14,
       "genai_exposure_2025": 0.17,
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "2512",
-      "title": "Software Developers",
+      "isco_code": "9112",
+      "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
       "postings": 11,
-      "genai_exposure_2025": 0.53,
-      "gradient_2025": "Exposed: Gradient 3"
+      "genai_exposure_2025": 0.12,
+      "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "5312",
@@ -145,6 +145,13 @@
       "gradient_2025": "Minimal Exposure"
     },
     {
+      "isco_code": "2512",
+      "title": "Software Developers",
+      "postings": 10,
+      "genai_exposure_2025": 0.53,
+      "gradient_2025": "Exposed: Gradient 3"
+    },
+    {
       "isco_code": "5321",
       "title": "Health Care Assistants",
       "postings": 10,
@@ -163,13 +170,6 @@
       "title": "Motor Vehicle Mechanics and Repairers",
       "postings": 9,
       "genai_exposure_2025": 0.18,
-      "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "9112",
-      "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
-      "postings": 9,
-      "genai_exposure_2025": 0.12,
       "gradient_2025": "Not Exposed"
     },
     {
