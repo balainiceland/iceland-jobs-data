@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T14:21:53+00:00",
+  "generated_at": "2026-11-30T17:03:41+00:00",
   "available": true,
   "official_quarter": "2026Q2",
   "official_total_vacancies": 3540,
-  "our_open_jobs": 563,
-  "coverage": 0.159,
-  "jobs_without_sector": 6,
+  "our_open_jobs": 582,
+  "coverage": 0.164,
+  "jobs_without_sector": 5,
   "sectors": [
     {
       "code": "1",
@@ -18,15 +18,15 @@
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 160,
-      "our_open_jobs": 55,
-      "coverage": 0.344
+      "our_open_jobs": 54,
+      "coverage": 0.338
     },
     {
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 680,
-      "our_open_jobs": 30,
-      "coverage": 0.044
+      "our_open_jobs": 28,
+      "coverage": 0.041
     },
     {
       "code": "5",
@@ -39,15 +39,15 @@
       "code": "6",
       "sector": "Information and communication",
       "official_vacancies": 80,
-      "our_open_jobs": 41,
-      "coverage": 0.512
+      "our_open_jobs": 40,
+      "coverage": 0.5
     },
     {
       "code": "7",
       "sector": "Finance and insurance",
       "official_vacancies": 20,
-      "our_open_jobs": 14,
-      "coverage": 0.7
+      "our_open_jobs": 15,
+      "coverage": 0.75
     },
     {
       "code": "8",
@@ -60,15 +60,15 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 740,
-      "our_open_jobs": 47,
-      "coverage": 0.064
+      "our_open_jobs": 48,
+      "coverage": 0.065
     },
     {
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 340,
-      "our_open_jobs": 233,
-      "coverage": 0.685
+      "our_open_jobs": 255,
+      "coverage": 0.75
     },
     {
       "code": "11",
@@ -81,9 +81,9 @@
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 44,
+      "days_observed": 45,
       "complete": false,
-      "avg_open_jobs": 559.5,
+      "avg_open_jobs": 560.0,
       "official_vacancies": null,
       "coverage": null
     }
