@@ -1,8 +1,8 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-02T00:00:41+00:00",
+ "lastUpdated": "2026-12-03T05:10:19+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "version": "2.0.0",
   "totalJobs": 657,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
@@ -61,7 +61,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4528,
@@ -80,7 +80,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4476,
@@ -99,7 +99,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4411,
@@ -118,7 +118,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4412,
@@ -137,7 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4409,
@@ -156,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4364,
@@ -175,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4373,
@@ -194,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4405,
@@ -213,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4321,
@@ -232,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4319,
@@ -251,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4259,
@@ -270,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4210,
@@ -327,7 +327,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4227,
@@ -345,7 +345,7 @@
    "applicationUrl": "https://alfred.is/starf/manufacturing-engineer-bionics-ossur",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-01"
   },
   {
@@ -383,7 +383,7 @@
    "applicationUrl": "https://alfred.is/starf/qc-analytical-shift-lead",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-01"
   },
   {
@@ -422,7 +422,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4050,
@@ -460,7 +460,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 3959,
@@ -516,7 +516,7 @@
    "applicationUrl": "https://alfred.is/starf/operations-manager-13",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-01"
   },
   {
@@ -801,7 +801,7 @@
    "applicationUrl": "https://alfred.is/starf/pos-customer-support",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-01"
   },
   {
@@ -821,7 +821,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 3686,
@@ -3063,7 +3063,7 @@
    "featured": false,
    "startup": true,
    "status": "filled",
-   "lastVerified": "2026-12-01"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 498,
@@ -9751,7 +9751,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 77,
@@ -9789,7 +9789,7 @@
    "featured": true,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 75,
@@ -9808,7 +9808,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 65,
@@ -9960,7 +9960,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 70,
@@ -9979,7 +9979,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 66,
@@ -10017,7 +10017,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 1361,
@@ -10340,7 +10340,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 55,
@@ -10435,7 +10435,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 38,
@@ -10549,7 +10549,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 14,
@@ -10587,7 +10587,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 4,
@@ -10606,7 +10606,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 9,
@@ -10625,7 +10625,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 12,
@@ -10644,7 +10644,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 13,
@@ -10701,7 +10701,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 8,
@@ -10739,7 +10739,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 1,
@@ -10758,7 +10758,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": 10,
