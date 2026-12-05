@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-04T06:02:42+00:00",
+  "generated_at": "2026-12-05T14:29:11+00:00",
   "available": true,
   "official_quarter": "2026Q2",
   "official_total_vacancies": 3540,
-  "our_open_jobs": 570,
-  "coverage": 0.161,
-  "jobs_without_sector": 9,
+  "our_open_jobs": 556,
+  "coverage": 0.157,
+  "jobs_without_sector": 8,
   "sectors": [
     {
       "code": "1",
       "sector": "Agriculture, forestry and fishing",
       "official_vacancies": 100,
-      "our_open_jobs": 6,
-      "coverage": 0.06
+      "our_open_jobs": 7,
+      "coverage": 0.07
     },
     {
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 160,
-      "our_open_jobs": 64,
-      "coverage": 0.4
+      "our_open_jobs": 67,
+      "coverage": 0.419
     },
     {
       "code": "4",
@@ -32,15 +32,15 @@
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 1010,
-      "our_open_jobs": 107,
-      "coverage": 0.106
+      "our_open_jobs": 102,
+      "coverage": 0.101
     },
     {
       "code": "6",
       "sector": "Information and communication",
       "official_vacancies": 80,
-      "our_open_jobs": 41,
-      "coverage": 0.512
+      "our_open_jobs": 32,
+      "coverage": 0.4
     },
     {
       "code": "7",
@@ -60,30 +60,30 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 740,
-      "our_open_jobs": 39,
-      "coverage": 0.053
+      "our_open_jobs": 40,
+      "coverage": 0.054
     },
     {
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 340,
-      "our_open_jobs": 240,
-      "coverage": 0.706
+      "our_open_jobs": 235,
+      "coverage": 0.691
     },
     {
       "code": "11",
       "sector": "Arts, recreation and other services",
       "official_vacancies": 400,
-      "our_open_jobs": 25,
-      "coverage": 0.062
+      "our_open_jobs": 26,
+      "coverage": 0.065
     }
   ],
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 49,
+      "days_observed": 50,
       "complete": false,
-      "avg_open_jobs": 560.1,
+      "avg_open_jobs": 561.0,
       "official_vacancies": null,
       "coverage": null
     }
