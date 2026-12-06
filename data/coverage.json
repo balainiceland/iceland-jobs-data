@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T14:29:11+00:00",
+  "generated_at": "2026-12-06T14:30:23+00:00",
   "available": true,
   "official_quarter": "2026Q2",
   "official_total_vacancies": 3540,
-  "our_open_jobs": 556,
-  "coverage": 0.157,
+  "our_open_jobs": 553,
+  "coverage": 0.156,
   "jobs_without_sector": 8,
   "sectors": [
     {
@@ -25,8 +25,8 @@
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 680,
-      "our_open_jobs": 28,
-      "coverage": 0.041
+      "our_open_jobs": 27,
+      "coverage": 0.04
     },
     {
       "code": "5",
@@ -46,8 +46,8 @@
       "code": "7",
       "sector": "Finance and insurance",
       "official_vacancies": 20,
-      "our_open_jobs": 10,
-      "coverage": 0.5
+      "our_open_jobs": 9,
+      "coverage": 0.45
     },
     {
       "code": "8",
@@ -67,8 +67,8 @@
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 340,
-      "our_open_jobs": 235,
-      "coverage": 0.691
+      "our_open_jobs": 234,
+      "coverage": 0.688
     },
     {
       "code": "11",
@@ -81,9 +81,9 @@
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 50,
+      "days_observed": 51,
       "complete": false,
-      "avg_open_jobs": 561.0,
+      "avg_open_jobs": 559.8,
       "official_vacancies": null,
       "coverage": null
     }

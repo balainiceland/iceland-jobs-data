@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T14:29:11+00:00",
+  "generated_at": "2026-12-06T14:30:23+00:00",
   "sources": [
     {
       "id": "alfred",
       "name": "Alfreð",
       "url": "https://alfred.is",
-      "postings": 1972,
-      "open": 551
+      "postings": 1976,
+      "open": 549
     },
     {
       "id": "tvinna",
@@ -44,7 +44,7 @@
       "open": 7
     }
   ],
-  "classified_share": 0.987,
+  "classified_share": 0.999,
   "duplicates_merged": 385,
   "methods": {
     "collected_by": "Startup Iceland jobs research database",
