@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-06T14:30:28+00:00",
+ "lastUpdated": "2026-12-07T17:10:30+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "version": "2.0.0",
-  "totalJobs": 663,
+  "totalJobs": 667,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -45,6 +45,82 @@
  },
  "jobs": [
   {
+   "id": 4795,
+   "company": "JBT Marel",
+   "companyLogo": null,
+   "title": "Mechanical Engineer",
+   "description": "JBT Marel is looking for a Mechanical Engineer to join our engineering team in Garðabær, Iceland, where advanced industrial food processing equipment is designed, built, and tested under one roof. This is a hands-on engineering role where your designs don’t stay on a screen, they become real machines on the shop floor.\n\nYou’ll be part of a collaborative team of around 10 engineers, working closely with production, testing, and suppliers. If you enjoy technical problem-solving, and taking ownership of your projects, this is an environment where you can grow and make a tangible impact.",
+   "category": "engineering",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Austurhraun 9, 210 Garðabær",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-07",
+   "applicationUrl": "https://alfred.is/starf/mechanical-engineer-7",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-07"
+  },
+  {
+   "id": 4787,
+   "company": "Alvotech hf",
+   "companyLogo": null,
+   "title": "Associate Scientist, DP Development",
+   "description": "About the Department/Company\n\nThe Drug Product Development team consists of dedicated scientists, whose goals and commitments are to develop drug product formulations, manufacturing processes and dosage form materials for biosimilar drugs. We offer an exciting and challenging working environment with a unique opportunity for personal- and scientific growth for both experienced and recently graduated scientists.\n\nScope and responsibility\n\n- Perform activities related to the selection, implementation, optimization and characterization of drug product primary packaging components of the finished dosage form and materials that are used during drug administration. This includes, but is not limited to:\n\n- Transport validation studies.\n\n- Formulation compatibility studies.\n\n- In-use stability studies.\n\n- Manufacturing process development studies for the finished dosage form.\n\n- Container closure system integrity/stability studies.\n\n- Work closely with the Formulation Development team to investigate and ensure compatibility of the container closure system with the drug product formulations.\n\n- Work closely with other packaging/device development and drug product manufacturing teams to ensure seamless integration of materials into medical devices/combination products and the drug product manufacturing process, respectively.\n\nQualifications\n\n- MSc/PhD in biotechnology, biochemistry, chemistry, chemical engineering, material science, pharmaceutical science, pharmacy or other related disciplines.\n\n- Experience in biopharmaceutical drug product development is desirable, including experience with the development of finished dosage forms/container closure systems/primary packaging or other related medical devices. Hands-on experience in working with proteins in a biochemical (wet) laboratory.\n\n- We are looking for flexible, open-minded and motivated scientists that are excited about biopharmaceutical development, can challenge their work by innovative and creative solutions, and share our values of team spirit and team efforts\n\nWhat we offer:\n\n- An inspiring challenge to work with great co-workers on ambitious projects that change people's lives.\n\n- The chance to be a part of a global and fast-growing company.\n\n- An international work culture that encourages diversity, collaboration and inclusion.\n\n- Positive, flexible, and innovative work environment.\n\n- Support for personal growth and internal career development.\n\n- Company social events and milestone celebrations.\n\n- Excellent in-house canteen and coffee house.\n\n- Exercise and wellbeing support for full-time employees.\n\n- On-site shower facility.\n\n- Transportation grant towards eco-friendly modes of travel for full-time employees.\n\n- Internet at home for full-time employees\n\nAbout Alvotech :\n\nAt Alvotech, we are building a global biotechnology company with a clear purpose: to expand access to high-quality, affordable biologic medicines for patients worldwide. Our people are central to that mission. Across our global teams, we bring together expertise in science, manufacturing, quality and commercial operations to shape the future of biosimilars.\n\nWe offer a dynamic, fast-moving environment where curiosity, initiative and ownership are encouraged. Rooted in Icelandic values and operating on a global stage, we value collaboration, diversity and integrity across everything we do. Our teams work on meaningful challenges, contribute directly to patient impact, and grow alongside the business.\n\nWhether you are at the start of your career or looking to take your next step, Alvotech offers the opportunity to do work that matters, in a company driven by purpose and scale.\n\nIf you do not see a role that matches your experience today, we still welcome general applications from individuals who share our ambition and want to help improve access to biologic medicines worldwide.",
+   "category": "science",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Sæmundargata 15-19 15R, 102 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-07",
+   "applicationUrl": "https://alfred.is/starf/associate-scientist-dp-development",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-07"
+  },
+  {
+   "id": 4781,
+   "company": "Embla Medical | Össur",
+   "companyLogo": null,
+   "title": "Starfsmaður á renniverkstæði - Vaktir",
+   "description": "Við óskum eftir að ráða öflugan starfsmann á renniverkstæði (CNC) Össurar sem er áhugasamur um að takast á við nýja hluti og með góða samskiptafærni. Viðkomandi þarf að geta hafið störf sem fyrst.\n\nUnnið er á vöktum og er vinnutíminn aðra vikuna frá 07.00-16.00 (mánudags til föstudags) og næstu viku frá 16.00-01.00 (mánudags til fimmtudags).",
+   "category": "production",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Grjótháls 5, 110 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-06",
+   "applicationUrl": "https://alfred.is/starf/starfsmadur-a-renniverkstdi-vaktir",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-07"
+  },
+  {
+   "id": 4782,
+   "company": "Embla Medical | Össur",
+   "companyLogo": null,
+   "title": "Starfsmaður á renniverkstæði - Dagvakt",
+   "description": "Við óskum eftir að ráða öflugan starfsmann á renniverkstæði (CNC) Össurar sem er áhugasamur um að takast á við nýja hluti og með góða samskiptafærni. Viðkomandi þarf að geta hafið störf sem fyrst.\n\nVinnutíminn er frá 07.00-15.00, alla virka daga.",
+   "category": "production",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Grjótháls 5, 110 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-06",
+   "applicationUrl": "https://alfred.is/starf/starfsmadur-a-renniverkstdi-dagvakt",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-07"
+  },
+  {
    "id": 4733,
    "company": "Alvotech hf",
    "companyLogo": null,
@@ -61,7 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4764,
@@ -80,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4697,
@@ -99,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4709,
@@ -118,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4704,
@@ -137,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4714,
@@ -156,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4622,
@@ -175,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4528,
@@ -194,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4476,
@@ -213,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4411,
@@ -232,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4412,
@@ -250,7 +326,7 @@
    "applicationUrl": "https://alfred.is/starf/mannaudsradgjafi-38",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-06"
   },
   {
@@ -270,7 +346,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4364,
@@ -289,7 +365,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4373,
@@ -308,7 +384,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4405,
@@ -327,7 +403,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4321,
@@ -346,7 +422,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4319,
@@ -365,7 +441,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4259,
@@ -384,7 +460,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4210,
@@ -441,7 +517,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4227,
@@ -935,7 +1011,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 3686,
@@ -9865,7 +9941,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 77,
@@ -9903,7 +9979,7 @@
    "featured": true,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 75,
@@ -9922,7 +9998,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 65,
@@ -10074,7 +10150,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 70,
@@ -10093,7 +10169,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 66,
@@ -10131,7 +10207,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 1361,
@@ -10454,7 +10530,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 55,
@@ -10549,7 +10625,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 38,
@@ -10644,7 +10720,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 2,
@@ -10663,7 +10739,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 14,
@@ -10701,7 +10777,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 4,
@@ -10720,7 +10796,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 9,
@@ -10739,7 +10815,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 12,
@@ -10758,7 +10834,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 13,
@@ -10815,7 +10891,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 8,
@@ -10834,7 +10910,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 6,
@@ -10853,7 +10929,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 1,
@@ -10872,7 +10948,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-06"
+   "lastVerified": "2026-12-07"
   },
   {
    "id": 10,

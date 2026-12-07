@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T14:30:23+00:00",
+  "generated_at": "2026-12-07T17:10:25+00:00",
   "available": true,
   "official_quarter": "2026Q2",
   "official_total_vacancies": 3540,
-  "our_open_jobs": 553,
-  "coverage": 0.156,
-  "jobs_without_sector": 8,
+  "our_open_jobs": 535,
+  "coverage": 0.151,
+  "jobs_without_sector": 9,
   "sectors": [
     {
       "code": "1",
@@ -18,22 +18,22 @@
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 160,
-      "our_open_jobs": 67,
-      "coverage": 0.419
+      "our_open_jobs": 65,
+      "coverage": 0.406
     },
     {
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 680,
-      "our_open_jobs": 27,
-      "coverage": 0.04
+      "our_open_jobs": 25,
+      "coverage": 0.037
     },
     {
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 1010,
-      "our_open_jobs": 102,
-      "coverage": 0.101
+      "our_open_jobs": 93,
+      "coverage": 0.092
     },
     {
       "code": "6",
@@ -46,44 +46,44 @@
       "code": "7",
       "sector": "Finance and insurance",
       "official_vacancies": 20,
-      "our_open_jobs": 9,
-      "coverage": 0.45
+      "our_open_jobs": 8,
+      "coverage": 0.4
     },
     {
       "code": "8",
       "sector": "Real estate",
       "official_vacancies": 10,
-      "our_open_jobs": 1,
-      "coverage": 0.1
+      "our_open_jobs": 0,
+      "coverage": 0.0
     },
     {
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 740,
-      "our_open_jobs": 40,
-      "coverage": 0.054
+      "our_open_jobs": 35,
+      "coverage": 0.047
     },
     {
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 340,
-      "our_open_jobs": 234,
-      "coverage": 0.688
+      "our_open_jobs": 237,
+      "coverage": 0.697
     },
     {
       "code": "11",
       "sector": "Arts, recreation and other services",
       "official_vacancies": 400,
-      "our_open_jobs": 26,
-      "coverage": 0.065
+      "our_open_jobs": 24,
+      "coverage": 0.06
     }
   ],
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 51,
+      "days_observed": 52,
       "complete": false,
-      "avg_open_jobs": 559.8,
+      "avg_open_jobs": 559.3,
       "official_vacancies": null,
       "coverage": null
     }
