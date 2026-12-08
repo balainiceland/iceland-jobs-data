@@ -1,8 +1,8 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-07T17:10:30+00:00",
+ "lastUpdated": "2026-12-08T16:50:53+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "version": "2.0.0",
   "totalJobs": 667,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
@@ -61,7 +61,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4787,
@@ -71,7 +71,7 @@
    "description": "About the Department/Company\n\nThe Drug Product Development team consists of dedicated scientists, whose goals and commitments are to develop drug product formulations, manufacturing processes and dosage form materials for biosimilar drugs. We offer an exciting and challenging working environment with a unique opportunity for personal- and scientific growth for both experienced and recently graduated scientists.\n\nScope and responsibility\n\n- Perform activities related to the selection, implementation, optimization and characterization of drug product primary packaging components of the finished dosage form and materials that are used during drug administration. This includes, but is not limited to:\n\n- Transport validation studies.\n\n- Formulation compatibility studies.\n\n- In-use stability studies.\n\n- Manufacturing process development studies for the finished dosage form.\n\n- Container closure system integrity/stability studies.\n\n- Work closely with the Formulation Development team to investigate and ensure compatibility of the container closure system with the drug product formulations.\n\n- Work closely with other packaging/device development and drug product manufacturing teams to ensure seamless integration of materials into medical devices/combination products and the drug product manufacturing process, respectively.\n\nQualifications\n\n- MSc/PhD in biotechnology, biochemistry, chemistry, chemical engineering, material science, pharmaceutical science, pharmacy or other related disciplines.\n\n- Experience in biopharmaceutical drug product development is desirable, including experience with the development of finished dosage forms/container closure systems/primary packaging or other related medical devices. Hands-on experience in working with proteins in a biochemical (wet) laboratory.\n\n- We are looking for flexible, open-minded and motivated scientists that are excited about biopharmaceutical development, can challenge their work by innovative and creative solutions, and share our values of team spirit and team efforts\n\nWhat we offer:\n\n- An inspiring challenge to work with great co-workers on ambitious projects that change people's lives.\n\n- The chance to be a part of a global and fast-growing company.\n\n- An international work culture that encourages diversity, collaboration and inclusion.\n\n- Positive, flexible, and innovative work environment.\n\n- Support for personal growth and internal career development.\n\n- Company social events and milestone celebrations.\n\n- Excellent in-house canteen and coffee house.\n\n- Exercise and wellbeing support for full-time employees.\n\n- On-site shower facility.\n\n- Transportation grant towards eco-friendly modes of travel for full-time employees.\n\n- Internet at home for full-time employees\n\nAbout Alvotech :\n\nAt Alvotech, we are building a global biotechnology company with a clear purpose: to expand access to high-quality, affordable biologic medicines for patients worldwide. Our people are central to that mission. Across our global teams, we bring together expertise in science, manufacturing, quality and commercial operations to shape the future of biosimilars.\n\nWe offer a dynamic, fast-moving environment where curiosity, initiative and ownership are encouraged. Rooted in Icelandic values and operating on a global stage, we value collaboration, diversity and integrity across everything we do. Our teams work on meaningful challenges, contribute directly to patient impact, and grow alongside the business.\n\nWhether you are at the start of your career or looking to take your next step, Alvotech offers the opportunity to do work that matters, in a company driven by purpose and scale.\n\nIf you do not see a role that matches your experience today, we still welcome general applications from individuals who share our ambition and want to help improve access to biologic medicines worldwide.",
    "category": "science",
    "type": "full-time",
-   "experienceLevel": "mid",
+   "experienceLevel": "entry",
    "location": "Sæmundargata 15-19 15R, 102 Reykjavík",
    "remote": "onsite",
    "salary": null,
@@ -80,26 +80,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
-  },
-  {
-   "id": 4781,
-   "company": "Embla Medical | Össur",
-   "companyLogo": null,
-   "title": "Starfsmaður á renniverkstæði - Vaktir",
-   "description": "Við óskum eftir að ráða öflugan starfsmann á renniverkstæði (CNC) Össurar sem er áhugasamur um að takast á við nýja hluti og með góða samskiptafærni. Viðkomandi þarf að geta hafið störf sem fyrst.\n\nUnnið er á vöktum og er vinnutíminn aðra vikuna frá 07.00-16.00 (mánudags til föstudags) og næstu viku frá 16.00-01.00 (mánudags til fimmtudags).",
-   "category": "production",
-   "type": "full-time",
-   "experienceLevel": "mid",
-   "location": "Grjótháls 5, 110 Reykjavík",
-   "remote": "onsite",
-   "salary": null,
-   "postedDate": "2026-12-06",
-   "applicationUrl": "https://alfred.is/starf/starfsmadur-a-renniverkstdi-vaktir",
-   "featured": false,
-   "startup": true,
-   "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4782,
@@ -118,7 +99,26 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
+  },
+  {
+   "id": 4781,
+   "company": "Embla Medical | Össur",
+   "companyLogo": null,
+   "title": "Starfsmaður á renniverkstæði - Vaktir",
+   "description": "Við óskum eftir að ráða öflugan starfsmann á renniverkstæði (CNC) Össurar sem er áhugasamur um að takast á við nýja hluti og með góða samskiptafærni. Viðkomandi þarf að geta hafið störf sem fyrst.\n\nUnnið er á vöktum og er vinnutíminn aðra vikuna frá 07.00-16.00 (mánudags til föstudags) og næstu viku frá 16.00-01.00 (mánudags til fimmtudags).",
+   "category": "production",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Grjótháls 5, 110 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-06",
+   "applicationUrl": "https://alfred.is/starf/starfsmadur-a-renniverkstdi-vaktir",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4733,
@@ -137,15 +137,15 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4764,
    "company": "Alvotech hf",
    "companyLogo": null,
-   "title": "Facilities Engineer",
-   "description": "Viðhaldsmaður á Fasteignasviði\n\nAlvotech leitar að öflugum og lausnamiðuðum viðhaldsmanni til starfa á fasteignasviði fyrirtækisins.\n\nÍ starfinu felst daglegt viðhald og umsjón fasteigna Alvotech, þar á meðal almenn smíðavinna, viðgerðir, uppsetningar, breytingar á húsnæði og önnur tilfallandi verkefni tengd rekstri fasteigna.\n\nLeitað er að einstaklingi með sterkan faglegan grunn í smíðum, sjálfstæð vinnubrögð og ríka þjónustulund.\n\nHæfniskröfur\n\n- Sveinspróf í húsasmíði eða sambærileg iðnmenntun.\n\n- Meistararéttindi eru kostur.\n\n- Reynsla af viðhaldi, rekstri og umsjón fasteigna.\n\n- Góð tölvukunnátta og reynsla af notkun stafrænna verk- og viðhaldskerfa.\n\n- Skipulögð og fagleg vinnubrögð með ríka þjónustulund.\n\n- Góð samskipta- og samstarfshæfni.\n\n- Hæfni til að vinna sjálfstætt sem og í teymi.\n\n- Góð enskukunnátta, bæði í ræðu og riti.\n\n(English)\n\nFacilities Engineer, Facilities Department\n\nAlvotech is seeking a proactive and solution-oriented Facilities Engineer to join the company's Facilities Department. We are looking for an individual with a strong technical background in construction or a related field, who can work independently and is committed to delivering excellent service.\n\nScope and Responsibilities:\n\nThe role involves the day-to-day maintenance and operation of Alvotech's facilities, including\n\n- General carpentry work\n\n- Repairs\n\n- Installations\n\n- Facility modifications\n\n- Other tasks related to the maintenance and upkeep of company properties\n\nJob requirements:\n\n- Certification in carpentry or a comparable vocational qualification.\n\n- Master certification is considered an advantage.\n\n- Experience in facility maintenance, operations, and property management.\n\n- Good computer skills and experience using digital work order and maintenance management systems.\n\n- Organized and professional work methods with a strong customer-service mindset.\n\n- Strong communication and collaboration skills.\n\n- Ability to work both independently and as part of a team.\n\n- Good English skills, both written and spoken.\n\nWhat we offer:\n\n- An inspiring challenge to work with great co-workers on ambitious projects that change people's lives.\n\n- The chance to be a part of a global and fast-growing company.\n\n- An international work culture that encourages diversity, collaboration and inclusion.\n\n- Positive, flexible, and innovative work environment.\n\n- Support for personal growth and internal career development.\n\n- Company social events and milestone celebrations.\n\n- Excellent in-house canteen and coffee house.\n\n- Exercise and wellbeing support for full-time employees.\n\n- On-site shower facility.\n\n- Transportation grant towards eco-friendly modes of travel for full-time employees.\n\n- Internet at home for full-time employees.\n\nAbout Us\n\nAt Alvotech, we are building a global biotechnology company with a clear purpose: to expand access to high-quality, affordable biologic medicines for patients worldwide. Our people are central to that mission. Across our global teams, we bring together expertise in science, manufacturing, quality and commercial operations to shape the future of biosimilars.\n\nWe offer a dynamic, fast-moving environment where curiosity, initiative and ownership are encouraged. Rooted in Icelandic values and operating on a global stage, we value collaboration, diversity and integrity across everything we do. Our teams work on meaningful challenges, contribute directly to patient impact, and grow alongside the business.\n\nWhether you are at the start of your career or looking to take your next step, Alvotech offers the opportunity to do work that matters, in a company driven by purpose and scale.\n\nIf you do not see a role that matches your experience today, we still welcome general applications from individuals who share our ambition and want to help improve access to biologic medicines worldwide.",
-   "category": "engineering",
+   "title": "Facilities Carpenter / Viðhaldsmaður á Fasteignasviði",
+   "description": "Viðhaldsmaður á Fasteignasviði\n\nAlvotech leitar að öflugum og lausnamiðuðum viðhaldsmanni til starfa á fasteignasviði fyrirtækisins.\n\nÍ starfinu felst daglegt viðhald og umsjón fasteigna Alvotech, þar á meðal almenn smíðavinna, viðgerðir, uppsetningar, breytingar á húsnæði og önnur tilfallandi verkefni tengd rekstri fasteigna.\n\nLeitað er að einstaklingi með sterkan faglegan grunn í smíðum, sjálfstæð vinnubrögð og ríka þjónustulund.\n\nHæfniskröfur\n\n- Sveinspróf í húsasmíði eða sambærileg iðnmenntun.\n\n- Meistararéttindi eru kostur.\n\n- Reynsla af viðhaldi, rekstri og umsjón fasteigna.\n\n- Góð tölvukunnátta og reynsla af notkun stafrænna verk- og viðhaldskerfa.\n\n- Skipulögð og fagleg vinnubrögð með ríka þjónustulund.\n\n- Góð samskipta- og samstarfshæfni.\n\n- Hæfni til að vinna sjálfstætt sem og í teymi.\n\n- Góð enskukunnátta, bæði í ræðu og riti.\n\n(English)\n\nFacilities Carpenter\n\nAlvotech is seeking a proactive and solution-oriented Facilities Engineer to join the company's Facilities Department. We are looking for an individual with a strong technical background in construction or a related field, who can work independently and is committed to delivering excellent service.\n\nScope and Responsibilities:\n\nThe role involves the day-to-day maintenance and operation of Alvotech's facilities, including\n\n- General carpentry work\n\n- Repairs\n\n- Installations\n\n- Facility modifications\n\n- Other tasks related to the maintenance and upkeep of company properties\n\nJob requirements:\n\n- Certification in carpentry or a comparable vocational qualification.\n\n- Master certification is considered an advantage.\n\n- Experience in facility maintenance, operations, and property management.\n\n- Good computer skills and experience using digital work order and maintenance management systems.\n\n- Organized and professional work methods with a strong customer-service mindset.\n\n- Strong communication and collaboration skills.\n\n- Ability to work both independently and as part of a team.\n\n- Good English skills, both written and spoken.\n\nWhat we offer:\n\n- An inspiring challenge to work with great co-workers on ambitious projects that change people's lives.\n\n- The chance to be a part of a global and fast-growing company.\n\n- An international work culture that encourages diversity, collaboration and inclusion.\n\n- Positive, flexible, and innovative work environment.\n\n- Support for personal growth and internal career development.\n\n- Company social events and milestone celebrations.\n\n- Excellent in-house canteen and coffee house.\n\n- Exercise and wellbeing support for full-time employees.\n\n- On-site shower facility.\n\n- Transportation grant towards eco-friendly modes of travel for full-time employees.\n\n- Internet at home for full-time employees.\n\nAbout Us\n\nAt Alvotech, we are building a global biotechnology company with a clear purpose: to expand access to high-quality, affordable biologic medicines for patients worldwide. Our people are central to that mission. Across our global teams, we bring together expertise in science, manufacturing, quality and commercial operations to shape the future of biosimilars.\n\nWe offer a dynamic, fast-moving environment where curiosity, initiative and ownership are encouraged. Rooted in Icelandic values and operating on a global stage, we value collaboration, diversity and integrity across everything we do. Our teams work on meaningful challenges, contribute directly to patient impact, and grow alongside the business.\n\nWhether you are at the start of your career or looking to take your next step, Alvotech offers the opportunity to do work that matters, in a company driven by purpose and scale.\n\nIf you do not see a role that matches your experience today, we still welcome general applications from individuals who share our ambition and want to help improve access to biologic medicines worldwide.",
+   "category": "production",
    "type": "full-time",
    "experienceLevel": "mid",
    "location": "Sæmundargata 15-19 15R, 101 Reykjavík",
@@ -156,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4697,
@@ -175,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4709,
@@ -194,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4704,
@@ -213,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4714,
@@ -232,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4622,
@@ -251,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4528,
@@ -270,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4476,
@@ -288,7 +288,7 @@
    "applicationUrl": "https://alfred.is/starf/machine-designer-4",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-07"
   },
   {
@@ -308,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4412,
@@ -346,7 +346,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4364,
@@ -364,7 +364,7 @@
    "applicationUrl": "https://alfred.is/starf/qa-senior-specialist-quality-events-product-quality",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-07"
   },
   {
@@ -384,7 +384,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4405,
@@ -402,7 +402,7 @@
    "applicationUrl": "https://alfred.is/starf/qa-on-the-floor-specialist-5",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-07"
   },
   {
@@ -422,7 +422,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4319,
@@ -441,7 +441,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4259,
@@ -460,7 +460,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4210,
@@ -516,7 +516,7 @@
    "applicationUrl": "https://alfred.is/starf/mechanical-subject-matter-expert",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-07"
   },
   {
@@ -1011,7 +1011,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 3686,
@@ -9941,7 +9941,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 77,
@@ -9979,7 +9979,7 @@
    "featured": true,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 75,
@@ -9998,7 +9998,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 65,
@@ -10150,7 +10150,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 70,
@@ -10169,7 +10169,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 66,
@@ -10207,7 +10207,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 1361,
@@ -10530,7 +10530,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 55,
@@ -10625,7 +10625,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 38,
@@ -10720,7 +10720,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 2,
@@ -10739,7 +10739,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 14,
@@ -10777,7 +10777,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 4,
@@ -10796,7 +10796,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 9,
@@ -10815,7 +10815,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 12,
@@ -10834,7 +10834,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 13,
@@ -10891,7 +10891,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 8,
@@ -10910,7 +10910,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 6,
@@ -10929,7 +10929,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 1,
@@ -10948,7 +10948,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-07"
+   "lastVerified": "2026-12-08"
   },
   {
    "id": 10,
