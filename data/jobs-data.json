@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-08T16:50:53+00:00",
+ "lastUpdated": "2026-12-09T19:04:48+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "version": "2.0.0",
-  "totalJobs": 667,
+  "totalJobs": 669,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -45,6 +45,44 @@
  },
  "jobs": [
   {
+   "id": 4869,
+   "company": "atNorth",
+   "companyLogo": null,
+   "title": "Sérfræðingur í stjórn- og eftirlitskerfum / Control SME",
+   "description": "Viltu vera í lykilhlutverki í að þróa og efla eftirlits- og stýrikerfi hjá atNorth á Akureyri?\n\nVið leitum að öflugum sérfræðingi sem hefur mikinn áhuga á skipulagningu og stýringu verkefna, nær að vinna vel með ólíkum hópum og fá fólk með sér, en setur jafnframt skýrar kröfur um gæði og framkvæmd.\n\nÍ þessu hlutverki verður þú lykilaðili í að tryggja áreiðanlegan rekstur og stöðuga þróun stjórn- og eftirlitskerfa gagnaversins, með ábyrgð á uppsetningu, viðhaldi og hagræðingu tæknilausna sem styðja við öruggan og samfelldan rekstur innviða.\n\nUm starfið\n\nÍ kröfuhörðu umhverfi gagnavera, þar sem kröfur um rekstraröryggi, stöðugleika og áreiðanleika eru í fyrirrúmi, gegnir sérfræðingur í stjórn- og eftirlitskerfum mikilvægu hlutverki. Starfið felur í sér umsjón með stjórn-, eftirlits- og mælikerfum starfseminnar, þar á meðal PLC-, SCADA- og BMS-kerfum, auk þess að tryggja öruggan og samfelldan rekstur þeirra.\n\nSérfræðingurinn ber ábyrgð á uppsetningu, viðhaldi, bilanagreiningu og þróun kerfanna, ásamt því að leiða tæknilegar umbætur og styðja við rekstur og viðskiptavini með faglegri þjónustu og lausnamiðaðri nálgun.\n\nLögð er áhersla á að öryggi og gæði séu órjúfanlegur hluti af daglegri framkvæmd, með skipulögðum og öguðum vinnubrögðum.\n\nHefur þú áhuga?\n\nEf þú hefur áhuga á tækni, stjórn- og eftirlitskerfum og vilt taka þátt í að tryggja öruggan og áreiðanlegan rekstur gagnavera, þá viljum við heyra frá þér.",
+   "category": "engineering",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Rangárvellir 150130, 603 Akureyri",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-09",
+   "applicationUrl": "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-09"
+  },
+  {
+   "id": 4866,
+   "company": "atNorth",
+   "companyLogo": null,
+   "title": "Verkefnastjóri framkvæmda",
+   "description": "Viltu taka þátt í uppbyggingu og þróun gagnavera atNorth á Akureyri?\n\natNorth leitar að skipulögðum og drífandi verkefnastjóra til að taka þátt í fjölbreyttum framkvæmdum og uppbyggingu tæknilegra innviða gagnavera fyrirtækisins.\n\nStarfið felur í sér þátttöku í undirbúningi, skipulagningu og eftirfylgni framkvæmda í nánu samstarfi við reynda verkefnastjóra, sérfræðinga, verktaka og önnur teymi innan atNorth.\n\nUm er að ræða spennandi tækifæri fyrir einstakling með tæknilegan bakgrunn sem vill öðlast reynslu og þróast í verkefnastjórnun innan ört vaxandi atvinnugreinar.",
+   "category": "operations",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Rangárvellir 150130, 603 Akureyri",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-09",
+   "applicationUrl": "https://alfred.is/starf/verkefnastjori-framkvmda",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-09"
+  },
+  {
    "id": 4795,
    "company": "JBT Marel",
    "companyLogo": null,
@@ -61,7 +99,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4787,
@@ -80,7 +118,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4782,
@@ -99,7 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4781,
@@ -118,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4733,
@@ -137,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4764,
@@ -156,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4697,
@@ -175,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4709,
@@ -194,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4704,
@@ -213,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4714,
@@ -232,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4622,
@@ -251,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4528,
@@ -270,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4476,
@@ -308,7 +346,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4412,
@@ -345,7 +383,7 @@
    "applicationUrl": "https://alfred.is/starf/innovation-transformation-specialist-ossur",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-08"
   },
   {
@@ -383,7 +421,7 @@
    "applicationUrl": "https://alfred.is/starf/principal-accountant-1",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-08"
   },
   {
@@ -422,7 +460,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4319,
@@ -441,7 +479,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4259,
@@ -459,7 +497,7 @@
    "applicationUrl": "https://alfred.is/starf/atlassian-platform-specialist",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-08"
   },
   {
@@ -1011,7 +1049,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 3686,
@@ -9941,7 +9979,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 77,
@@ -9979,7 +10017,7 @@
    "featured": true,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 75,
@@ -9998,7 +10036,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 65,
@@ -10150,7 +10188,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 70,
@@ -10169,7 +10207,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 66,
@@ -10207,7 +10245,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 1361,
@@ -10530,7 +10568,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 55,
@@ -10625,7 +10663,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 38,
@@ -10720,7 +10758,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 2,
@@ -10739,7 +10777,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 14,
@@ -10777,7 +10815,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 4,
@@ -10796,7 +10834,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 9,
@@ -10815,7 +10853,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 12,
@@ -10834,7 +10872,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 13,
@@ -10891,7 +10929,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 8,
@@ -10910,7 +10948,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 6,
@@ -10929,7 +10967,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 1,
@@ -10948,7 +10986,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-08"
+   "lastVerified": "2026-12-09"
   },
   {
    "id": 10,
