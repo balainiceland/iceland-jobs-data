@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T19:04:39+00:00",
+  "generated_at": "2026-12-10T21:00:10+00:00",
   "available": true,
   "official_quarter": "2026Q2",
   "official_total_vacancies": 3540,
-  "our_open_jobs": 539,
-  "coverage": 0.152,
-  "jobs_without_sector": 9,
+  "our_open_jobs": 546,
+  "coverage": 0.154,
+  "jobs_without_sector": 11,
   "sectors": [
     {
       "code": "1",
@@ -18,22 +18,22 @@
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 160,
-      "our_open_jobs": 59,
-      "coverage": 0.369
+      "our_open_jobs": 62,
+      "coverage": 0.388
     },
     {
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 680,
-      "our_open_jobs": 29,
-      "coverage": 0.043
+      "our_open_jobs": 30,
+      "coverage": 0.044
     },
     {
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 1010,
-      "our_open_jobs": 102,
-      "coverage": 0.101
+      "our_open_jobs": 104,
+      "coverage": 0.103
     },
     {
       "code": "6",
@@ -60,8 +60,8 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 740,
-      "our_open_jobs": 34,
-      "coverage": 0.046
+      "our_open_jobs": 32,
+      "coverage": 0.043
     },
     {
       "code": "10",
@@ -74,16 +74,16 @@
       "code": "11",
       "sector": "Arts, recreation and other services",
       "official_vacancies": 400,
-      "our_open_jobs": 28,
-      "coverage": 0.07
+      "our_open_jobs": 29,
+      "coverage": 0.072
     }
   ],
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 54,
+      "days_observed": 55,
       "complete": false,
-      "avg_open_jobs": 558.1,
+      "avg_open_jobs": 557.9,
       "official_vacancies": null,
       "coverage": null
     }

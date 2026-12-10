@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-09T19:04:48+00:00",
+ "lastUpdated": "2026-12-10T21:00:17+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "version": "2.0.0",
-  "totalJobs": 669,
+  "totalJobs": 670,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -45,23 +45,23 @@
  },
  "jobs": [
   {
-   "id": 4869,
-   "company": "atNorth",
+   "id": 4909,
+   "company": "Alvotech hf",
    "companyLogo": null,
-   "title": "Sérfræðingur í stjórn- og eftirlitskerfum / Control SME",
-   "description": "Viltu vera í lykilhlutverki í að þróa og efla eftirlits- og stýrikerfi hjá atNorth á Akureyri?\n\nVið leitum að öflugum sérfræðingi sem hefur mikinn áhuga á skipulagningu og stýringu verkefna, nær að vinna vel með ólíkum hópum og fá fólk með sér, en setur jafnframt skýrar kröfur um gæði og framkvæmd.\n\nÍ þessu hlutverki verður þú lykilaðili í að tryggja áreiðanlegan rekstur og stöðuga þróun stjórn- og eftirlitskerfa gagnaversins, með ábyrgð á uppsetningu, viðhaldi og hagræðingu tæknilausna sem styðja við öruggan og samfelldan rekstur innviða.\n\nUm starfið\n\nÍ kröfuhörðu umhverfi gagnavera, þar sem kröfur um rekstraröryggi, stöðugleika og áreiðanleika eru í fyrirrúmi, gegnir sérfræðingur í stjórn- og eftirlitskerfum mikilvægu hlutverki. Starfið felur í sér umsjón með stjórn-, eftirlits- og mælikerfum starfseminnar, þar á meðal PLC-, SCADA- og BMS-kerfum, auk þess að tryggja öruggan og samfelldan rekstur þeirra.\n\nSérfræðingurinn ber ábyrgð á uppsetningu, viðhaldi, bilanagreiningu og þróun kerfanna, ásamt því að leiða tæknilegar umbætur og styðja við rekstur og viðskiptavini með faglegri þjónustu og lausnamiðaðri nálgun.\n\nLögð er áhersla á að öryggi og gæði séu órjúfanlegur hluti af daglegri framkvæmd, með skipulögðum og öguðum vinnubrögðum.\n\nHefur þú áhuga?\n\nEf þú hefur áhuga á tækni, stjórn- og eftirlitskerfum og vilt taka þátt í að tryggja öruggan og áreiðanlegan rekstur gagnavera, þá viljum við heyra frá þér.",
-   "category": "engineering",
+   "title": "Quality Control Bioassay Scientist",
+   "description": "Job Description\n\nKey responsibilities and minimum requirements according to the role:\n\nSpecifics of the role:\n\nIn collaboration with the QC Potency Team Leader and the QC Potency Team ensure that the requirements of the QC Potency testing activities are achieved in a safe and GMP/regulatory compliant manner.\n\n-\nPrimarily perform routine cell culturing, propagation, maintenance, and monitoring of suspension and adherent cell lines used in QC potency team.\n\n-\nEstablish, qualify, maintain, and manage Master Cell Banks (MCB), Working Cell Banks (WCB), and assay-specific cell banks. This includes executing thawing, expansion, cryopreservation, and recovery activities according to approved procedures.\n\n-\nMonitor and maintain accurate cell culture inventory and storage along with appropriate records.\n\n-\nMonitor and trend cell culture performance parameters and identify abnormalities requiring investigation.\n\n-\nPrepare and maintain cell culture media, supplements, growth factors, buffers, and assay reagents. Perform regular aliquoting of reagents as per approved procedures.\n\n-\nPerform inventory management and expiry tracking for cell culture reagents and proactively plan its preparation to ensure continuous supply.\n\n-\nResponsible for executing routine QC tests for potency methods using established protocols.\n\n-\nPerforms analytical data collection and interpretation, ensuring accurate and thorough documentation of experimental results in accordance with established protocols for potency tests.\n\n-\nSupports technology transfer initiatives and validation testing by collaborating with cross-functional teams and following established protocols\n\n-\nRequires proficiency in operating pipettes and other laboratory equipment to support experimental procedures.\n\n-\nResponsible for providing technical instruction and support to other analysts in potency team, facilitating knowledge transfer and skill development.\n\n-\nAdheres to Good Documentation Practices (GDP) by ensuring accurate, legible, and timely recording of data and observations in compliance with quality standards.\n\n-\nPerforming activities required to support the testing, e.g. buffer preparations and reagents preparations.\n\n-\nRequires familiarity with ALCOA+ principles to uphold data integrity in regulated environments, ensuring records are accurate, traceable, and audit ready.\n\n-\nBe able to work in accordance with GMP practices, conducting all activities in a compliant manner. Responsible for executing duties in alignment with GMP standards and supporting regulatory compliance.\n\n-\nPerforms pre-run, calculation, and post-run checks on test records to ensure accuracy and compliance. Investigates invalid assay results to identify root causes and implement corrective actions and preventive actions (CAPA)\n\n-\nResponsible for understanding and following Alvotech’s EHS guidelines to ensure safety in all operations.\n\nMinimum education and experience required for the role:\n\n-\nEducation: University degree in a relevant scientific discipline (life sciences such as biology, biomedical sciences, virology, biotechnology biochemistry, genetics etc.).\n\n-\nExperience: Possesses 1–4 years of hands-on experience with cell based assays including ligand binding assays. Sufficient knowledge of cell culturing processes. Demonstrates strong proficiency in assay execution, data analysis, and troubleshooting. Well-versed in Good Documentation Practices (GDP), ensuring all experimental procedures and results are recorded accurately, compliantly, and traceably in accordance with regulatory and quality standards.\n\nWhat we offer:\n\n-\nMeaningful Work: Tackle inspiring challenges with passionate colleagues on projects that make a real difference in people’s lives.\n\n-\nGlobal Growth: Join a fast-growing, international company with a diverse and inclusive culture.\n\n-\nCollaborative Environment: Work in a positive, flexible, and innovative setting that values teamwork and creativity.\n\n-\nCareer Development: Benefit from support for personal growth, internal mobility, and ongoing training opportunities.\n\n-\nCultural Exchange: Take advantage of exchange opportunities with our Reykjavik, Iceland lab for short or long-term stays.\n\n-\nWell-being & Perks: Enjoy wellness benefits, on-site changing rooms, and a stocked office with snacks, fruit, and great coffee.\n\n-\nCommunity & Celebration: Participate in regular social events and celebrate team milestones together.",
+   "category": "science",
    "type": "full-time",
    "experienceLevel": "mid",
-   "location": "Rangárvellir 150130, 603 Akureyri",
+   "location": "Sæmundargata 15-19 15R, 102 Reykjavík",
    "remote": "onsite",
    "salary": null,
-   "postedDate": "2026-12-09",
-   "applicationUrl": "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme",
+   "postedDate": "2026-12-10",
+   "applicationUrl": "https://alfred.is/starf/quality-control-bioassay-scientist",
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4866,
@@ -71,7 +71,7 @@
    "description": "Viltu taka þátt í uppbyggingu og þróun gagnavera atNorth á Akureyri?\n\natNorth leitar að skipulögðum og drífandi verkefnastjóra til að taka þátt í fjölbreyttum framkvæmdum og uppbyggingu tæknilegra innviða gagnavera fyrirtækisins.\n\nStarfið felur í sér þátttöku í undirbúningi, skipulagningu og eftirfylgni framkvæmda í nánu samstarfi við reynda verkefnastjóra, sérfræðinga, verktaka og önnur teymi innan atNorth.\n\nUm er að ræða spennandi tækifæri fyrir einstakling með tæknilegan bakgrunn sem vill öðlast reynslu og þróast í verkefnastjórnun innan ört vaxandi atvinnugreinar.",
    "category": "operations",
    "type": "full-time",
-   "experienceLevel": "mid",
+   "experienceLevel": "entry",
    "location": "Rangárvellir 150130, 603 Akureyri",
    "remote": "onsite",
    "salary": null,
@@ -80,7 +80,26 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "id": 4869,
+   "company": "atNorth",
+   "companyLogo": null,
+   "title": "Sérfræðingur í stjórn- og eftirlitskerfum / Control SME",
+   "description": "Viltu vera í lykilhlutverki í að þróa og efla eftirlits- og stýrikerfi hjá atNorth á Akureyri?\n\nVið leitum að öflugum sérfræðingi sem hefur mikinn áhuga á skipulagningu og stýringu verkefna, nær að vinna vel með ólíkum hópum og fá fólk með sér, en setur jafnframt skýrar kröfur um gæði og framkvæmd.\n\nÍ þessu hlutverki verður þú lykilaðili í að tryggja áreiðanlegan rekstur og stöðuga þróun stjórn- og eftirlitskerfa gagnaversins, með ábyrgð á uppsetningu, viðhaldi og hagræðingu tæknilausna sem styðja við öruggan og samfelldan rekstur innviða.\n\nUm starfið\n\nÍ kröfuhörðu umhverfi gagnavera, þar sem kröfur um rekstraröryggi, stöðugleika og áreiðanleika eru í fyrirrúmi, gegnir sérfræðingur í stjórn- og eftirlitskerfum mikilvægu hlutverki. Starfið felur í sér umsjón með stjórn-, eftirlits- og mælikerfum starfseminnar, þar á meðal PLC-, SCADA- og BMS-kerfum, auk þess að tryggja öruggan og samfelldan rekstur þeirra.\n\nSérfræðingurinn ber ábyrgð á uppsetningu, viðhaldi, bilanagreiningu og þróun kerfanna, ásamt því að leiða tæknilegar umbætur og styðja við rekstur og viðskiptavini með faglegri þjónustu og lausnamiðaðri nálgun.\n\nLögð er áhersla á að öryggi og gæði séu órjúfanlegur hluti af daglegri framkvæmd, með skipulögðum og öguðum vinnubrögðum.\n\nHefur þú áhuga?\n\nEf þú hefur áhuga á tækni, stjórn- og eftirlitskerfum og vilt taka þátt í að tryggja öruggan og áreiðanlegan rekstur gagnavera, þá viljum við heyra frá þér.",
+   "category": "engineering",
+   "type": "full-time",
+   "experienceLevel": "senior",
+   "location": "Rangárvellir 150130, 603 Akureyri",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-09",
+   "applicationUrl": "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4795,
@@ -99,7 +118,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4787,
@@ -118,7 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4782,
@@ -137,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4781,
@@ -156,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4733,
@@ -175,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4764,
@@ -194,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4697,
@@ -213,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4709,
@@ -232,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4704,
@@ -251,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4714,
@@ -270,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4622,
@@ -289,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4528,
@@ -308,7 +327,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4476,
@@ -346,7 +365,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4412,
@@ -460,7 +479,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4319,
@@ -479,7 +498,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4259,
@@ -1049,7 +1068,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 3686,
@@ -9979,7 +9998,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 77,
@@ -10017,7 +10036,7 @@
    "featured": true,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 75,
@@ -10036,7 +10055,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 65,
@@ -10188,7 +10207,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 70,
@@ -10207,7 +10226,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 66,
@@ -10245,7 +10264,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 1361,
@@ -10568,7 +10587,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 55,
@@ -10663,7 +10682,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 38,
@@ -10758,7 +10777,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 2,
@@ -10777,7 +10796,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 14,
@@ -10815,7 +10834,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 4,
@@ -10834,7 +10853,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 9,
@@ -10853,7 +10872,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 12,
@@ -10872,7 +10891,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 13,
@@ -10929,7 +10948,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 8,
@@ -10948,7 +10967,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 6,
@@ -10967,7 +10986,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 1,
@@ -10986,7 +11005,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-09"
+   "lastVerified": "2026-12-10"
   },
   {
    "id": 10,
