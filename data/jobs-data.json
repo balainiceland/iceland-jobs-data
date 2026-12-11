@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-10T21:00:17+00:00",
+ "lastUpdated": "2026-12-11T22:04:49+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "version": "2.0.0",
-  "totalJobs": 670,
+  "totalJobs": 671,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -45,6 +45,25 @@
  },
  "jobs": [
   {
+   "id": 4940,
+   "company": "Coripharma ehf.",
+   "companyLogo": null,
+   "title": "Sérfræðingur í gildingum hjá Coripharma",
+   "description": "Coripharma leitar að sérfræðingi í gildingum til starfa í tæknideild fyrirtækisins í Hafnarfirði.\n\nTæknideildin er hluti af verkfræðisviði Coripharma og ber ábyrgð á viðhaldi, kvörðunum, gildingum og eftirliti með tækjabúnaði í verksmiðju og á rannsóknarstofum fyrirtækisins.\n\nÍ starfinu munt þú stuðla að því að gildingar tækja, búnaðar og kerfa fyrirtækisins uppfylli GMP-kröfur og þá gæðastaðla sem Coripharma hefur sett sér.\n\nStarfið er fjölbreytt og býður upp á tækifæri til að vinna að tæknilegum verkefnum, þróun verklags og stöðugum umbótum í krefjandi og metnaðarfullu starfsumhverfi.\n\nHelstu verkefni og ábyrgð\n\n- Gildingar á framleiðslutækjum, rannsóknarstofubúnaði, húsnæði og kerfum.\n\n- Gerð og yfirferð gildingarskjala og skýrslna.\n\n- Umsjón með breytingum á tækjum og búnaði, þar á meðal mat á áhrifum breytinga á gildingarstöðu.\n\n- Skráning tækja og skjala í viðeigandi skráningarkerfi.\n\n- Þátttaka í frávikarannsóknum, áhættumati og umbótaverkefnum.\n\n- Gerð skriflegra verklagsleiðbeininga fyrir tæki og kerfi ásamt þjálfun viðeigandi starfsmanna.\n\n- Þátttaka í innri og ytri úttektum og eftirfylgni með úrbótum.\n\nMenntunar- og hæfniskröfur\n\n- Menntun á sviði tækni- eða raungreina.\n\n- Reynsla af gæðakerfum.\n\n- Þekking á GMP-kröfum og reynsla af gildingum í lyfjaiðnaði er kostur.\n\n- Hæfni til að skipuleggja, samhæfa og fylgja verkefnum eftir.\n\n- Frumkvæði og góð hæfni í mannlegum samskiptum.\n\n- Nákvæm, öguð og sjálfstæð vinnubrögð.\n\n- Góð íslensku- og enskukunnátta ásamt góðri tölvukunnáttu.\n\nFríðindi\n\n- Sveigjanlegur vinnutími\n\n- Mötuneyti\n\nCoripharma er íslenskt nýsköpunarfyrirtæki í örum vexti sem sérhæfir sig í þróun, framleiðslu og útflutningi samheitalyfja. Hjá Coripharma starfar fjölbreyttur hópur einstaklinga með ólíka menntun og bakgrunn. Í dag starfa um 230 einstaklingar hjá fyrirtækinu.\n\nFrá því félagið hóf starfsemi árið 2018 hefur það byggt upp verkefnasafn (e. pipeline) sem telur nú 40 verkefni, þar af eru 20 fullþróuð og 11 komin á markað.\n\nMeð umsókn skal fylgja ferilskrá og kynningarbréf þar sem gerð er grein fyrir ástæðu umsóknar og hæfni til að gegna starfinu.\n\nUmsóknarfrestur er til og með 21. desember 2026.",
+   "category": "other",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Reykjavíkurvegur 76, 220 Hafnarfjörður",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-11",
+   "applicationUrl": "https://alfred.is/starf/serfrdingur-i-gildingum-hja-coripharma",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-11"
+  },
+  {
    "id": 4909,
    "company": "Alvotech hf",
    "companyLogo": null,
@@ -61,7 +80,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4866,
@@ -80,7 +99,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4869,
@@ -99,7 +118,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4795,
@@ -118,7 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4787,
@@ -137,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4782,
@@ -156,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4781,
@@ -175,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4733,
@@ -194,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4764,
@@ -213,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4697,
@@ -232,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4709,
@@ -251,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4704,
@@ -270,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4714,
@@ -289,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4622,
@@ -308,7 +327,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4528,
@@ -326,7 +345,7 @@
    "applicationUrl": "https://alfred.is/starf/senior-specialist-quality-control-3",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-10"
   },
   {
@@ -365,7 +384,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4412,
@@ -479,7 +498,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4319,
@@ -498,7 +517,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4259,
@@ -1068,7 +1087,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 3686,
@@ -9998,7 +10017,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 77,
@@ -10036,7 +10055,7 @@
    "featured": true,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 75,
@@ -10055,7 +10074,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 65,
@@ -10207,7 +10226,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 70,
@@ -10226,7 +10245,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 66,
@@ -10264,7 +10283,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 1361,
@@ -10587,7 +10606,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 55,
@@ -10682,7 +10701,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 38,
@@ -10777,7 +10796,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 2,
@@ -10796,7 +10815,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 14,
@@ -10834,7 +10853,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 4,
@@ -10853,7 +10872,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 9,
@@ -10872,7 +10891,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 12,
@@ -10891,7 +10910,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 13,
@@ -10948,7 +10967,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 8,
@@ -10967,7 +10986,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 6,
@@ -10986,7 +11005,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 1,
@@ -11005,7 +11024,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-11"
   },
   {
    "id": 10,
