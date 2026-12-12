@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T22:04:44+00:00",
+  "generated_at": "2026-12-12T20:50:39+00:00",
   "sources": [
     {
       "id": "alfred",
       "name": "Alfreð",
       "url": "https://alfred.is",
-      "postings": 2130,
-      "open": 546
+      "postings": 2131,
+      "open": 515
     },
     {
       "id": "tvinna",
@@ -27,7 +27,7 @@
       "name": "Starfatorg",
       "url": "https://island.is/starfatorg",
       "postings": 495,
-      "open": 153
+      "open": 143
     },
     {
       "id": "hagvangur",
@@ -44,7 +44,7 @@
       "open": 5
     }
   ],
-  "classified_share": 0.989,
+  "classified_share": 1.0,
   "duplicates_merged": 406,
   "methods": {
     "collected_by": "Startup Iceland jobs research database",
