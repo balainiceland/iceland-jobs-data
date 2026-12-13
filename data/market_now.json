@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T20:50:39+00:00",
-  "open_postings": 522,
-  "open_postings_before_merging": 572,
-  "classified_open_postings": 521,
+  "generated_at": "2026-12-13T20:01:13+00:00",
+  "open_postings": 515,
+  "open_postings_before_merging": 565,
+  "classified_open_postings": 513,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 202
+      "postings": 198
     },
     {
       "code": "5",
@@ -22,7 +22,7 @@
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 58
+      "postings": 55
     },
     {
       "code": "1",
@@ -42,7 +42,7 @@
     {
       "code": "8",
       "title": "Plant and Machine Operators, and Assemblers",
-      "postings": 17
+      "postings": 16
     },
     {
       "code": "6",
@@ -53,15 +53,15 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 273
+      "postings": 270
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 105
+      "postings": 104
     },
     {
       "gradient": "Exposed: Gradient 2",
-      "postings": 45
+      "postings": 44
     },
     {
       "gradient": "Exposed: Gradient 3",
@@ -69,7 +69,7 @@
     },
     {
       "gradient": "Exposed: Gradient 1",
-      "postings": 40
+      "postings": 37
     },
     {
       "gradient": "Exposed: Gradient 4",
@@ -98,7 +98,7 @@
     {
       "isco_code": "2342",
       "title": "Early Childhood Educators",
-      "postings": 24,
+      "postings": 23,
       "genai_exposure_2025": 0.21,
       "gradient_2025": "Not Exposed"
     },
@@ -124,13 +124,6 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "7233",
-      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
-      "postings": 11,
-      "genai_exposure_2025": 0.17,
-      "gradient_2025": "Not Exposed"
-    },
-    {
       "isco_code": "3221",
       "title": "Nursing Associate Professionals",
       "postings": 11,
@@ -152,9 +145,16 @@
       "gradient_2025": "Not Exposed"
     },
     {
+      "isco_code": "7233",
+      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
+      "postings": 10,
+      "genai_exposure_2025": 0.17,
+      "gradient_2025": "Not Exposed"
+    },
+    {
       "isco_code": "2352",
       "title": "Special Needs Teachers",
-      "postings": 11,
+      "postings": 10,
       "genai_exposure_2025": 0.28,
       "gradient_2025": "Not Exposed"
     },
