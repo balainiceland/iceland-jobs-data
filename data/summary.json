@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T20:01:13+00:00",
+  "generated_at": "2026-12-14T22:51:09+00:00",
   "sources": [
     {
       "id": "alfred",
       "name": "Alfreð",
       "url": "https://alfred.is",
-      "postings": 2132,
-      "open": 508
+      "postings": 2168,
+      "open": 497
     },
     {
       "id": "tvinna",
@@ -26,26 +26,26 @@
       "id": "starfatorg",
       "name": "Starfatorg",
       "url": "https://island.is/starfatorg",
-      "postings": 495,
-      "open": 143
+      "postings": 505,
+      "open": 153
     },
     {
       "id": "hagvangur",
       "name": "Hagvangur",
       "url": "https://www.hagvangur.is/jobs/",
       "postings": 49,
-      "open": 13
+      "open": 12
     },
     {
       "id": "intellecta",
       "name": "Intellecta",
       "url": "https://intellecta.is/storf/",
       "postings": 26,
-      "open": 5
+      "open": 4
     }
   ],
-  "classified_share": 1.0,
-  "duplicates_merged": 406,
+  "classified_share": 0.988,
+  "duplicates_merged": 409,
   "methods": {
     "collected_by": "Startup Iceland jobs research database",
     "sources": "Alfreð (alfred.is), Starfatorg (island.is/starfatorg), Tvinna (tvinna.is), Hagvangur and Intellecta (recruiters). Collected daily since 17 October 2026; Tvinna archive back to 2010.",
