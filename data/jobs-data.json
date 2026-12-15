@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-14T22:51:14+00:00",
+ "lastUpdated": "2026-12-15T10:09:51+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "version": "2.0.0",
-  "totalJobs": 673,
+  "totalJobs": 674,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -45,6 +45,44 @@
  },
  "jobs": [
   {
+   "id": 5026,
+   "company": "atNorth",
+   "companyLogo": null,
+   "title": "Talent Acquisition Partner",
+   "description": "Join us as our Talent Acquisition Partner in Iceland, connecting great people with opportunities, building local talent networks and supporting atNorth’s continued growth across the Nordics. Get ready to make your mark on the Icelandic talent market!\n\natNorth is one of the fastest-growing data center companies in the Nordics As demand for AI, cloud services and high-performance computing continues to grow, so does the need for exceptional talent.\n\nWe are looking for a Talent Acquisition Partner who wants to help build the teams supporting critical digital infrastructure for the future. atNorth is a leading Nordic data center company providing cost-effective, scalable high-density colocation and built-to-suit services to industry-leading organizations across Iceland, Sweden, Finland and Denmark, with Norway in progress. With sustainability at our core, our data centers run on renewable energy and are designed according to circular economy principles. Through innovative design, power efficiency and intelligent operations, we deliver reliable, secure and high-performance infrastructure.\n\nBy joining our international team, you will support the future of sustainable digital infrastructure. Talent Partner for atNorth Iceland Iceland is an important part of atNorth’s story and operations, with three data centers across the country. As our local Talent Partner, you’ll manage recruitment end-to-end, with a particular focus on sourcing, building strong talent networks and strengthening our presence in the Icelandic talent market. You’ll also play an important role in supporting atNorth’s continued growth. Based in Iceland, preferably Reykjavik, you’ll be part of our Nordic Talent & Employer Branding team, working closely with colleagues and stakeholders across countries. You’ll report to the Manager of Talent Acquisition & Employer Branding based in Stockholm.",
+   "category": "operations",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Steinhella 10, 221 Hafnarfjörður",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-15",
+   "applicationUrl": "https://alfred.is/starf/talent-acquisition-partner-2",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-15"
+  },
+  {
+   "id": 5000,
+   "company": "Kerecis",
+   "companyLogo": null,
+   "title": "Gæðaeftirlitsstjóri hjá Kerecis",
+   "description": "Kerecis leitar að öflugum og metnaðarfullum einstaklingi í starf gæðaeftirlitsstjóra á Ísafirði. Um er að ræða spennandi stjórnunarstarf þar sem viðkomandi gegnir lykilhlutverki í að tryggja gæði framleiðslu og stuðla að stöðugum umbótum í starfsemi fyrirtækisins.\n\nGæðaeftirlitsstjóri ber ábyrgð á daglegum rekstri og stjórnun 10 manna gæðaeftirlitsdeildar, hefur yfirumsjón með gæðaeftirliti í framleiðslu og tryggir að vörur fyrirtækisins uppfylli skilgreindar gæðakröfur í samræmi við ISO 13485 og góða framleiðsluhætti (GMP).\n\nStarfið felur í sér náið samstarf við framleiðslu, vöruþróun, gæðatryggingu og aðrar deildir fyrirtækisins.",
+   "category": "operations",
+   "type": "full-time",
+   "experienceLevel": "lead",
+   "location": "Sundstræti 38, 400 Ísafjörður",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-14",
+   "applicationUrl": "https://alfred.is/starf/gdaeftirlitsstjori-hja-kerecis",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-15"
+  },
+  {
    "id": 4989,
    "company": "Alvotech hf",
    "companyLogo": null,
@@ -61,26 +99,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
-  },
-  {
-   "id": 5000,
-   "company": "Kerecis",
-   "companyLogo": null,
-   "title": "Gæðaeftirlitsstjóri hjá Kerecis",
-   "description": "Kerecis leitar að öflugum og metnaðarfullum einstaklingi í starf gæðaeftirlitsstjóra á Ísafirði. Um er að ræða spennandi stjórnunarstarf þar sem viðkomandi gegnir lykilhlutverki í að tryggja gæði framleiðslu og stuðla að stöðugum umbótum í starfsemi fyrirtækisins.\n\nGæðaeftirlitsstjóri ber ábyrgð á daglegum rekstri og stjórnun 10 manna gæðaeftirlitsdeildar, hefur yfirumsjón með gæðaeftirliti í framleiðslu og tryggir að vörur fyrirtækisins uppfylli skilgreindar gæðakröfur í samræmi við ISO 13485 og góða framleiðsluhætti (GMP).\n\nStarfið felur í sér náið samstarf við framleiðslu, vöruþróun, gæðatryggingu og aðrar deildir fyrirtækisins.",
-   "category": "operations",
-   "type": "full-time",
-   "experienceLevel": "mid",
-   "location": "Sundstræti 38, 400 Ísafjörður",
-   "remote": "onsite",
-   "salary": null,
-   "postedDate": "2026-12-14",
-   "applicationUrl": "https://alfred.is/starf/gdaeftirlitsstjori-hja-kerecis",
-   "featured": false,
-   "startup": true,
-   "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4940,
@@ -99,7 +118,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4909,
@@ -118,7 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4866,
@@ -137,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4869,
@@ -156,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4795,
@@ -175,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4787,
@@ -194,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4782,
@@ -212,7 +231,7 @@
    "applicationUrl": "https://alfred.is/starf/starfsmadur-a-renniverkstdi-dagvakt",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-14"
   },
   {
@@ -231,7 +250,7 @@
    "applicationUrl": "https://alfred.is/starf/starfsmadur-a-renniverkstdi-vaktir",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-14"
   },
   {
@@ -251,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4764,
@@ -270,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4697,
@@ -308,7 +327,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4704,
@@ -327,7 +346,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4714,
@@ -346,7 +365,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4622,
@@ -365,7 +384,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4528,
@@ -422,7 +441,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4412,
@@ -536,7 +555,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4319,
@@ -555,7 +574,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4259,
@@ -1125,7 +1144,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 3686,
@@ -10055,7 +10074,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 77,
@@ -10093,7 +10112,7 @@
    "featured": true,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 75,
@@ -10112,7 +10131,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 65,
@@ -10264,7 +10283,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 70,
@@ -10283,7 +10302,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 66,
@@ -10321,7 +10340,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 1361,
@@ -10644,7 +10663,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 55,
@@ -10739,7 +10758,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 38,
@@ -10834,7 +10853,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 2,
@@ -10853,7 +10872,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 14,
@@ -10891,7 +10910,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 4,
@@ -10910,7 +10929,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 9,
@@ -10929,7 +10948,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 12,
@@ -10948,7 +10967,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 13,
@@ -11005,7 +11024,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 8,
@@ -11024,7 +11043,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 6,
@@ -11043,7 +11062,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 1,
@@ -11062,7 +11081,7 @@
    "featured": true,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-14"
+   "lastVerified": "2026-12-15"
   },
   {
    "id": 10,
