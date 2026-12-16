@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:09:45+00:00",
-  "open_postings": 473,
-  "open_postings_before_merging": 514,
-  "classified_open_postings": 468,
+  "generated_at": "2026-12-16T05:25:42+00:00",
+  "open_postings": 512,
+  "open_postings_before_merging": 549,
+  "classified_open_postings": 466,
   "by_major_group": [
     {
       "code": "2",
@@ -12,17 +12,17 @@
     {
       "code": "5",
       "title": "Service and Sales Workers",
-      "postings": 70
+      "postings": 68
     },
     {
       "code": "3",
       "title": "Technicians and Associate Professionals",
-      "postings": 58
+      "postings": 59
     },
     {
       "code": "1",
       "title": "Managers",
-      "postings": 51
+      "postings": 52
     },
     {
       "code": "7",
@@ -32,7 +32,7 @@
     {
       "code": "9",
       "title": "Elementary Occupations",
-      "postings": 22
+      "postings": 20
     },
     {
       "code": "4",
@@ -53,23 +53,23 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 235
+      "postings": 234
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 111
+      "postings": 110
     },
     {
       "gradient": "Exposed: Gradient 2",
-      "postings": 39
+      "postings": 41
     },
     {
       "gradient": "Exposed: Gradient 3",
-      "postings": 36
+      "postings": 35
     },
     {
       "gradient": "Exposed: Gradient 1",
-      "postings": 33
+      "postings": 32
     },
     {
       "gradient": "Exposed: Gradient 4",
@@ -84,14 +84,14 @@
     {
       "isco_code": "2221",
       "title": "Nursing Professionals",
-      "postings": 23,
+      "postings": 25,
       "genai_exposure_2025": 0.25,
       "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "5223",
       "title": "Shop Sales Assistants",
-      "postings": 23,
+      "postings": 22,
       "genai_exposure_2025": 0.38,
       "gradient_2025": "Exposed: Gradient 1"
     },
@@ -119,16 +119,9 @@
     {
       "isco_code": "3221",
       "title": "Nursing Associate Professionals",
-      "postings": 11,
+      "postings": 12,
       "genai_exposure_2025": 0.22,
       "gradient_2025": "Minimal Exposure"
-    },
-    {
-      "isco_code": "2211",
-      "title": "Generalist Medical Practitioners",
-      "postings": 11,
-      "genai_exposure_2025": 0.29,
-      "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "7231",
@@ -152,9 +145,16 @@
       "gradient_2025": "Not Exposed"
     },
     {
+      "isco_code": "2211",
+      "title": "Generalist Medical Practitioners",
+      "postings": 10,
+      "genai_exposure_2025": 0.29,
+      "gradient_2025": "Not Exposed"
+    },
+    {
       "isco_code": "9112",
       "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
-      "postings": 9,
+      "postings": 8,
       "genai_exposure_2025": 0.12,
       "gradient_2025": "Not Exposed"
     },
@@ -187,18 +187,18 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "2422",
-      "title": "Policy Administration Professionals",
-      "postings": 5,
-      "genai_exposure_2025": 0.42,
-      "gradient_2025": "Minimal Exposure"
-    },
-    {
       "isco_code": "7411",
       "title": "Building and Related Electricians",
       "postings": 5,
       "genai_exposure_2025": 0.19,
       "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2423",
+      "title": "Personnel and Careers Professionals",
+      "postings": 5,
+      "genai_exposure_2025": 0.45,
+      "gradient_2025": "Exposed: Gradient 2"
     },
     {
       "isco_code": "8332",
@@ -223,8 +223,8 @@
     }
   ],
   "ai": {
-    "postings_mentioning_ai": 16,
-    "share_mentioning_ai": 0.034,
+    "postings_mentioning_ai": 17,
+    "share_mentioning_ai": 0.033,
     "ai_roles": 3,
     "top_ai_skills": [
       {
