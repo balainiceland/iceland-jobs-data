@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-16T05:25:42+00:00",
-  "open_postings": 512,
-  "open_postings_before_merging": 549,
-  "classified_open_postings": 466,
+  "generated_at": "2026-12-17T05:24:19+00:00",
+  "open_postings": 506,
+  "open_postings_before_merging": 542,
+  "classified_open_postings": 467,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 180
+      "postings": 181
     },
     {
       "code": "5",
       "title": "Service and Sales Workers",
-      "postings": 68
+      "postings": 67
     },
     {
       "code": "3",
       "title": "Technicians and Associate Professionals",
-      "postings": 59
-    },
-    {
-      "code": "1",
-      "title": "Managers",
-      "postings": 52
+      "postings": 63
     },
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 49
+      "postings": 48
+    },
+    {
+      "code": "1",
+      "title": "Managers",
+      "postings": 48
     },
     {
       "code": "9",
       "title": "Elementary Occupations",
-      "postings": 20
+      "postings": 26
     },
     {
       "code": "4",
       "title": "Clerical Support Workers",
-      "postings": 19
+      "postings": 17
     },
     {
       "code": "8",
       "title": "Plant and Machine Operators, and Assemblers",
-      "postings": 17
+      "postings": 15
     },
     {
       "code": "6",
@@ -57,11 +57,11 @@
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 110
+      "postings": 112
     },
     {
       "gradient": "Exposed: Gradient 2",
-      "postings": 41
+      "postings": 42
     },
     {
       "gradient": "Exposed: Gradient 3",
@@ -69,38 +69,31 @@
     },
     {
       "gradient": "Exposed: Gradient 1",
-      "postings": 32
+      "postings": 33
     },
     {
       "gradient": "Exposed: Gradient 4",
-      "postings": 12
+      "postings": 10
     },
     {
       "gradient": "Not in ILO index",
-      "postings": 2
+      "postings": 1
     }
   ],
   "top_occupations": [
     {
       "isco_code": "2221",
       "title": "Nursing Professionals",
-      "postings": 25,
+      "postings": 32,
       "genai_exposure_2025": 0.25,
       "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "5223",
       "title": "Shop Sales Assistants",
-      "postings": 22,
+      "postings": 21,
       "genai_exposure_2025": 0.38,
       "gradient_2025": "Exposed: Gradient 1"
-    },
-    {
-      "isco_code": "2341",
-      "title": "Primary School Teachers",
-      "postings": 18,
-      "genai_exposure_2025": 0.26,
-      "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "2342",
@@ -110,17 +103,24 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "5322",
-      "title": "Home-based Personal Care Workers",
-      "postings": 13,
-      "genai_exposure_2025": 0.25,
+      "isco_code": "3221",
+      "title": "Nursing Associate Professionals",
+      "postings": 15,
+      "genai_exposure_2025": 0.22,
       "gradient_2025": "Minimal Exposure"
     },
     {
-      "isco_code": "3221",
-      "title": "Nursing Associate Professionals",
-      "postings": 12,
-      "genai_exposure_2025": 0.22,
+      "isco_code": "2341",
+      "title": "Primary School Teachers",
+      "postings": 15,
+      "genai_exposure_2025": 0.26,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "5322",
+      "title": "Home-based Personal Care Workers",
+      "postings": 14,
+      "genai_exposure_2025": 0.25,
       "gradient_2025": "Minimal Exposure"
     },
     {
@@ -128,13 +128,6 @@
       "title": "Motor Vehicle Mechanics and Repairers",
       "postings": 11,
       "genai_exposure_2025": 0.18,
-      "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "2212",
-      "title": "Specialist Medical Practitioners",
-      "postings": 11,
-      "genai_exposure_2025": 0.27,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -154,29 +147,29 @@
     {
       "isco_code": "9112",
       "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
-      "postings": 8,
+      "postings": 10,
       "genai_exposure_2025": 0.12,
       "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2212",
+      "title": "Specialist Medical Practitioners",
+      "postings": 10,
+      "genai_exposure_2025": 0.27,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2512",
+      "title": "Software Developers",
+      "postings": 8,
+      "genai_exposure_2025": 0.53,
+      "gradient_2025": "Exposed: Gradient 3"
     },
     {
       "isco_code": "2352",
       "title": "Special Needs Teachers",
       "postings": 7,
       "genai_exposure_2025": 0.28,
-      "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "2512",
-      "title": "Software Developers",
-      "postings": 7,
-      "genai_exposure_2025": 0.53,
-      "gradient_2025": "Exposed: Gradient 3"
-    },
-    {
-      "isco_code": "5120",
-      "title": "Cooks",
-      "postings": 6,
-      "genai_exposure_2025": 0.18,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -208,23 +201,30 @@
       "gradient_2025": "Minimal Exposure"
     },
     {
-      "isco_code": "1223",
-      "title": "Research and Development Managers",
+      "isco_code": "5321",
+      "title": "Health Care Assistants",
       "postings": 5,
-      "genai_exposure_2025": 0.4,
+      "genai_exposure_2025": 0.14,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "1431",
+      "title": "Sports, Recreation and Cultural Centre Managers",
+      "postings": 5,
+      "genai_exposure_2025": 0.32,
       "gradient_2025": "Minimal Exposure"
     },
     {
-      "isco_code": "2433",
-      "title": "Technical and Medical Sales Professionals (excluding ICT)",
-      "postings": 5,
-      "genai_exposure_2025": 0.5,
-      "gradient_2025": "Exposed: Gradient 3"
+      "isco_code": "2422",
+      "title": "Policy Administration Professionals",
+      "postings": 4,
+      "genai_exposure_2025": 0.42,
+      "gradient_2025": "Minimal Exposure"
     }
   ],
   "ai": {
-    "postings_mentioning_ai": 17,
-    "share_mentioning_ai": 0.033,
+    "postings_mentioning_ai": 18,
+    "share_mentioning_ai": 0.036,
     "ai_roles": 3,
     "top_ai_skills": [
       {
@@ -274,23 +274,15 @@
         "postings": 2
       },
       {
-        "tool": "Codex",
-        "postings": 2
-      },
-      {
         "tool": "Cursor",
         "postings": 1
       },
       {
+        "tool": "Codex",
+        "postings": 1
+      },
+      {
         "tool": "Copilot",
-        "postings": 1
-      },
-      {
-        "tool": "ChatGPT",
-        "postings": 1
-      },
-      {
-        "tool": "Claude",
         "postings": 1
       },
       {

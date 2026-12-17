@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T05:25:42+00:00",
+  "generated_at": "2026-12-17T05:24:19+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 512,
-  "coverage": 0.271,
-  "jobs_without_sector": 11,
+  "our_open_jobs": 506,
+  "coverage": 0.268,
+  "jobs_without_sector": 9,
   "sectors": [
     {
       "code": "1",
       "sector": "Agriculture, forestry and fishing",
       "official_vacancies": 70,
-      "our_open_jobs": 7,
-      "coverage": 0.1
+      "our_open_jobs": 6,
+      "coverage": 0.086
     },
     {
       "code": "2",
@@ -25,28 +25,28 @@
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 400,
-      "our_open_jobs": 23,
-      "coverage": 0.058
+      "our_open_jobs": 22,
+      "coverage": 0.055
     },
     {
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 600,
-      "our_open_jobs": 100,
-      "coverage": 0.167
+      "our_open_jobs": 95,
+      "coverage": 0.158
     },
     {
       "code": "6",
       "sector": "Information and communication",
       "official_vacancies": 30,
-      "our_open_jobs": 30,
-      "coverage": 1.0
+      "our_open_jobs": 31,
+      "coverage": 1.033
     },
     {
       "code": "7",
       "sector": "Finance and insurance",
       "official_vacancies": 0,
-      "our_open_jobs": 5,
+      "our_open_jobs": 6,
       "coverage": null
     },
     {
@@ -60,30 +60,30 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 190,
-      "our_open_jobs": 34,
-      "coverage": 0.179
+      "our_open_jobs": 29,
+      "coverage": 0.153
     },
     {
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 260,
-      "our_open_jobs": 226,
-      "coverage": 0.869
+      "our_open_jobs": 234,
+      "coverage": 0.9
     },
     {
       "code": "11",
       "sector": "Arts, recreation and other services",
       "official_vacancies": 140,
-      "our_open_jobs": 23,
-      "coverage": 0.164
+      "our_open_jobs": 21,
+      "coverage": 0.15
     }
   ],
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 61,
+      "days_observed": 62,
       "complete": false,
-      "avg_open_jobs": 553.4,
+      "avg_open_jobs": 552.6,
       "official_vacancies": null,
       "coverage": null
     }
