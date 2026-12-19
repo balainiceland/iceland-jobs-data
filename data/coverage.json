@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-18T05:23:56+00:00",
+  "generated_at": "2026-12-19T05:26:15+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 514,
-  "coverage": 0.272,
+  "our_open_jobs": 550,
+  "coverage": 0.291,
   "jobs_without_sector": 10,
   "sectors": [
     {
       "code": "1",
       "sector": "Agriculture, forestry and fishing",
       "official_vacancies": 70,
-      "our_open_jobs": 6,
-      "coverage": 0.086
+      "our_open_jobs": 9,
+      "coverage": 0.129
     },
     {
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 170,
-      "our_open_jobs": 46,
-      "coverage": 0.271
+      "our_open_jobs": 56,
+      "coverage": 0.329
     },
     {
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 400,
-      "our_open_jobs": 24,
-      "coverage": 0.06
+      "our_open_jobs": 25,
+      "coverage": 0.062
     },
     {
       "code": "5",
@@ -39,36 +39,36 @@
       "code": "6",
       "sector": "Information and communication",
       "official_vacancies": 30,
-      "our_open_jobs": 31,
-      "coverage": 1.033
+      "our_open_jobs": 30,
+      "coverage": 1.0
     },
     {
       "code": "7",
       "sector": "Finance and insurance",
       "official_vacancies": 0,
-      "our_open_jobs": 6,
+      "our_open_jobs": 7,
       "coverage": null
     },
     {
       "code": "8",
       "sector": "Real estate",
       "official_vacancies": 20,
-      "our_open_jobs": 1,
-      "coverage": 0.05
+      "our_open_jobs": 0,
+      "coverage": 0.0
     },
     {
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 190,
-      "our_open_jobs": 30,
-      "coverage": 0.158
+      "our_open_jobs": 33,
+      "coverage": 0.174
     },
     {
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 260,
-      "our_open_jobs": 243,
-      "coverage": 0.935
+      "our_open_jobs": 263,
+      "coverage": 1.012
     },
     {
       "code": "11",
@@ -81,9 +81,9 @@
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 63,
+      "days_observed": 64,
       "complete": false,
-      "avg_open_jobs": 551.9,
+      "avg_open_jobs": 550.3,
       "official_vacancies": null,
       "coverage": null
     }

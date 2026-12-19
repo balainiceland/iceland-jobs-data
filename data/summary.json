@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T05:23:56+00:00",
+  "generated_at": "2026-12-19T05:26:15+00:00",
   "sources": [
     {
       "id": "alfred",
       "name": "Alfreð",
       "url": "https://alfred.is",
-      "postings": 2242,
-      "open": 476
+      "postings": 2280,
+      "open": 482
     },
     {
       "id": "tvinna",
@@ -26,15 +26,15 @@
       "id": "starfatorg",
       "name": "Starfatorg",
       "url": "https://island.is/starfatorg",
-      "postings": 555,
-      "open": 173
+      "postings": 562,
+      "open": 167
     },
     {
       "id": "hagvangur",
       "name": "Hagvangur",
       "url": "https://www.hagvangur.is/jobs/",
-      "postings": 50,
-      "open": 10
+      "postings": 52,
+      "open": 12
     },
     {
       "id": "intellecta",
@@ -42,13 +42,27 @@
       "url": "https://intellecta.is/storf/",
       "postings": 28,
       "open": 4
+    },
+    {
+      "id": "reykjavik",
+      "name": "Reykjavíkurborg",
+      "url": "https://reykjavik.is/storf",
+      "postings": 27,
+      "open": 27
+    },
+    {
+      "id": "vmst",
+      "name": "Vinnumálastofnun",
+      "url": "https://island.is/s/vinnumalastofnun/laus-storf",
+      "postings": 19,
+      "open": 19
     }
   ],
-  "classified_share": 0.99,
-  "duplicates_merged": 420,
+  "classified_share": 0.979,
+  "duplicates_merged": 435,
   "methods": {
     "collected_by": "Startup Iceland jobs research database",
-    "sources": "Alfreð (alfred.is), Starfatorg (island.is/starfatorg), Tvinna (tvinna.is), Hagvangur and Intellecta (recruiters). Collected daily since 17 October 2026; Tvinna archive back to 2010.",
+    "sources": "Alfreð (alfred.is), Starfatorg (island.is/starfatorg), Tvinna (tvinna.is), Hagvangur and Intellecta (recruiters). Collected daily since 17 October 2026; Tvinna archive back to 2010. Vinnumálastofnun (the Directorate of Labour's job list, jobs in Iceland only) and Reykjavíkurborg (reykjavik.is/storf) added 19 December 2026.",
     "occupations": "ISCO-08 unit groups, assigned per posting by Claude (Anthropic) from the official ILO list and checked against it.",
     "exposure": "ILO 2025 Refined Global Index of Occupational Exposure to Generative AI: Gmyrek, P., Berg, J., Kamiński, K., et al. (2025), ILO Working Paper 140, data licensed CC BY 4.0. Scores measure technical potential, not expected job loss.",
     "caveats": "Counts are unique jobs: a job advertised on several sites is counted once, matched by link, application page, or employer and title. Contact details are removed from all stored postings."
