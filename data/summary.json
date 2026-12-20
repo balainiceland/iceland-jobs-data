@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T05:26:15+00:00",
+  "generated_at": "2026-12-20T05:24:08+00:00",
   "sources": [
     {
       "id": "alfred",
       "name": "Alfreð",
       "url": "https://alfred.is",
-      "postings": 2280,
-      "open": 482
+      "postings": 2283,
+      "open": 467
     },
     {
       "id": "tvinna",
@@ -26,8 +26,8 @@
       "id": "starfatorg",
       "name": "Starfatorg",
       "url": "https://island.is/starfatorg",
-      "postings": 562,
-      "open": 167
+      "postings": 563,
+      "open": 168
     },
     {
       "id": "hagvangur",
@@ -48,7 +48,7 @@
       "name": "Reykjavíkurborg",
       "url": "https://reykjavik.is/storf",
       "postings": 27,
-      "open": 27
+      "open": 26
     },
     {
       "id": "vmst",
@@ -58,8 +58,8 @@
       "open": 19
     }
   ],
-  "classified_share": 0.979,
-  "duplicates_merged": 435,
+  "classified_share": 0.999,
+  "duplicates_merged": 436,
   "methods": {
     "collected_by": "Startup Iceland jobs research database",
     "sources": "Alfreð (alfred.is), Starfatorg (island.is/starfatorg), Tvinna (tvinna.is), Hagvangur and Intellecta (recruiters). Collected daily since 17 October 2026; Tvinna archive back to 2010. Vinnumálastofnun (the Directorate of Labour's job list, jobs in Iceland only) and Reykjavíkurborg (reykjavik.is/storf) added 19 December 2026.",
