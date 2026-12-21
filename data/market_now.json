@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T05:24:08+00:00",
+  "generated_at": "2026-12-21T05:24:12+00:00",
   "open_postings": 533,
-  "open_postings_before_merging": 586,
-  "classified_open_postings": 530,
+  "open_postings_before_merging": 585,
+  "classified_open_postings": 532,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 200
+      "postings": 201
     },
     {
       "code": "5",
       "title": "Service and Sales Workers",
-      "postings": 88
+      "postings": 89
     },
     {
       "code": "3",
@@ -53,7 +53,7 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 264
+      "postings": 266
     },
     {
       "gradient": "Minimal Exposure",
@@ -80,7 +80,7 @@
     {
       "isco_code": "2221",
       "title": "Nursing Professionals",
-      "postings": 33,
+      "postings": 34,
       "genai_exposure_2025": 0.25,
       "gradient_2025": "Not Exposed"
     },
@@ -224,6 +224,22 @@
     "ai_roles": 3,
     "top_ai_skills": [
       {
+        "skill": "ai agents",
+        "postings": 2
+      },
+      {
+        "skill": "ai coding and analysis tools",
+        "postings": 1
+      },
+      {
+        "skill": "llms",
+        "postings": 1
+      },
+      {
+        "skill": "preparing data for predictive models",
+        "postings": 1
+      },
+      {
         "skill": "ai coding assistants",
         "postings": 1
       },
@@ -245,22 +261,6 @@
       },
       {
         "skill": "managing ai-driven monitoring systems",
-        "postings": 1
-      },
-      {
-        "skill": "ai governance",
-        "postings": 1
-      },
-      {
-        "skill": "knowledge of how machine-learning and generative-ai systems are developed and deployed",
-        "postings": 1
-      },
-      {
-        "skill": "eu ai act",
-        "postings": 1
-      },
-      {
-        "skill": "ai risk management",
         "postings": 1
       }
     ],

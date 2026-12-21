@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:24:08+00:00",
+  "generated_at": "2026-12-21T05:24:12+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
@@ -18,8 +18,8 @@
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 170,
-      "our_open_jobs": 54,
-      "coverage": 0.318
+      "our_open_jobs": 53,
+      "coverage": 0.312
     },
     {
       "code": "4",
@@ -60,8 +60,8 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 190,
-      "our_open_jobs": 30,
-      "coverage": 0.158
+      "our_open_jobs": 31,
+      "coverage": 0.163
     },
     {
       "code": "10",
@@ -81,9 +81,9 @@
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 65,
+      "days_observed": 66,
       "complete": false,
-      "avg_open_jobs": 550.0,
+      "avg_open_jobs": 549.7,
       "official_vacancies": null,
       "coverage": null
     }

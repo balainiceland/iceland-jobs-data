@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-20T05:24:14+00:00",
+ "lastUpdated": "2026-12-21T05:24:18+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "version": "2.0.0",
-  "totalJobs": 683,
+  "totalJobs": 684,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -61,7 +61,26 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": 5246,
+   "company": "Arctic Therapeutics ehf.",
+   "companyLogo": null,
+   "title": "Starf á rannsóknarstofum Arctic Therapeutics",
+   "description": "Arctic Therapeutics leitar að öflugum einstakling til starfa á rannsóknarstofum fyrirtækisins á Akureyri. Við leitum að einstaklingi sem hefur áhuga á lífvísindum, vinnur skipulega og af nákvæmni og vill taka virkan þátt í áframhaldandi uppbyggingu alþjóðlegs nýsköpunarfyrirtækis.\n\nStarfið er fjölbreytt og felur meðal annars í sér framkvæmd rannsókna, úrvinnslu niðurstaðna, þróun rannsóknaraðferða og þátttöku í klínískum rannsóknum og lyfjaþróunarverkefnum. Klínísk rannsóknarstofa Arctic Therapeutics starfar samkvæmt ISO 15189 staðlinum og er lögð rík áhersla á gæði, fagleg vinnubrögð, rekjanleika og virka þátttöku starfsfólks í viðhaldi og þróun gæðakerfisins.\n\nVið leitum að einstaklingi sem\n\n-\nEr nákvæmur og leggur metnað í fagleg og vönduð vinnubrögð.\n\n-\nVinnur skipulega og hefur góða yfirsýn.\n\n-\nGetur unnið sjálfstætt og sýnt frumkvæði\n\n-\nEr lausnamiðaður, sveigjanlegur og tilbúinn að takast á við fjölbreytt verkefni.\n\n-\nHefur góða samskiptahæfni og á auðvelt með að vinna í teymi.\n\n-\nKann vel við síbreytilegt starfsumhverfi þar sem verkefni og áherslur geta þróast og breyst hratt.\n\nÆskilegt starfshlutfall er 100% og unnið er í dagvinnu.\n\nUmsóknum skal fylgja ferilskrá og kynningarbréf þar sem gerð er grein fyrir áhuga umsækjanda á starfinu og hæfni til að gegna því.",
+   "category": "science",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Strandgata 3, 600 Akureyri",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-19",
+   "applicationUrl": "https://alfred.is/starf/starf-a-rannsoknarstofu-4",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4940,
@@ -80,7 +99,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5170,
@@ -99,7 +118,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5100,
@@ -118,7 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5106,
@@ -137,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5094,
@@ -156,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5026,
@@ -175,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5055,
@@ -194,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5067,
@@ -213,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5072,
@@ -232,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5071,
@@ -251,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 5000,
@@ -270,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4989,
@@ -289,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4909,
@@ -327,7 +346,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4869,
@@ -346,7 +365,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4795,
@@ -365,7 +384,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4787,
@@ -384,7 +403,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4782,
@@ -460,7 +479,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4697,
@@ -517,7 +536,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4714,
@@ -555,7 +574,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4528,
@@ -612,7 +631,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4412,
@@ -726,7 +745,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4319,
@@ -745,7 +764,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4259,
@@ -10245,7 +10264,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 77,
@@ -10283,7 +10302,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 75,
@@ -10302,7 +10321,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 65,
@@ -10454,7 +10473,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 70,
@@ -10473,7 +10492,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 66,
@@ -10511,7 +10530,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 1361,
@@ -10834,7 +10853,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 55,
@@ -10929,7 +10948,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 38,
@@ -11024,7 +11043,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 2,
@@ -11043,7 +11062,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 14,
@@ -11081,7 +11100,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 4,
@@ -11100,7 +11119,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 9,
@@ -11119,7 +11138,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 12,
@@ -11138,7 +11157,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 13,
@@ -11195,7 +11214,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 8,
@@ -11214,7 +11233,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 6,
@@ -11233,7 +11252,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 1,
@@ -11252,7 +11271,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-20"
+   "lastVerified": "2026-12-21"
   },
   {
    "id": 10,
