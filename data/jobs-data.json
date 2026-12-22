@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-21T05:24:18+00:00",
+ "lastUpdated": "2026-12-22T05:25:11+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "version": "2.0.0",
-  "totalJobs": 684,
+  "totalJobs": 689,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -45,6 +45,101 @@
  },
  "jobs": [
   {
+   "id": 5279,
+   "company": "Rapyd Europe hf.",
+   "companyLogo": null,
+   "title": "Fulltrúi í þjónustuveri – Hlutastarf",
+   "description": "Rapyd leitar að þjónustulunduðum einstaklingi í hlutastarf í þjónustuveri. Viðkomandi þarf að geta hafið störf sem fyrst. Þjálfun tekur um tvo mánuði og fer fram bæði á dagvöktum og kvöldvöktum. Viðkomandi þarf að eiga auðvelt með að vinna sjálfstætt, sýna frumkvæði og vera tilbúinn að sinna fjölbreyttu starfi.\n\nRapyd er alþjóðlegt fjártæknifyrirtæki sem hóf starfsemi á Íslandi árið 2020. Rapyd styður við söluaðila, hugbúnaðarfyrirtæki og greiðsluþjónustuaðila um allan heim í því að þróa og virkja framúrskarandi fjártækni- og greiðslulausnir.",
+   "category": "customer-service",
+   "type": "part-time",
+   "experienceLevel": "mid",
+   "location": "Dalshraun 3, 220 Hafnarfjörður",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-21",
+   "applicationUrl": "https://alfred.is/starf/fulltrui-i-thjonustuveri-hlutastarf",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-22"
+  },
+  {
+   "id": 5283,
+   "company": "Alvotech hf",
+   "companyLogo": null,
+   "title": "Senior Technician",
+   "description": "Key Responsibilities:\n\n- Perform advanced troubleshooting, on manufacturing, laboratory, utility's equipment.\n\n- Lead preventive, predictive, and corrective maintenance activities to maximize equipment availability and reliability.\n\n- Serve as a subject matter expert for assigned utility and process systems.\n\n- Review and approve maintenance documentation, work orders, and technical records to ensure compliance with internal procedures and regulatory requirements.\n\n- Coordinate and supervise external contractors and service providers, ensuring work is completed safely, efficiently, and according to specifications.\n\n- Assist in developing maintenance strategies, standard operating procedures (SOPs), maintenance plans, and spare parts management programs.\n\n- Mentor and support junior technicians, sharing technical knowledge and best practices.\n\n- Participate in on-call support and emergency response activities as required.\n\nQualifications & Experience:\n\n- Technical experience within a pharmaceutical, biotechnology, food manufacturing, chemical, or other regulated industrial environment.\n\n- Strong knowledge of utility systems and building management systems.\n\n- Demonstrated experience troubleshooting complex mechanical, electrical, and control systems.\n\n- Experience with CMMS systems and maintenance planning processes.\n\n- Proven ability to lead technical activities and coordinate contractors and cross-functional teams.\n\n- Excellent problem-solving and analytical skills.\n\n- Strong communication skills in English, both written and verbal.\n\nPreferred Qualifications:\n\n- Experience working in pharmaceutical or biotechnology manufacturing facilities.\n\n- Journeyman certification, Master Craftsman qualification, or equivalent technical certification.\n\nWhat we offer:\n\n- An inspiring challenge to work with great co-workers on ambitious projects that change people's lives.\n\n- The chance to be a part of a global and fast-growing company.\n\n- An international work culture that encourages diversity, collaboration, and inclusion.\n\n- Positive, flexible, and innovative work environment.\n\n- Support for personal growth and internal career development.\n\n- Company social events and milestone celebrations.\n\n- Excellent in-house canteen and coffee house.\n\n- Exercise and well-being support for full-time employees.\n\n- On-site shower facility.\n\n- Transportation grant towards eco-friendly modes of travel for full-time employees.\n\n- Internet at home for full-time employees.\n\nAbout Us\n\nAt Alvotech, we are building a global biotechnology company with a clear purpose: to expand access to high-quality, affordable biologic medicines for patients worldwide. Our people are central to that mission. Across our global teams, we bring together expertise in science, manufacturing, quality and commercial operations to shape the future of biosimilars.\n\nWe offer a dynamic, fast-moving environment where curiosity, initiative and ownership are encouraged. Rooted in Icelandic values and operating on a global stage, we value collaboration, diversity and integrity across everything we do. Our teams work on meaningful challenges, contribute directly to patient impact, and grow alongside the business.\n\nWhether you are at the start of your career or looking to take your next step, Alvotech offers the opportunity to do work that matters, in a company driven by purpose and scale.\n\nIf you do not see a role that matches your experience today, we still welcome general applications from individuals who share our ambition and want to help improve access to biologic medicines worldwide.",
+   "category": "production",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Sæmundargata 15-19 15R, 101 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-21",
+   "applicationUrl": "https://alfred.is/starf/senior-technician",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-22"
+  },
+  {
+   "id": 5264,
+   "company": "Embla Medical | Össur",
+   "companyLogo": null,
+   "title": "Corporate Development Manager | Embla Medical",
+   "description": "Viltu taka þátt í verkefnum með það að markmiði að bæta hreyfanleika fólks?\n\nFjármálateymi Embla Medical leitar að metnaðarfullum aðila í starf Corporate Development Manager. Corporate Development Manager styður við allt M&A ferli félagsins, frá uppbyggingu verkefnapípu og framkvæmd viðskipta til samþættingar og eftirfylgni eftir kaup. Starfið er frábært tækifæri fyrir drífandi aðila með sterkan fjármálabakgrunn, skipulögð vinnubrögð og brennandi áhuga á gagnadrifnum vinnubrögðum og nýtingu gervigreindar.",
+   "category": "other",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Grjótháls 5, 110 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-21",
+   "applicationUrl": "https://alfred.is/starf/corporate-development-manager-embla-medical",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-22"
+  },
+  {
+   "id": 5282,
+   "company": "Atmonia ehf.",
+   "companyLogo": null,
+   "title": "Reyndur rafefnaverkfræðingur og verkefnastjóri",
+   "description": "🚀 Atmonia leitar að öflugum liðsfélaga!\n\nReyndur rafefnaverkfræðingur og verkefnastjóri\n\nSenior Electrochemical Engineer & Project Manager\n\nHefur þú brennandi áhuga á rafefnatækni, þróun hennar frá rannsóknarstofu yfir í iðnaðarferla og að umbreyta byltingarkenndum hugmyndum í raunverulegar lausnir?\n\nHjá Atmonia vinnum við að þróun nýrrar tækni til ammoníakframleiðslu sem leysir jarðefnaeldsneyti af hólmi og gerir sjálfbæra og dreifða framleiðslu á áburði og rafeldsneyti mögulega.\n\nAtmonia leiðir EASY-verkefnið, 2,5 milljóna evra rannsóknar- og þróunarverkefni sem hlaut styrk úr EIC Transition-áætlun Evrópska nýsköpunarráðsins fyrir tímabilið 2026–2029. Þetta er fyrsti styrkurinn úr EIC Transition-áætluninni sem íslenskt fyrirtæki hlýtur.\n\nVið leitum að reyndum verkfræðingi til að leiða næsta áfanga í tækniþróun fyrirtækisins. Verkefnið felst í að stækka og þróa rafgreiningarbúnað okkar frá rannsóknarstofustigi yfir í frumgerð og að lokum tilraunaverksmiðju, samhliða stjórnun metnaðarfullra evrópskra rannsóknar- og þróunarverkefna.\n\n🔬 Tækniþekking og reynsla\n\n- Hönnun, þróun og bestun rafgreiningarstafla (electrolyzer stacks).\n\n- Verkfræði rafefnakerfa, prófanir og sannprófun á virkni þeirra.\n\n- Tækniþróun, afkastabætur og yfirfærsla tækni á stærri skala.\n\n🌍 Reynsla af verkefnastjórnun\n\n- Stjórnun flókinna rannsóknar-, þróunar- og nýsköpunarverkefna.\n\n- Reynsla af styrkjaáætlunum Horizon Europe og Evrópska nýsköpunarráðsins (EIC).\n\n- Samhæfing alþjóðlegs samstarfs rannsóknaraðila og iðnfyrirtækja.\n\n- Samskipti við birgja, öflun íhluta, skilgreining tæknilegra krafna og samhæfing búnaðaröflunar vegna uppskalunar tækninnar.\n\n- Umsjón með verkþáttum, fjárhagsáætlunum, áföngum og skýrslugerð verkefna.\n\n- Þátttaka í gerð evrópskra styrkumsókna og öflun framtíðarfjármögnunar.\n\n🎯 Hverjum leitum við að?\n\nVið leitum að reyndum verkfræðingi með sterkan tæknilegan bakgrunn á sviði rafefnafræði, hönnunar rafgreiningarstafla eða skyldra verkfræðigreina.\n\nViðkomandi þarf að hafa:\n\n- Sannaða reynslu af þróun rafgreiningarbúnaðar.\n\n- Góða tæknilega þekkingu og getu til að leiða þróunarverkefni.\n\n- Hæfni og reynslu til að stýra alþjóðlegum samstarfsverkefnum með góðum árangri.\n\n💡 Hvers vegna Atmonia?\n\nVegna þess að við trúum því að byltingarkennd tækni verði til þar sem hæfileikaríkt fólk sameinar vísindalega forvitni, framúrskarandi verkfræðiþekkingu og metnað til að hafa raunveruleg áhrif.\n\nHjá Atmonia færð þú tækifæri til að taka ábyrgð, vinna með öflugu samstarfsfólki og alþjóðlegum samstarfsaðilum og taka beinan þátt í þróun tækni sem hefur möguleika á að hafa áhrif á heimsvísu.\n\n📍 Starfsstöð: Ísland\n\n📩 Hefur þú áhuga? Ekki hika við að sækja um strax!\n\nTökum höndum saman um að móta framtíð sjálfbærrar rafefnatækni!\n\n#Atmonia #Atvinna #Verkfræði #Rafefnafræði #Nýsköpun #HorizonEurope #EIC #CleanTech #Ammoníak #Sjálfbærni",
+   "category": "engineering",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Árleynir 8, 112 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-21",
+   "applicationUrl": "https://alfred.is/starf/reyndur-rafefnaverkfrdingur-og-verkefnastjori",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-22"
+  },
+  {
+   "id": 5253,
+   "company": "uiData ehf.",
+   "companyLogo": null,
+   "title": "Hugbúnaðarþróun | Gögn, viðskiptagreind og gervigreind",
+   "description": "Hefur þú brennandi áhuga á því hvernig gervigreind er að breyta heimi hugbúnaðarþróunar og viðskiptagreindar?\n\nHjá DataCentral gefst þér tækifæri til að taka þátt í að móta þá framtíð.\n\nDataCentral er íslenskt tæknifyrirtæki í örum vexti sem þróar hugbúnaðarlausn fyrir innlendan og alþjóðlegan markað. Lausnin gerir fyrirtækjum og stofnunum kleift að miðla gögnum, viðskiptagreind, hugbúnaðarlausnum og gervigreind á öruggan og einfaldan hátt.\n\nVið leitum að forvitnum og metnaðarfullum einstaklingi með reynslu af hugbúnaðarþróun sem vill slást í hópinn og taka virkan þátt í áframhaldandi þróun DataCentral ásamt innleiðingu lausna hjá viðskiptavinum okkar.\n\nStarfið sameinar hugbúnaðarþróun, gagnaverkfræði, viðskiptagreind og hagnýtingu gervigreindar.\n\nHelstu verkefni og ábyrgð\n\n- Áframhaldandi þróun og uppbygging DataCentral.\n\n- Hönnun og þróun nýrrar virkni í samstarfi við þróunarteymið.\n\n- Innleiðing DataCentral hjá innlendum og erlendum viðskiptavinum.\n\n- Samþætting kerfa, gagnagjafa og vefþjónusta (API).\n\n- Þróun viðskiptagreindarlausna með Microsoft Fabric og Power BI.\n\n- Hönnun og uppbygging gagnavöruhúsa og gagnaflæða.\n\n- Þróun gagnalíkana (Semantic Models) sem nýtast við greiningu gagna og hagnýtingu gervigreindar.\n\n- Mat á nýrri tækni og þróun lausna sem nýta gervigreind í hugbúnaðarþróun og gagnavinnslu.\n\nMenntunar- og hæfniskröfur\n\n- Háskólamenntun á sviði tölvunarfræði, hugbúnaðarverkfræði, gagnavísinda eða sambærileg menntun og reynsla sem nýtist í starfi.\n\n- Starfsreynsla af hugbúnaðarþróun eða gagnaverkfræði.\n\n- Góð þekking á forritun, gagnagrunnum og SQL.\n\n- Brennandi áhugi á þróun og hagnýtingu gervigreindar.\n\n- Áhugi á viðskiptagreind, gagnalíkönum og gagnaverkfræði.\n\n- Frumkvæði, sjálfstæði og hæfileiki til að tileinka sér nýja tækni.\n\n- Góð greiningarhæfni og lausnamiðuð hugsun.\n\n- Góð samskiptahæfni og geta til að vinna jafnt sjálfstætt sem í teymi.\n\nEftirfarandi þekking og reynsla er kostur\n\n- Microsoft Fabric og Power BI.\n\n- Skýjaumhverfi, einkum Microsoft Azure.\n\n- Python, C#, .NET eða TypeScript.\n\n- DAX og gagnalíkön (Semantic Models).\n\n- Gagnavöruhús, Lakehouse og ETL/ELT-ferlar.\n\n- API-tengingar og samþætting kerfa.\n\n- Stór mállíkön (LLM), AI Agents og MCP.\n\n- Hagnýting gervigreindar við hugbúnaðarþróun og sjálfvirknivæðingu.\n\nVið leggjum sérstaka áherslu á tæknilega forvitni, faglegan metnað og vilja til að fylgjast með og tileinka sér þær öru breytingar sem eiga sér stað á sviði hugbúnaðarþróunar, gervigreindar og viðskiptagreindar.\n\nHvað er í boði?\n\n- Fjölbreytt og krefjandi starf í íslensku tæknifyrirtæki í örum vexti.\n\n- Tækifæri til að hafa bein áhrif á þróun hugbúnaðar fyrir alþjóðlegan markað.\n\n- Náið samstarf við stofnendur og reynslumikið þróunarteymi.\n\n- Svigrúm til að prófa nýja tækni, þróa hugmyndir og koma þeim í framkvæmd.\n\n- Verkefni fyrir fjölbreytt fyrirtæki og stofnanir á Íslandi og erlendis.\n\n- Stuttar boðleiðir, mikið sjálfstæði og raunveruleg ábyrgð.\n\n- Tækifæri til faglegrar þróunar og til að móta eigið hlutverk samhliða vexti fyrirtækisins.\n\nUm DataCentral\n\nDataCentral er þróað af íslenska hugbúnaðarfyrirtækinu uiData ehf., sem var stofnað árið 2023.\n\nVið vinnum að því að einfalda hvernig fyrirtæki og stofnanir nýta og miðla gögnum, viðskiptagreind, hugbúnaði og gervigreind til starfsfólks, viðskiptavina og samstarfsaðila.\n\nVið störfum í alþjóðlegu umhverfi og meðal viðskiptavina okkar eru stór og smá fyrirtæki og opinberar stofnanir á Íslandi og í Danmörku.\n\nVið trúum því að gervigreind muni gjörbreyta því hvernig hugbúnaður er þróaður og hvernig fólk nálgast og nýtir gögn. Við ætlum að vera í fararbroddi þeirrar þróunar.\n\nUmsókn\n\nMeð umsókn skal fylgja ferilskrá og stutt kynningarbréf þar sem fram kemur reynsla, hæfni og áhugi umsækjanda á starfinu. Umsóknir sendist á netfangið\n\nFarið verður með allar umsóknir sem trúnaðarmál.",
+   "category": "engineering",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Smáratorg 3, 201 Kópavogur",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-21",
+   "applicationUrl": "https://alfred.is/starf/hugbunadarthroun-gogn-vidskiptagreind-og-gervigreind",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-22"
+  },
+  {
    "id": 5244,
    "company": "Abler - Sport Matters",
    "companyLogo": null,
@@ -61,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5246,
@@ -80,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4940,
@@ -99,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5170,
@@ -118,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5100,
@@ -137,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5106,
@@ -156,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5094,
@@ -175,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5026,
@@ -194,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5055,
@@ -213,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5067,
@@ -232,7 +327,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5072,
@@ -251,7 +346,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5071,
@@ -270,7 +365,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 5000,
@@ -289,7 +384,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4989,
@@ -308,7 +403,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4909,
@@ -346,7 +441,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4869,
@@ -365,7 +460,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4795,
@@ -384,7 +479,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4787,
@@ -402,7 +497,7 @@
    "applicationUrl": "https://alfred.is/starf/associate-scientist-dp-development",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-21"
   },
   {
@@ -479,7 +574,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4697,
@@ -536,7 +631,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4714,
@@ -574,7 +669,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4528,
@@ -630,7 +725,7 @@
    "applicationUrl": "https://alfred.is/starf/layout-engineer-9",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-21"
   },
   {
@@ -745,7 +840,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4319,
@@ -764,7 +859,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4259,
@@ -10264,7 +10359,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 77,
@@ -10302,7 +10397,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 75,
@@ -10321,7 +10416,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 65,
@@ -10473,7 +10568,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 70,
@@ -10492,7 +10587,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 66,
@@ -10530,7 +10625,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 1361,
@@ -10853,7 +10948,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 55,
@@ -10948,7 +11043,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 38,
@@ -11043,7 +11138,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 2,
@@ -11062,7 +11157,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 14,
@@ -11100,7 +11195,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 4,
@@ -11119,7 +11214,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 9,
@@ -11138,7 +11233,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 12,
@@ -11157,7 +11252,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 13,
@@ -11214,7 +11309,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 8,
@@ -11233,7 +11328,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 6,
@@ -11252,7 +11347,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 1,
@@ -11271,7 +11366,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-21"
+   "lastVerified": "2026-12-22"
   },
   {
    "id": 10,
