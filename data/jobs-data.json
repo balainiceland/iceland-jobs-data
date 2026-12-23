@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-22T05:25:11+00:00",
+ "lastUpdated": "2026-12-23T05:25:26+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "version": "2.0.0",
-  "totalJobs": 689,
+  "totalJobs": 692,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -45,6 +45,63 @@
  },
  "jobs": [
   {
+   "id": 5317,
+   "company": "Alvotech hf",
+   "companyLogo": null,
+   "title": "Customer Service Lead",
+   "description": "Alvotech is looking for a Customer Service Lead\nThe customer service lead is the single point of contact (sPoC) for internal and external customers / stakeholders and is responsible for order management and demand control as well as related KPIs and process improvements.\n\nMajor accountabilities\n\n• Operates as sPoC for internal and external customers / stakeholders regarding all demand and supply\n\nrelated aspects\n\n• Follows up on the commitments of deliveries complying with timelines and quantities agreed, such as\n\ntimely update of delivery dates in SAP, coordination and processing of order changes\n\n• Support monthly demand review by providing information regarding demand related changes, trends and\n\nlife cycle events on a 24 months horizon basis\n\n• Tracks backorders, including prioritization and bottleneck management\n\n• Monitors, analyzes and reports supply related KPIs, such as OTIF, backlog, backorder, lead time, MOQ\n\nadherence, ADS, etc., and triggers corrective and preventive actions, as necessary\n\n• Runs periodic alignment meetings with main customers to discuss current and future demand and supply\n\nrelated topics\n\n• Leads demand control activities, such as identification and correction / prevention of wrong demands in\n\nSAP like net requirements, lead time / MOQ violations, etc.\n\n• Leads the demand control meetings with tactical planners\n\n• Responsible for creating daily outbounds\n\n• Develops and drives development of process improvement activities\n\n• Escalates demand and supply related issues, as necessary\n\n• Monitors the delivery commitments in terms of quantities and timelines according to the Supply / Service\n\nLevel Agreements in place with customers\n\n• Creates and maintains track of customer relevant planning parameters versus actual performance (i.e.\n\nminimum order quantities MOQ, safety stock, lead times, remaining shelf life, maximum stock levels),\n\ncommunicates trending to customer and seeks alignment on required improvement steps / adaptions in\n\nagreements, as required\n\nCompetencies required to fulfill the employee responsibilities and work assignments:\n\n• An employee shall follow the job description that pertains to his/her position. In addition an employee\n\nshall follow the SOPs that pertains to his/her position.\n\n• An employee shall adhere to the company etiquette in all matters of behavior and manners. The employee\n\nshall take the initiative when solving a task assigned to him/her and do whatever is necessary to solve it.\n\n• It is important that an employee has the company values at heart in his/her work.\n\n• An employee shall be actively involved in tasks that involve other departments in the company, in addition\n\nto other tasks assigned to him/her.\n\n• Responsible for following the procedures that the company has established regarding environmental,\n\nhealth and safety issues.\n\nRole specific\n\n• Ability to lead in a complex matrix environment, dealing with continued change and conflicting priorities\n\n• Strong drive for results and strong team player\n\n• Effective communication incorporating soft skills\n\n• Stakeholder identification and management\n\nQualification and Experience\n\n• University degree in social sciences, technical or business discipline\n\n• Further training and experience in supply chain management (i.e. APICs), project management, operations\n\nmanagement, purchasing desirable\n\n• Languages: English, Icelandic a plus\n\n• Broad knowledge (minimum 5 years) in supply chain management\n\n• Experience in ERP and other software (SAP, MS Office etc.)\n\n• Strong customer and quality focus\n\n• Outstanding negotiation skills",
+   "category": "customer-service",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Sæmundargata 15-19 15R, 102 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-22",
+   "applicationUrl": "https://alfred.is/starf/customer-service-lead-2",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-23"
+  },
+  {
+   "id": 5319,
+   "company": "Optise",
+   "companyLogo": null,
+   "title": "Senior Fullstack Engineer (AI)",
+   "description": "Smíðaðu gervigreindina sem heldur áfram að bæta B2B vefi\n\nVið smíðum vefkerfi sem byggir á gervigreind og setur ekki bara upp vefsíður, heldur heldur áfram að bæta þær. Við sameinum gögn, okkar eigin rannsóknir og það sem við sjáum gerast á markaðnum. Við fylgjumst líka með því hvernig gervigreindar erindrekar (AI agents) eru að breyta því hvernig fólk finnur og velur fyrirtæki. Markmiðið er einfalt: vefurinn á að vera besti sölumaður fyrirtækisins og helsti drifkraftur vaxtar.\n\nYfir 40 fyrirtæki reka vefina sína á Optise í dag. Á bak við hvern þeirra eru erindrekar (AI agents) sem taka út vefinn, leggja til umbætur, skrifa síður og greinar og hjálpa viðskiptavininum að birtast í leitarvélum og í svörum gervigreindar.\n\nSem Senior Fullstack Engineer (AI) smíðar þú þessa erindreka (AI agents) og vöruna í kringum þá. Þetta er ekki rannsóknarstarf. Þú ert öflugur bakenda- eða full stack forritari sem smíðar með gervigreind á hverjum degi og skilar virkni frá upphafi til enda.",
+   "category": "engineering",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Borgartún 29, 105 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-22",
+   "applicationUrl": "https://alfred.is/starf/senior-fullstack-engineer-ai",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-23"
+  },
+  {
+   "id": 5304,
+   "company": "Alvotech hf",
+   "companyLogo": null,
+   "title": "Facilities Carpenter / Viðhaldsmaður á Fasteignasviði",
+   "description": "Viðhaldsmaður á Fasteignasviði\n\nAlvotech leitar að öflugum og lausnamiðuðum viðhaldsmanni til starfa á fasteignasviði fyrirtækisins.\n\nÍ starfinu felst daglegt viðhald og umsjón fasteigna Alvotech, þar á meðal almenn smíðavinna, viðgerðir, uppsetningar, breytingar á húsnæði og önnur tilfallandi verkefni tengd rekstri fasteigna.\n\nLeitað er að einstaklingi með sterkan faglegan grunn í smíðum, sjálfstæð vinnubrögð og ríka þjónustulund.\n\nHæfniskröfur\n\n- Sveinspróf í húsasmíði eða sambærileg iðnmenntun.\n\n- Meistararéttindi eru kostur.\n\n- Reynsla af viðhaldi, rekstri og umsjón fasteigna.\n\n- Góð tölvukunnátta og reynsla af notkun stafrænna verk- og viðhaldskerfa.\n\n- Skipulögð og fagleg vinnubrögð með ríka þjónustulund.\n\n- Góð samskipta- og samstarfshæfni.\n\n- Hæfni til að vinna sjálfstætt sem og í teymi.\n\n- Góð enskukunnátta, bæði í ræðu og riti.\n\n(English)\n\nFacilities Carpenter\n\nAlvotech is seeking a proactive and solution-oriented Facilities Engineer to join the company's Facilities Department. We are looking for an individual with a strong technical background in construction or a related field, who can work independently and is committed to delivering excellent service.\n\nScope and Responsibilities:\n\nThe role involves the day-to-day maintenance and operation of Alvotech's facilities, including\n\n- General carpentry work\n\n- Repairs\n\n- Installations\n\n- Facility modifications\n\n- Other tasks related to the maintenance and upkeep of company properties\n\nJob requirements:\n\n- Certification in carpentry or a comparable vocational qualification.\n\n- Master certification is considered an advantage.\n\n- Experience in facility maintenance, operations, and property management.\n\n- Good computer skills and experience using digital work order and maintenance management systems.\n\n- Organized and professional work methods with a strong customer-service mindset.\n\n- Strong communication and collaboration skills.\n\n- Ability to work both independently and as part of a team.\n\n- Good English skills, both written and spoken.\n\nWhat we offer:\n\n- An inspiring challenge to work with great co-workers on ambitious projects that change people's lives.\n\n- The chance to be a part of a global and fast-growing company.\n\n- An international work culture that encourages diversity, collaboration and inclusion.\n\n- Positive, flexible, and innovative work environment.\n\n- Support for personal growth and internal career development.\n\n- Company social events and milestone celebrations.\n\n- Excellent in-house canteen and coffee house.\n\n- Exercise and wellbeing support for full-time employees.\n\n- On-site shower facility.\n\n- Transportation grant towards eco-friendly modes of travel for full-time employees.\n\n- Internet at home for full-time employees.\n\nAbout Us\n\nAt Alvotech, we are building a global biotechnology company with a clear purpose: to expand access to high-quality, affordable biologic medicines for patients worldwide. Our people are central to that mission. Across our global teams, we bring together expertise in science, manufacturing, quality and commercial operations to shape the future of biosimilars.\n\nWe offer a dynamic, fast-moving environment where curiosity, initiative and ownership are encouraged. Rooted in Icelandic values and operating on a global stage, we value collaboration, diversity and integrity across everything we do. Our teams work on meaningful challenges, contribute directly to patient impact, and grow alongside the business.\n\nWhether you are at the start of your career or looking to take your next step, Alvotech offers the opportunity to do work that matters, in a company driven by purpose and scale.\n\nIf you do not see a role that matches your experience today, we still welcome general applications from individuals who share our ambition and want to help improve access to biologic medicines worldwide.",
+   "category": "production",
+   "type": "full-time",
+   "experienceLevel": "mid",
+   "location": "Sæmundargata 15-19 15R, 101 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-22",
+   "applicationUrl": "https://alfred.is/starf/facilities-carpenter-vidhaldsmadur-a-fasteignasvidi-1",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-23"
+  },
+  {
    "id": 5279,
    "company": "Rapyd Europe hf.",
    "companyLogo": null,
@@ -52,7 +109,7 @@
    "description": "Rapyd leitar að þjónustulunduðum einstaklingi í hlutastarf í þjónustuveri. Viðkomandi þarf að geta hafið störf sem fyrst. Þjálfun tekur um tvo mánuði og fer fram bæði á dagvöktum og kvöldvöktum. Viðkomandi þarf að eiga auðvelt með að vinna sjálfstætt, sýna frumkvæði og vera tilbúinn að sinna fjölbreyttu starfi.\n\nRapyd er alþjóðlegt fjártæknifyrirtæki sem hóf starfsemi á Íslandi árið 2020. Rapyd styður við söluaðila, hugbúnaðarfyrirtæki og greiðsluþjónustuaðila um allan heim í því að þróa og virkja framúrskarandi fjártækni- og greiðslulausnir.",
    "category": "customer-service",
    "type": "part-time",
-   "experienceLevel": "mid",
+   "experienceLevel": "entry",
    "location": "Dalshraun 3, 220 Hafnarfjörður",
    "remote": "onsite",
    "salary": null,
@@ -61,26 +118,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
-  },
-  {
-   "id": 5283,
-   "company": "Alvotech hf",
-   "companyLogo": null,
-   "title": "Senior Technician",
-   "description": "Key Responsibilities:\n\n- Perform advanced troubleshooting, on manufacturing, laboratory, utility's equipment.\n\n- Lead preventive, predictive, and corrective maintenance activities to maximize equipment availability and reliability.\n\n- Serve as a subject matter expert for assigned utility and process systems.\n\n- Review and approve maintenance documentation, work orders, and technical records to ensure compliance with internal procedures and regulatory requirements.\n\n- Coordinate and supervise external contractors and service providers, ensuring work is completed safely, efficiently, and according to specifications.\n\n- Assist in developing maintenance strategies, standard operating procedures (SOPs), maintenance plans, and spare parts management programs.\n\n- Mentor and support junior technicians, sharing technical knowledge and best practices.\n\n- Participate in on-call support and emergency response activities as required.\n\nQualifications & Experience:\n\n- Technical experience within a pharmaceutical, biotechnology, food manufacturing, chemical, or other regulated industrial environment.\n\n- Strong knowledge of utility systems and building management systems.\n\n- Demonstrated experience troubleshooting complex mechanical, electrical, and control systems.\n\n- Experience with CMMS systems and maintenance planning processes.\n\n- Proven ability to lead technical activities and coordinate contractors and cross-functional teams.\n\n- Excellent problem-solving and analytical skills.\n\n- Strong communication skills in English, both written and verbal.\n\nPreferred Qualifications:\n\n- Experience working in pharmaceutical or biotechnology manufacturing facilities.\n\n- Journeyman certification, Master Craftsman qualification, or equivalent technical certification.\n\nWhat we offer:\n\n- An inspiring challenge to work with great co-workers on ambitious projects that change people's lives.\n\n- The chance to be a part of a global and fast-growing company.\n\n- An international work culture that encourages diversity, collaboration, and inclusion.\n\n- Positive, flexible, and innovative work environment.\n\n- Support for personal growth and internal career development.\n\n- Company social events and milestone celebrations.\n\n- Excellent in-house canteen and coffee house.\n\n- Exercise and well-being support for full-time employees.\n\n- On-site shower facility.\n\n- Transportation grant towards eco-friendly modes of travel for full-time employees.\n\n- Internet at home for full-time employees.\n\nAbout Us\n\nAt Alvotech, we are building a global biotechnology company with a clear purpose: to expand access to high-quality, affordable biologic medicines for patients worldwide. Our people are central to that mission. Across our global teams, we bring together expertise in science, manufacturing, quality and commercial operations to shape the future of biosimilars.\n\nWe offer a dynamic, fast-moving environment where curiosity, initiative and ownership are encouraged. Rooted in Icelandic values and operating on a global stage, we value collaboration, diversity and integrity across everything we do. Our teams work on meaningful challenges, contribute directly to patient impact, and grow alongside the business.\n\nWhether you are at the start of your career or looking to take your next step, Alvotech offers the opportunity to do work that matters, in a company driven by purpose and scale.\n\nIf you do not see a role that matches your experience today, we still welcome general applications from individuals who share our ambition and want to help improve access to biologic medicines worldwide.",
-   "category": "production",
-   "type": "full-time",
-   "experienceLevel": "mid",
-   "location": "Sæmundargata 15-19 15R, 101 Reykjavík",
-   "remote": "onsite",
-   "salary": null,
-   "postedDate": "2026-12-21",
-   "applicationUrl": "https://alfred.is/starf/senior-technician",
-   "featured": false,
-   "startup": true,
-   "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5264,
@@ -99,26 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
-  },
-  {
-   "id": 5282,
-   "company": "Atmonia ehf.",
-   "companyLogo": null,
-   "title": "Reyndur rafefnaverkfræðingur og verkefnastjóri",
-   "description": "🚀 Atmonia leitar að öflugum liðsfélaga!\n\nReyndur rafefnaverkfræðingur og verkefnastjóri\n\nSenior Electrochemical Engineer & Project Manager\n\nHefur þú brennandi áhuga á rafefnatækni, þróun hennar frá rannsóknarstofu yfir í iðnaðarferla og að umbreyta byltingarkenndum hugmyndum í raunverulegar lausnir?\n\nHjá Atmonia vinnum við að þróun nýrrar tækni til ammoníakframleiðslu sem leysir jarðefnaeldsneyti af hólmi og gerir sjálfbæra og dreifða framleiðslu á áburði og rafeldsneyti mögulega.\n\nAtmonia leiðir EASY-verkefnið, 2,5 milljóna evra rannsóknar- og þróunarverkefni sem hlaut styrk úr EIC Transition-áætlun Evrópska nýsköpunarráðsins fyrir tímabilið 2026–2029. Þetta er fyrsti styrkurinn úr EIC Transition-áætluninni sem íslenskt fyrirtæki hlýtur.\n\nVið leitum að reyndum verkfræðingi til að leiða næsta áfanga í tækniþróun fyrirtækisins. Verkefnið felst í að stækka og þróa rafgreiningarbúnað okkar frá rannsóknarstofustigi yfir í frumgerð og að lokum tilraunaverksmiðju, samhliða stjórnun metnaðarfullra evrópskra rannsóknar- og þróunarverkefna.\n\n🔬 Tækniþekking og reynsla\n\n- Hönnun, þróun og bestun rafgreiningarstafla (electrolyzer stacks).\n\n- Verkfræði rafefnakerfa, prófanir og sannprófun á virkni þeirra.\n\n- Tækniþróun, afkastabætur og yfirfærsla tækni á stærri skala.\n\n🌍 Reynsla af verkefnastjórnun\n\n- Stjórnun flókinna rannsóknar-, þróunar- og nýsköpunarverkefna.\n\n- Reynsla af styrkjaáætlunum Horizon Europe og Evrópska nýsköpunarráðsins (EIC).\n\n- Samhæfing alþjóðlegs samstarfs rannsóknaraðila og iðnfyrirtækja.\n\n- Samskipti við birgja, öflun íhluta, skilgreining tæknilegra krafna og samhæfing búnaðaröflunar vegna uppskalunar tækninnar.\n\n- Umsjón með verkþáttum, fjárhagsáætlunum, áföngum og skýrslugerð verkefna.\n\n- Þátttaka í gerð evrópskra styrkumsókna og öflun framtíðarfjármögnunar.\n\n🎯 Hverjum leitum við að?\n\nVið leitum að reyndum verkfræðingi með sterkan tæknilegan bakgrunn á sviði rafefnafræði, hönnunar rafgreiningarstafla eða skyldra verkfræðigreina.\n\nViðkomandi þarf að hafa:\n\n- Sannaða reynslu af þróun rafgreiningarbúnaðar.\n\n- Góða tæknilega þekkingu og getu til að leiða þróunarverkefni.\n\n- Hæfni og reynslu til að stýra alþjóðlegum samstarfsverkefnum með góðum árangri.\n\n💡 Hvers vegna Atmonia?\n\nVegna þess að við trúum því að byltingarkennd tækni verði til þar sem hæfileikaríkt fólk sameinar vísindalega forvitni, framúrskarandi verkfræðiþekkingu og metnað til að hafa raunveruleg áhrif.\n\nHjá Atmonia færð þú tækifæri til að taka ábyrgð, vinna með öflugu samstarfsfólki og alþjóðlegum samstarfsaðilum og taka beinan þátt í þróun tækni sem hefur möguleika á að hafa áhrif á heimsvísu.\n\n📍 Starfsstöð: Ísland\n\n📩 Hefur þú áhuga? Ekki hika við að sækja um strax!\n\nTökum höndum saman um að móta framtíð sjálfbærrar rafefnatækni!\n\n#Atmonia #Atvinna #Verkfræði #Rafefnafræði #Nýsköpun #HorizonEurope #EIC #CleanTech #Ammoníak #Sjálfbærni",
-   "category": "engineering",
-   "type": "full-time",
-   "experienceLevel": "mid",
-   "location": "Árleynir 8, 112 Reykjavík",
-   "remote": "onsite",
-   "salary": null,
-   "postedDate": "2026-12-21",
-   "applicationUrl": "https://alfred.is/starf/reyndur-rafefnaverkfrdingur-og-verkefnastjori",
-   "featured": false,
-   "startup": true,
-   "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5253,
@@ -137,7 +156,45 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
+  },
+  {
+   "id": 5283,
+   "company": "Alvotech hf",
+   "companyLogo": null,
+   "title": "Senior Technician",
+   "description": "Key Responsibilities:\n\n- Perform advanced troubleshooting, on manufacturing, laboratory, utility's equipment.\n\n- Lead preventive, predictive, and corrective maintenance activities to maximize equipment availability and reliability.\n\n- Serve as a subject matter expert for assigned utility and process systems.\n\n- Review and approve maintenance documentation, work orders, and technical records to ensure compliance with internal procedures and regulatory requirements.\n\n- Coordinate and supervise external contractors and service providers, ensuring work is completed safely, efficiently, and according to specifications.\n\n- Assist in developing maintenance strategies, standard operating procedures (SOPs), maintenance plans, and spare parts management programs.\n\n- Mentor and support junior technicians, sharing technical knowledge and best practices.\n\n- Participate in on-call support and emergency response activities as required.\n\nQualifications & Experience:\n\n- Technical experience within a pharmaceutical, biotechnology, food manufacturing, chemical, or other regulated industrial environment.\n\n- Strong knowledge of utility systems and building management systems.\n\n- Demonstrated experience troubleshooting complex mechanical, electrical, and control systems.\n\n- Experience with CMMS systems and maintenance planning processes.\n\n- Proven ability to lead technical activities and coordinate contractors and cross-functional teams.\n\n- Excellent problem-solving and analytical skills.\n\n- Strong communication skills in English, both written and verbal.\n\nPreferred Qualifications:\n\n- Experience working in pharmaceutical or biotechnology manufacturing facilities.\n\n- Journeyman certification, Master Craftsman qualification, or equivalent technical certification.\n\nWhat we offer:\n\n- An inspiring challenge to work with great co-workers on ambitious projects that change people's lives.\n\n- The chance to be a part of a global and fast-growing company.\n\n- An international work culture that encourages diversity, collaboration, and inclusion.\n\n- Positive, flexible, and innovative work environment.\n\n- Support for personal growth and internal career development.\n\n- Company social events and milestone celebrations.\n\n- Excellent in-house canteen and coffee house.\n\n- Exercise and well-being support for full-time employees.\n\n- On-site shower facility.\n\n- Transportation grant towards eco-friendly modes of travel for full-time employees.\n\n- Internet at home for full-time employees.\n\nAbout Us\n\nAt Alvotech, we are building a global biotechnology company with a clear purpose: to expand access to high-quality, affordable biologic medicines for patients worldwide. Our people are central to that mission. Across our global teams, we bring together expertise in science, manufacturing, quality and commercial operations to shape the future of biosimilars.\n\nWe offer a dynamic, fast-moving environment where curiosity, initiative and ownership are encouraged. Rooted in Icelandic values and operating on a global stage, we value collaboration, diversity and integrity across everything we do. Our teams work on meaningful challenges, contribute directly to patient impact, and grow alongside the business.\n\nWhether you are at the start of your career or looking to take your next step, Alvotech offers the opportunity to do work that matters, in a company driven by purpose and scale.\n\nIf you do not see a role that matches your experience today, we still welcome general applications from individuals who share our ambition and want to help improve access to biologic medicines worldwide.",
+   "category": "production",
+   "type": "full-time",
+   "experienceLevel": "senior",
+   "location": "Sæmundargata 15-19 15R, 101 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-21",
+   "applicationUrl": "https://alfred.is/starf/senior-technician",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-23"
+  },
+  {
+   "id": 5282,
+   "company": "Atmonia ehf.",
+   "companyLogo": null,
+   "title": "Reyndur rafefnaverkfræðingur og verkefnastjóri",
+   "description": "🚀 Atmonia leitar að öflugum liðsfélaga!\n\nReyndur rafefnaverkfræðingur og verkefnastjóri\n\nSenior Electrochemical Engineer & Project Manager\n\nHefur þú brennandi áhuga á rafefnatækni, þróun hennar frá rannsóknarstofu yfir í iðnaðarferla og að umbreyta byltingarkenndum hugmyndum í raunverulegar lausnir?\n\nHjá Atmonia vinnum við að þróun nýrrar tækni til ammoníakframleiðslu sem leysir jarðefnaeldsneyti af hólmi og gerir sjálfbæra og dreifða framleiðslu á áburði og rafeldsneyti mögulega.\n\nAtmonia leiðir EASY-verkefnið, 2,5 milljóna evra rannsóknar- og þróunarverkefni sem hlaut styrk úr EIC Transition-áætlun Evrópska nýsköpunarráðsins fyrir tímabilið 2026–2029. Þetta er fyrsti styrkurinn úr EIC Transition-áætluninni sem íslenskt fyrirtæki hlýtur.\n\nVið leitum að reyndum verkfræðingi til að leiða næsta áfanga í tækniþróun fyrirtækisins. Verkefnið felst í að stækka og þróa rafgreiningarbúnað okkar frá rannsóknarstofustigi yfir í frumgerð og að lokum tilraunaverksmiðju, samhliða stjórnun metnaðarfullra evrópskra rannsóknar- og þróunarverkefna.\n\n🔬 Tækniþekking og reynsla\n\n- Hönnun, þróun og bestun rafgreiningarstafla (electrolyzer stacks).\n\n- Verkfræði rafefnakerfa, prófanir og sannprófun á virkni þeirra.\n\n- Tækniþróun, afkastabætur og yfirfærsla tækni á stærri skala.\n\n🌍 Reynsla af verkefnastjórnun\n\n- Stjórnun flókinna rannsóknar-, þróunar- og nýsköpunarverkefna.\n\n- Reynsla af styrkjaáætlunum Horizon Europe og Evrópska nýsköpunarráðsins (EIC).\n\n- Samhæfing alþjóðlegs samstarfs rannsóknaraðila og iðnfyrirtækja.\n\n- Samskipti við birgja, öflun íhluta, skilgreining tæknilegra krafna og samhæfing búnaðaröflunar vegna uppskalunar tækninnar.\n\n- Umsjón með verkþáttum, fjárhagsáætlunum, áföngum og skýrslugerð verkefna.\n\n- Þátttaka í gerð evrópskra styrkumsókna og öflun framtíðarfjármögnunar.\n\n🎯 Hverjum leitum við að?\n\nVið leitum að reyndum verkfræðingi með sterkan tæknilegan bakgrunn á sviði rafefnafræði, hönnunar rafgreiningarstafla eða skyldra verkfræðigreina.\n\nViðkomandi þarf að hafa:\n\n- Sannaða reynslu af þróun rafgreiningarbúnaðar.\n\n- Góða tæknilega þekkingu og getu til að leiða þróunarverkefni.\n\n- Hæfni og reynslu til að stýra alþjóðlegum samstarfsverkefnum með góðum árangri.\n\n💡 Hvers vegna Atmonia?\n\nVegna þess að við trúum því að byltingarkennd tækni verði til þar sem hæfileikaríkt fólk sameinar vísindalega forvitni, framúrskarandi verkfræðiþekkingu og metnað til að hafa raunveruleg áhrif.\n\nHjá Atmonia færð þú tækifæri til að taka ábyrgð, vinna með öflugu samstarfsfólki og alþjóðlegum samstarfsaðilum og taka beinan þátt í þróun tækni sem hefur möguleika á að hafa áhrif á heimsvísu.\n\n📍 Starfsstöð: Ísland\n\n📩 Hefur þú áhuga? Ekki hika við að sækja um strax!\n\nTökum höndum saman um að móta framtíð sjálfbærrar rafefnatækni!\n\n#Atmonia #Atvinna #Verkfræði #Rafefnafræði #Nýsköpun #HorizonEurope #EIC #CleanTech #Ammoníak #Sjálfbærni",
+   "category": "engineering",
+   "type": "full-time",
+   "experienceLevel": "senior",
+   "location": "Árleynir 8, 112 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-21",
+   "applicationUrl": "https://alfred.is/starf/reyndur-rafefnaverkfrdingur-og-verkefnastjori",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5244,
@@ -156,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5246,
@@ -175,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4940,
@@ -193,7 +250,7 @@
    "applicationUrl": "https://alfred.is/starf/serfrdingur-i-gildingum-hja-coripharma",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-22"
   },
   {
@@ -213,7 +270,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5100,
@@ -232,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5106,
@@ -251,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5094,
@@ -270,7 +327,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5026,
@@ -289,7 +346,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5055,
@@ -308,7 +365,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5067,
@@ -327,7 +384,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5072,
@@ -346,7 +403,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5071,
@@ -365,7 +422,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 5000,
@@ -384,7 +441,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4989,
@@ -403,7 +460,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4909,
@@ -441,7 +498,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4869,
@@ -460,7 +517,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4795,
@@ -479,7 +536,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4787,
@@ -573,7 +630,7 @@
    "applicationUrl": "https://alfred.is/starf/facilities-engineer",
    "featured": false,
    "startup": true,
-   "status": "active",
+   "status": "filled",
    "lastVerified": "2026-12-22"
   },
   {
@@ -631,7 +688,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4714,
@@ -669,7 +726,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4528,
@@ -840,7 +897,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4319,
@@ -859,7 +916,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4259,
@@ -10359,7 +10416,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 77,
@@ -10397,7 +10454,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 75,
@@ -10416,7 +10473,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 65,
@@ -10568,7 +10625,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 70,
@@ -10587,7 +10644,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 66,
@@ -10625,7 +10682,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 1361,
@@ -10948,7 +11005,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 55,
@@ -11043,7 +11100,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 38,
@@ -11138,7 +11195,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 2,
@@ -11157,7 +11214,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 14,
@@ -11195,7 +11252,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 4,
@@ -11214,7 +11271,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 9,
@@ -11233,7 +11290,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 12,
@@ -11252,7 +11309,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 13,
@@ -11309,7 +11366,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 8,
@@ -11328,7 +11385,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 6,
@@ -11347,7 +11404,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 1,
@@ -11366,7 +11423,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-22"
+   "lastVerified": "2026-12-23"
   },
   {
    "id": 10,

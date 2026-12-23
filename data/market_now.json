@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-22T05:25:05+00:00",
-  "open_postings": 535,
-  "open_postings_before_merging": 587,
-  "classified_open_postings": 493,
+  "generated_at": "2026-12-23T05:25:20+00:00",
+  "open_postings": 550,
+  "open_postings_before_merging": 599,
+  "classified_open_postings": 508,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 180
+      "postings": 189
     },
     {
       "code": "5",
       "title": "Service and Sales Workers",
-      "postings": 85
+      "postings": 86
     },
     {
       "code": "3",
       "title": "Technicians and Associate Professionals",
-      "postings": 74
+      "postings": 75
     },
     {
       "code": "1",
       "title": "Managers",
-      "postings": 56
+      "postings": 58
     },
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 43
+      "postings": 44
     },
     {
       "code": "9",
       "title": "Elementary Occupations",
-      "postings": 21
+      "postings": 20
     },
     {
       "code": "8",
@@ -42,30 +42,30 @@
     {
       "code": "4",
       "title": "Clerical Support Workers",
-      "postings": 14
+      "postings": 15
     },
     {
       "code": "6",
       "title": "Skilled Agricultural, Forestry and Fishery Workers",
-      "postings": 5
+      "postings": 6
     }
   ],
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 242
+      "postings": 245
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 112
+      "postings": 115
     },
     {
       "gradient": "Exposed: Gradient 2",
-      "postings": 48
+      "postings": 50
     },
     {
       "gradient": "Exposed: Gradient 3",
-      "postings": 41
+      "postings": 47
     },
     {
       "gradient": "Exposed: Gradient 1",
@@ -73,7 +73,7 @@
     },
     {
       "gradient": "Exposed: Gradient 4",
-      "postings": 10
+      "postings": 11
     }
   ],
   "top_occupations": [
@@ -92,13 +92,6 @@
       "gradient_2025": "Exposed: Gradient 1"
     },
     {
-      "isco_code": "2342",
-      "title": "Early Childhood Educators",
-      "postings": 18,
-      "genai_exposure_2025": 0.21,
-      "gradient_2025": "Not Exposed"
-    },
-    {
       "isco_code": "5322",
       "title": "Home-based Personal Care Workers",
       "postings": 18,
@@ -106,31 +99,31 @@
       "gradient_2025": "Minimal Exposure"
     },
     {
+      "isco_code": "2342",
+      "title": "Early Childhood Educators",
+      "postings": 17,
+      "genai_exposure_2025": 0.21,
+      "gradient_2025": "Not Exposed"
+    },
+    {
       "isco_code": "3221",
       "title": "Nursing Associate Professionals",
-      "postings": 14,
+      "postings": 13,
       "genai_exposure_2025": 0.22,
       "gradient_2025": "Minimal Exposure"
     },
     {
       "isco_code": "2211",
       "title": "Generalist Medical Practitioners",
-      "postings": 11,
+      "postings": 12,
       "genai_exposure_2025": 0.29,
       "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "7231",
       "title": "Motor Vehicle Mechanics and Repairers",
-      "postings": 11,
+      "postings": 12,
       "genai_exposure_2025": 0.18,
-      "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "9112",
-      "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
-      "postings": 10,
-      "genai_exposure_2025": 0.12,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -141,11 +134,11 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "7233",
-      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
-      "postings": 9,
-      "genai_exposure_2025": 0.17,
-      "gradient_2025": "Not Exposed"
+      "isco_code": "2512",
+      "title": "Software Developers",
+      "postings": 10,
+      "genai_exposure_2025": 0.53,
+      "gradient_2025": "Exposed: Gradient 3"
     },
     {
       "isco_code": "5312",
@@ -162,11 +155,18 @@
       "gradient_2025": "Exposed: Gradient 3"
     },
     {
-      "isco_code": "2512",
-      "title": "Software Developers",
+      "isco_code": "9112",
+      "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
       "postings": 8,
-      "genai_exposure_2025": 0.53,
-      "gradient_2025": "Exposed: Gradient 3"
+      "genai_exposure_2025": 0.12,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "7233",
+      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
+      "postings": 8,
+      "genai_exposure_2025": 0.17,
+      "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "2634",
@@ -176,38 +176,38 @@
       "gradient_2025": "Exposed: Gradient 1"
     },
     {
+      "isco_code": "2212",
+      "title": "Specialist Medical Practitioners",
+      "postings": 7,
+      "genai_exposure_2025": 0.27,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2635",
+      "title": "Social Work and Counselling Professionals",
+      "postings": 6,
+      "genai_exposure_2025": 0.28,
+      "gradient_2025": "Not Exposed"
+    },
+    {
       "isco_code": "5120",
       "title": "Cooks",
-      "postings": 7,
+      "postings": 6,
       "genai_exposure_2025": 0.18,
       "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "2352",
       "title": "Special Needs Teachers",
-      "postings": 7,
+      "postings": 6,
       "genai_exposure_2025": 0.28,
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "2212",
-      "title": "Specialist Medical Practitioners",
+      "isco_code": "5321",
+      "title": "Health Care Assistants",
       "postings": 6,
-      "genai_exposure_2025": 0.27,
-      "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "4311",
-      "title": "Accounting and Bookkeeping Clerks",
-      "postings": 6,
-      "genai_exposure_2025": 0.64,
-      "gradient_2025": "Exposed: Gradient 4"
-    },
-    {
-      "isco_code": "2330",
-      "title": "Secondary Education Teachers",
-      "postings": 5,
-      "genai_exposure_2025": 0.3,
+      "genai_exposure_2025": 0.14,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -219,13 +219,13 @@
     }
   ],
   "ai": {
-    "postings_mentioning_ai": 26,
-    "share_mentioning_ai": 0.049,
-    "ai_roles": 3,
+    "postings_mentioning_ai": 29,
+    "share_mentioning_ai": 0.053,
+    "ai_roles": 4,
     "top_ai_skills": [
       {
         "skill": "ai agents",
-        "postings": 2
+        "postings": 4
       },
       {
         "skill": "ai coding and analysis tools",
@@ -237,6 +237,14 @@
       },
       {
         "skill": "preparing data for predictive models",
+        "postings": 1
+      },
+      {
+        "skill": "using ai in daily work",
+        "postings": 1
+      },
+      {
+        "skill": "applying ai and automation to decision-making and analysis",
         "postings": 1
       },
       {
@@ -253,14 +261,6 @@
       },
       {
         "skill": "ai apis and automation",
-        "postings": 1
-      },
-      {
-        "skill": "ai sdks",
-        "postings": 1
-      },
-      {
-        "skill": "managing ai-driven monitoring systems",
         "postings": 1
       }
     ],

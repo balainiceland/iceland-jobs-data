@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-22T05:25:05+00:00",
+  "generated_at": "2026-12-23T05:25:20+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 535,
-  "coverage": 0.283,
+  "our_open_jobs": 550,
+  "coverage": 0.291,
   "jobs_without_sector": 11,
   "sectors": [
     {
       "code": "1",
       "sector": "Agriculture, forestry and fishing",
       "official_vacancies": 70,
-      "our_open_jobs": 10,
-      "coverage": 0.143
+      "our_open_jobs": 9,
+      "coverage": 0.129
     },
     {
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 170,
-      "our_open_jobs": 54,
-      "coverage": 0.318
+      "our_open_jobs": 59,
+      "coverage": 0.347
     },
     {
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 400,
-      "our_open_jobs": 23,
-      "coverage": 0.058
+      "our_open_jobs": 24,
+      "coverage": 0.06
     },
     {
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 600,
-      "our_open_jobs": 94,
-      "coverage": 0.157
+      "our_open_jobs": 97,
+      "coverage": 0.162
     },
     {
       "code": "6",
@@ -60,30 +60,30 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 190,
-      "our_open_jobs": 33,
-      "coverage": 0.174
+      "our_open_jobs": 32,
+      "coverage": 0.168
     },
     {
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 260,
-      "our_open_jobs": 247,
-      "coverage": 0.95
+      "our_open_jobs": 256,
+      "coverage": 0.985
     },
     {
       "code": "11",
       "sector": "Arts, recreation and other services",
       "official_vacancies": 140,
-      "our_open_jobs": 20,
-      "coverage": 0.143
+      "our_open_jobs": 19,
+      "coverage": 0.136
     }
   ],
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 67,
+      "days_observed": 68,
       "complete": false,
-      "avg_open_jobs": 549.3,
+      "avg_open_jobs": 549.4,
       "official_vacancies": null,
       "coverage": null
     }
