@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T05:25:20+00:00",
-  "open_postings": 550,
-  "open_postings_before_merging": 599,
-  "classified_open_postings": 508,
+  "generated_at": "2026-12-24T05:24:44+00:00",
+  "open_postings": 548,
+  "open_postings_before_merging": 597,
+  "classified_open_postings": 531,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 189
+      "postings": 192
     },
     {
       "code": "5",
@@ -17,32 +17,32 @@
     {
       "code": "3",
       "title": "Technicians and Associate Professionals",
-      "postings": 75
+      "postings": 83
     },
     {
       "code": "1",
       "title": "Managers",
-      "postings": 58
+      "postings": 67
     },
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 44
+      "postings": 47
     },
     {
       "code": "9",
       "title": "Elementary Occupations",
-      "postings": 20
-    },
-    {
-      "code": "8",
-      "title": "Plant and Machine Operators, and Assemblers",
-      "postings": 15
+      "postings": 21
     },
     {
       "code": "4",
       "title": "Clerical Support Workers",
       "postings": 15
+    },
+    {
+      "code": "8",
+      "title": "Plant and Machine Operators, and Assemblers",
+      "postings": 14
     },
     {
       "code": "6",
@@ -53,23 +53,23 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 245
+      "postings": 256
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 115
+      "postings": 125
+    },
+    {
+      "gradient": "Exposed: Gradient 3",
+      "postings": 53
     },
     {
       "gradient": "Exposed: Gradient 2",
       "postings": 50
     },
     {
-      "gradient": "Exposed: Gradient 3",
-      "postings": 47
-    },
-    {
       "gradient": "Exposed: Gradient 1",
-      "postings": 40
+      "postings": 36
     },
     {
       "gradient": "Exposed: Gradient 4",
@@ -87,7 +87,7 @@
     {
       "isco_code": "5223",
       "title": "Shop Sales Assistants",
-      "postings": 22,
+      "postings": 19,
       "genai_exposure_2025": 0.38,
       "gradient_2025": "Exposed: Gradient 1"
     },
@@ -108,7 +108,7 @@
     {
       "isco_code": "3221",
       "title": "Nursing Associate Professionals",
-      "postings": 13,
+      "postings": 15,
       "genai_exposure_2025": 0.22,
       "gradient_2025": "Minimal Exposure"
     },
@@ -127,45 +127,38 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "2341",
-      "title": "Primary School Teachers",
-      "postings": 10,
-      "genai_exposure_2025": 0.26,
-      "gradient_2025": "Not Exposed"
-    },
-    {
       "isco_code": "2512",
       "title": "Software Developers",
-      "postings": 10,
+      "postings": 11,
       "genai_exposure_2025": 0.53,
       "gradient_2025": "Exposed: Gradient 3"
     },
     {
       "isco_code": "5312",
       "title": "Teachers' Aides",
-      "postings": 9,
+      "postings": 10,
       "genai_exposure_2025": 0.24,
       "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "2431",
       "title": "Advertising and Marketing Professionals",
-      "postings": 9,
+      "postings": 10,
       "genai_exposure_2025": 0.55,
       "gradient_2025": "Exposed: Gradient 3"
+    },
+    {
+      "isco_code": "7233",
+      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
+      "postings": 9,
+      "genai_exposure_2025": 0.17,
+      "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "9112",
       "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
       "postings": 8,
       "genai_exposure_2025": 0.12,
-      "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "7233",
-      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
-      "postings": 8,
-      "genai_exposure_2025": 0.17,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -176,17 +169,38 @@
       "gradient_2025": "Exposed: Gradient 1"
     },
     {
-      "isco_code": "2212",
-      "title": "Specialist Medical Practitioners",
+      "isco_code": "2341",
+      "title": "Primary School Teachers",
       "postings": 7,
-      "genai_exposure_2025": 0.27,
+      "genai_exposure_2025": 0.26,
       "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "2635",
       "title": "Social Work and Counselling Professionals",
-      "postings": 6,
+      "postings": 7,
       "genai_exposure_2025": 0.28,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2352",
+      "title": "Special Needs Teachers",
+      "postings": 7,
+      "genai_exposure_2025": 0.28,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2212",
+      "title": "Specialist Medical Practitioners",
+      "postings": 6,
+      "genai_exposure_2025": 0.27,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "3434",
+      "title": "Chefs",
+      "postings": 6,
+      "genai_exposure_2025": 0.25,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -197,35 +211,25 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "2352",
-      "title": "Special Needs Teachers",
-      "postings": 6,
-      "genai_exposure_2025": 0.28,
-      "gradient_2025": "Not Exposed"
-    },
-    {
       "isco_code": "5321",
       "title": "Health Care Assistants",
       "postings": 6,
       "genai_exposure_2025": 0.14,
       "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "8322",
-      "title": "Car, Taxi and Van Drivers",
-      "postings": 5,
-      "genai_exposure_2025": 0.28,
-      "gradient_2025": "Exposed: Gradient 1"
     }
   ],
   "ai": {
-    "postings_mentioning_ai": 29,
-    "share_mentioning_ai": 0.053,
-    "ai_roles": 4,
+    "postings_mentioning_ai": 31,
+    "share_mentioning_ai": 0.057,
+    "ai_roles": 5,
     "top_ai_skills": [
       {
         "skill": "ai agents",
         "postings": 4
+      },
+      {
+        "skill": "experience with ai tools",
+        "postings": 2
       },
       {
         "skill": "ai coding and analysis tools",
@@ -257,10 +261,6 @@
       },
       {
         "skill": "validating ai-generated website updates",
-        "postings": 1
-      },
-      {
-        "skill": "ai apis and automation",
         "postings": 1
       }
     ],

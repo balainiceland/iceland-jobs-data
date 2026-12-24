@@ -1,10 +1,10 @@
 {
  "version": "2.0.0",
- "lastUpdated": "2026-12-23T05:25:26+00:00",
+ "lastUpdated": "2026-12-24T05:24:49+00:00",
  "metadata": {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "version": "2.0.0",
-  "totalJobs": 692,
+  "totalJobs": 693,
   "source": "Iceland jobs research database (github.com/balainiceland/iceland-jobs-data)"
  },
  "categories": {
@@ -45,42 +45,23 @@
  },
  "jobs": [
   {
-   "id": 5317,
-   "company": "Alvotech hf",
+   "id": 5346,
+   "company": "Kaptio",
    "companyLogo": null,
-   "title": "Customer Service Lead",
-   "description": "Alvotech is looking for a Customer Service Lead\nThe customer service lead is the single point of contact (sPoC) for internal and external customers / stakeholders and is responsible for order management and demand control as well as related KPIs and process improvements.\n\nMajor accountabilities\n\n• Operates as sPoC for internal and external customers / stakeholders regarding all demand and supply\n\nrelated aspects\n\n• Follows up on the commitments of deliveries complying with timelines and quantities agreed, such as\n\ntimely update of delivery dates in SAP, coordination and processing of order changes\n\n• Support monthly demand review by providing information regarding demand related changes, trends and\n\nlife cycle events on a 24 months horizon basis\n\n• Tracks backorders, including prioritization and bottleneck management\n\n• Monitors, analyzes and reports supply related KPIs, such as OTIF, backlog, backorder, lead time, MOQ\n\nadherence, ADS, etc., and triggers corrective and preventive actions, as necessary\n\n• Runs periodic alignment meetings with main customers to discuss current and future demand and supply\n\nrelated topics\n\n• Leads demand control activities, such as identification and correction / prevention of wrong demands in\n\nSAP like net requirements, lead time / MOQ violations, etc.\n\n• Leads the demand control meetings with tactical planners\n\n• Responsible for creating daily outbounds\n\n• Develops and drives development of process improvement activities\n\n• Escalates demand and supply related issues, as necessary\n\n• Monitors the delivery commitments in terms of quantities and timelines according to the Supply / Service\n\nLevel Agreements in place with customers\n\n• Creates and maintains track of customer relevant planning parameters versus actual performance (i.e.\n\nminimum order quantities MOQ, safety stock, lead times, remaining shelf life, maximum stock levels),\n\ncommunicates trending to customer and seeks alignment on required improvement steps / adaptions in\n\nagreements, as required\n\nCompetencies required to fulfill the employee responsibilities and work assignments:\n\n• An employee shall follow the job description that pertains to his/her position. In addition an employee\n\nshall follow the SOPs that pertains to his/her position.\n\n• An employee shall adhere to the company etiquette in all matters of behavior and manners. The employee\n\nshall take the initiative when solving a task assigned to him/her and do whatever is necessary to solve it.\n\n• It is important that an employee has the company values at heart in his/her work.\n\n• An employee shall be actively involved in tasks that involve other departments in the company, in addition\n\nto other tasks assigned to him/her.\n\n• Responsible for following the procedures that the company has established regarding environmental,\n\nhealth and safety issues.\n\nRole specific\n\n• Ability to lead in a complex matrix environment, dealing with continued change and conflicting priorities\n\n• Strong drive for results and strong team player\n\n• Effective communication incorporating soft skills\n\n• Stakeholder identification and management\n\nQualification and Experience\n\n• University degree in social sciences, technical or business discipline\n\n• Further training and experience in supply chain management (i.e. APICs), project management, operations\n\nmanagement, purchasing desirable\n\n• Languages: English, Icelandic a plus\n\n• Broad knowledge (minimum 5 years) in supply chain management\n\n• Experience in ERP and other software (SAP, MS Office etc.)\n\n• Strong customer and quality focus\n\n• Outstanding negotiation skills",
-   "category": "customer-service",
+   "title": "Solutions Consultant",
+   "description": "Love technology, working with people and finding practical solutions to complex problems?\n\nKaptio is looking for a Solutions Consultant to help travel companies around the world see how technology can support their business. If you enjoy understanding how customers work, connecting their needs to the right technology and bringing solutions to life through demos, we’d love to hear from you.\n\nYou’ll work alongside our sales team on new opportunities and with existing customers looking to grow. You’ll lead the technical and functional conversation, partnering with Product and Delivery to make sure what we propose is both valuable and achievable. You won’t be expected to close deals alone: this is a collaborative, customer-facing role at the intersection of technology and business.\n\nLocation: Kópavogur, Iceland, on site\nEmployment: Full-time\nReports to: Sales Director\nTravel: Up to 20%\n\nAbout Kaptio\n\nKaptio is an Iceland-founded travel technology company working with customers around the world. Our platform helps businesses that sell and operate multi-day trips connect their sales and operations, from the first quote to departure. We’re exploring new ways to make complex work simpler, including through AI.",
+   "category": "consulting",
    "type": "full-time",
    "experienceLevel": "mid",
-   "location": "Sæmundargata 15-19 15R, 102 Reykjavík",
+   "location": "Hlíðasmári 15, 201 Kópavogur",
    "remote": "onsite",
    "salary": null,
-   "postedDate": "2026-12-22",
-   "applicationUrl": "https://alfred.is/starf/customer-service-lead-2",
+   "postedDate": "2026-12-23",
+   "applicationUrl": "https://alfred.is/starf/solutions-consultant",
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
-  },
-  {
-   "id": 5319,
-   "company": "Optise",
-   "companyLogo": null,
-   "title": "Senior Fullstack Engineer (AI)",
-   "description": "Smíðaðu gervigreindina sem heldur áfram að bæta B2B vefi\n\nVið smíðum vefkerfi sem byggir á gervigreind og setur ekki bara upp vefsíður, heldur heldur áfram að bæta þær. Við sameinum gögn, okkar eigin rannsóknir og það sem við sjáum gerast á markaðnum. Við fylgjumst líka með því hvernig gervigreindar erindrekar (AI agents) eru að breyta því hvernig fólk finnur og velur fyrirtæki. Markmiðið er einfalt: vefurinn á að vera besti sölumaður fyrirtækisins og helsti drifkraftur vaxtar.\n\nYfir 40 fyrirtæki reka vefina sína á Optise í dag. Á bak við hvern þeirra eru erindrekar (AI agents) sem taka út vefinn, leggja til umbætur, skrifa síður og greinar og hjálpa viðskiptavininum að birtast í leitarvélum og í svörum gervigreindar.\n\nSem Senior Fullstack Engineer (AI) smíðar þú þessa erindreka (AI agents) og vöruna í kringum þá. Þetta er ekki rannsóknarstarf. Þú ert öflugur bakenda- eða full stack forritari sem smíðar með gervigreind á hverjum degi og skilar virkni frá upphafi til enda.",
-   "category": "engineering",
-   "type": "full-time",
-   "experienceLevel": "mid",
-   "location": "Borgartún 29, 105 Reykjavík",
-   "remote": "onsite",
-   "salary": null,
-   "postedDate": "2026-12-22",
-   "applicationUrl": "https://alfred.is/starf/senior-fullstack-engineer-ai",
-   "featured": false,
-   "startup": true,
-   "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5304,
@@ -99,7 +80,45 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
+  },
+  {
+   "id": 5317,
+   "company": "Alvotech hf",
+   "companyLogo": null,
+   "title": "Customer Service Lead",
+   "description": "Alvotech is looking for a Customer Service Lead\nThe customer service lead is the single point of contact (sPoC) for internal and external customers / stakeholders and is responsible for order management and demand control as well as related KPIs and process improvements.\n\nMajor accountabilities\n\n• Operates as sPoC for internal and external customers / stakeholders regarding all demand and supply\n\nrelated aspects\n\n• Follows up on the commitments of deliveries complying with timelines and quantities agreed, such as\n\ntimely update of delivery dates in SAP, coordination and processing of order changes\n\n• Support monthly demand review by providing information regarding demand related changes, trends and\n\nlife cycle events on a 24 months horizon basis\n\n• Tracks backorders, including prioritization and bottleneck management\n\n• Monitors, analyzes and reports supply related KPIs, such as OTIF, backlog, backorder, lead time, MOQ\n\nadherence, ADS, etc., and triggers corrective and preventive actions, as necessary\n\n• Runs periodic alignment meetings with main customers to discuss current and future demand and supply\n\nrelated topics\n\n• Leads demand control activities, such as identification and correction / prevention of wrong demands in\n\nSAP like net requirements, lead time / MOQ violations, etc.\n\n• Leads the demand control meetings with tactical planners\n\n• Responsible for creating daily outbounds\n\n• Develops and drives development of process improvement activities\n\n• Escalates demand and supply related issues, as necessary\n\n• Monitors the delivery commitments in terms of quantities and timelines according to the Supply / Service\n\nLevel Agreements in place with customers\n\n• Creates and maintains track of customer relevant planning parameters versus actual performance (i.e.\n\nminimum order quantities MOQ, safety stock, lead times, remaining shelf life, maximum stock levels),\n\ncommunicates trending to customer and seeks alignment on required improvement steps / adaptions in\n\nagreements, as required\n\nCompetencies required to fulfill the employee responsibilities and work assignments:\n\n• An employee shall follow the job description that pertains to his/her position. In addition an employee\n\nshall follow the SOPs that pertains to his/her position.\n\n• An employee shall adhere to the company etiquette in all matters of behavior and manners. The employee\n\nshall take the initiative when solving a task assigned to him/her and do whatever is necessary to solve it.\n\n• It is important that an employee has the company values at heart in his/her work.\n\n• An employee shall be actively involved in tasks that involve other departments in the company, in addition\n\nto other tasks assigned to him/her.\n\n• Responsible for following the procedures that the company has established regarding environmental,\n\nhealth and safety issues.\n\nRole specific\n\n• Ability to lead in a complex matrix environment, dealing with continued change and conflicting priorities\n\n• Strong drive for results and strong team player\n\n• Effective communication incorporating soft skills\n\n• Stakeholder identification and management\n\nQualification and Experience\n\n• University degree in social sciences, technical or business discipline\n\n• Further training and experience in supply chain management (i.e. APICs), project management, operations\n\nmanagement, purchasing desirable\n\n• Languages: English, Icelandic a plus\n\n• Broad knowledge (minimum 5 years) in supply chain management\n\n• Experience in ERP and other software (SAP, MS Office etc.)\n\n• Strong customer and quality focus\n\n• Outstanding negotiation skills",
+   "category": "customer-service",
+   "type": "full-time",
+   "experienceLevel": "lead",
+   "location": "Sæmundargata 15-19 15R, 102 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-22",
+   "applicationUrl": "https://alfred.is/starf/customer-service-lead-2",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-24"
+  },
+  {
+   "id": 5319,
+   "company": "Optise",
+   "companyLogo": null,
+   "title": "Senior Fullstack Engineer (AI)",
+   "description": "Smíðaðu gervigreindina sem heldur áfram að bæta B2B vefi\n\nVið smíðum vefkerfi sem byggir á gervigreind og setur ekki bara upp vefsíður, heldur heldur áfram að bæta þær. Við sameinum gögn, okkar eigin rannsóknir og það sem við sjáum gerast á markaðnum. Við fylgjumst líka með því hvernig gervigreindar erindrekar (AI agents) eru að breyta því hvernig fólk finnur og velur fyrirtæki. Markmiðið er einfalt: vefurinn á að vera besti sölumaður fyrirtækisins og helsti drifkraftur vaxtar.\n\nYfir 40 fyrirtæki reka vefina sína á Optise í dag. Á bak við hvern þeirra eru erindrekar (AI agents) sem taka út vefinn, leggja til umbætur, skrifa síður og greinar og hjálpa viðskiptavininum að birtast í leitarvélum og í svörum gervigreindar.\n\nSem Senior Fullstack Engineer (AI) smíðar þú þessa erindreka (AI agents) og vöruna í kringum þá. Þetta er ekki rannsóknarstarf. Þú ert öflugur bakenda- eða full stack forritari sem smíðar með gervigreind á hverjum degi og skilar virkni frá upphafi til enda.",
+   "category": "engineering",
+   "type": "full-time",
+   "experienceLevel": "senior",
+   "location": "Borgartún 29, 105 Reykjavík",
+   "remote": "onsite",
+   "salary": null,
+   "postedDate": "2026-12-22",
+   "applicationUrl": "https://alfred.is/starf/senior-fullstack-engineer-ai",
+   "featured": false,
+   "startup": true,
+   "status": "active",
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5279,
@@ -118,7 +137,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5264,
@@ -137,7 +156,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5253,
@@ -156,7 +175,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5283,
@@ -175,7 +194,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5282,
@@ -194,7 +213,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5244,
@@ -213,7 +232,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5246,
@@ -232,7 +251,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4940,
@@ -270,7 +289,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5100,
@@ -289,7 +308,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5106,
@@ -308,7 +327,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5094,
@@ -327,7 +346,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5026,
@@ -346,7 +365,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5055,
@@ -365,7 +384,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5067,
@@ -384,7 +403,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5072,
@@ -403,7 +422,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5071,
@@ -422,7 +441,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 5000,
@@ -441,7 +460,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4989,
@@ -460,7 +479,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4909,
@@ -498,7 +517,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4869,
@@ -517,7 +536,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4795,
@@ -536,7 +555,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4787,
@@ -688,7 +707,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4714,
@@ -726,7 +745,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4528,
@@ -897,7 +916,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4319,
@@ -916,7 +935,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4259,
@@ -10416,7 +10435,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 77,
@@ -10454,7 +10473,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 75,
@@ -10473,7 +10492,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 65,
@@ -10625,7 +10644,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 70,
@@ -10644,7 +10663,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 66,
@@ -10682,7 +10701,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 1361,
@@ -11005,7 +11024,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 55,
@@ -11100,7 +11119,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 38,
@@ -11195,7 +11214,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 2,
@@ -11214,7 +11233,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 14,
@@ -11252,7 +11271,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 4,
@@ -11271,7 +11290,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 9,
@@ -11290,7 +11309,7 @@
    "featured": false,
    "startup": false,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 12,
@@ -11309,7 +11328,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 13,
@@ -11366,7 +11385,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 8,
@@ -11385,7 +11404,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 6,
@@ -11404,7 +11423,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 1,
@@ -11423,7 +11442,7 @@
    "featured": false,
    "startup": true,
    "status": "active",
-   "lastVerified": "2026-12-23"
+   "lastVerified": "2026-12-24"
   },
   {
    "id": 10,
