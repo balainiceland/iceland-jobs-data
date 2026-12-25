@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T05:24:44+00:00",
+  "generated_at": "2026-12-25T05:24:02+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 548,
-  "coverage": 0.29,
-  "jobs_without_sector": 13,
+  "our_open_jobs": 541,
+  "coverage": 0.286,
+  "jobs_without_sector": 12,
   "sectors": [
     {
       "code": "1",
@@ -25,22 +25,22 @@
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 400,
-      "our_open_jobs": 24,
-      "coverage": 0.06
+      "our_open_jobs": 23,
+      "coverage": 0.058
     },
     {
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 600,
-      "our_open_jobs": 94,
-      "coverage": 0.157
+      "our_open_jobs": 91,
+      "coverage": 0.152
     },
     {
       "code": "6",
       "sector": "Information and communication",
       "official_vacancies": 30,
-      "our_open_jobs": 36,
-      "coverage": 1.2
+      "our_open_jobs": 35,
+      "coverage": 1.167
     },
     {
       "code": "7",
@@ -60,8 +60,8 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 190,
-      "our_open_jobs": 33,
-      "coverage": 0.174
+      "our_open_jobs": 32,
+      "coverage": 0.168
     },
     {
       "code": "10",
@@ -81,9 +81,9 @@
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 69,
+      "days_observed": 70,
       "complete": false,
-      "avg_open_jobs": 550.2,
+      "avg_open_jobs": 550.0,
       "official_vacancies": null,
       "coverage": null
     }

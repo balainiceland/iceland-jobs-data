@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T05:24:44+00:00",
-  "open_postings": 548,
-  "open_postings_before_merging": 597,
-  "classified_open_postings": 531,
+  "generated_at": "2026-12-25T05:24:02+00:00",
+  "open_postings": 541,
+  "open_postings_before_merging": 592,
+  "classified_open_postings": 522,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 192
+      "postings": 188
     },
     {
       "code": "5",
@@ -17,7 +17,7 @@
     {
       "code": "3",
       "title": "Technicians and Associate Professionals",
-      "postings": 83
+      "postings": 82
     },
     {
       "code": "1",
@@ -27,7 +27,7 @@
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 47
+      "postings": 46
     },
     {
       "code": "9",
@@ -37,12 +37,12 @@
     {
       "code": "4",
       "title": "Clerical Support Workers",
-      "postings": 15
+      "postings": 14
     },
     {
       "code": "8",
       "title": "Plant and Machine Operators, and Assemblers",
-      "postings": 14
+      "postings": 12
     },
     {
       "code": "6",
@@ -53,7 +53,7 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 256
+      "postings": 251
     },
     {
       "gradient": "Minimal Exposure",
@@ -61,19 +61,19 @@
     },
     {
       "gradient": "Exposed: Gradient 3",
-      "postings": 53
+      "postings": 52
     },
     {
       "gradient": "Exposed: Gradient 2",
-      "postings": 50
+      "postings": 49
     },
     {
       "gradient": "Exposed: Gradient 1",
-      "postings": 36
+      "postings": 35
     },
     {
       "gradient": "Exposed: Gradient 4",
-      "postings": 11
+      "postings": 10
     }
   ],
   "top_occupations": [
@@ -101,7 +101,7 @@
     {
       "isco_code": "2342",
       "title": "Early Childhood Educators",
-      "postings": 17,
+      "postings": 16,
       "genai_exposure_2025": 0.21,
       "gradient_2025": "Not Exposed"
     },
@@ -169,13 +169,6 @@
       "gradient_2025": "Exposed: Gradient 1"
     },
     {
-      "isco_code": "2341",
-      "title": "Primary School Teachers",
-      "postings": 7,
-      "genai_exposure_2025": 0.26,
-      "gradient_2025": "Not Exposed"
-    },
-    {
       "isco_code": "2635",
       "title": "Social Work and Counselling Professionals",
       "postings": 7,
@@ -197,10 +190,10 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "3434",
-      "title": "Chefs",
+      "isco_code": "2341",
+      "title": "Primary School Teachers",
       "postings": 6,
-      "genai_exposure_2025": 0.25,
+      "genai_exposure_2025": 0.26,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -216,12 +209,19 @@
       "postings": 6,
       "genai_exposure_2025": 0.14,
       "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "1223",
+      "title": "Research and Development Managers",
+      "postings": 5,
+      "genai_exposure_2025": 0.4,
+      "gradient_2025": "Minimal Exposure"
     }
   ],
   "ai": {
-    "postings_mentioning_ai": 31,
-    "share_mentioning_ai": 0.057,
-    "ai_roles": 5,
+    "postings_mentioning_ai": 30,
+    "share_mentioning_ai": 0.055,
+    "ai_roles": 4,
     "top_ai_skills": [
       {
         "skill": "ai agents",
