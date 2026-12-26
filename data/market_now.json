@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T05:24:02+00:00",
-  "open_postings": 541,
-  "open_postings_before_merging": 592,
-  "classified_open_postings": 522,
+  "generated_at": "2026-12-26T05:24:06+00:00",
+  "open_postings": 539,
+  "open_postings_before_merging": 590,
+  "classified_open_postings": 519,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 188
+      "postings": 187
     },
     {
       "code": "5",
@@ -22,12 +22,12 @@
     {
       "code": "1",
       "title": "Managers",
-      "postings": 67
+      "postings": 66
     },
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 46
+      "postings": 45
     },
     {
       "code": "9",
@@ -53,11 +53,11 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 251
+      "postings": 249
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 125
+      "postings": 124
     },
     {
       "gradient": "Exposed: Gradient 3",
@@ -148,17 +148,17 @@
       "gradient_2025": "Exposed: Gradient 3"
     },
     {
-      "isco_code": "7233",
-      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
-      "postings": 9,
-      "genai_exposure_2025": 0.17,
-      "gradient_2025": "Not Exposed"
-    },
-    {
       "isco_code": "9112",
       "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
       "postings": 8,
       "genai_exposure_2025": 0.12,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "7233",
+      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
+      "postings": 8,
+      "genai_exposure_2025": 0.17,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -171,13 +171,6 @@
     {
       "isco_code": "2635",
       "title": "Social Work and Counselling Professionals",
-      "postings": 7,
-      "genai_exposure_2025": 0.28,
-      "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "2352",
-      "title": "Special Needs Teachers",
       "postings": 7,
       "genai_exposure_2025": 0.28,
       "gradient_2025": "Not Exposed"
@@ -211,6 +204,13 @@
       "gradient_2025": "Not Exposed"
     },
     {
+      "isco_code": "2352",
+      "title": "Special Needs Teachers",
+      "postings": 6,
+      "genai_exposure_2025": 0.28,
+      "gradient_2025": "Not Exposed"
+    },
+    {
       "isco_code": "1223",
       "title": "Research and Development Managers",
       "postings": 5,
@@ -220,7 +220,7 @@
   ],
   "ai": {
     "postings_mentioning_ai": 30,
-    "share_mentioning_ai": 0.055,
+    "share_mentioning_ai": 0.056,
     "ai_roles": 4,
     "top_ai_skills": [
       {

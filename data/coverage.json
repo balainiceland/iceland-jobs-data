@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T05:24:02+00:00",
+  "generated_at": "2026-12-26T05:24:06+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 541,
-  "coverage": 0.286,
-  "jobs_without_sector": 12,
+  "our_open_jobs": 539,
+  "coverage": 0.285,
+  "jobs_without_sector": 13,
   "sectors": [
     {
       "code": "1",
@@ -18,8 +18,8 @@
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 170,
-      "our_open_jobs": 61,
-      "coverage": 0.359
+      "our_open_jobs": 60,
+      "coverage": 0.353
     },
     {
       "code": "4",
@@ -32,8 +32,8 @@
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 600,
-      "our_open_jobs": 91,
-      "coverage": 0.152
+      "our_open_jobs": 90,
+      "coverage": 0.15
     },
     {
       "code": "6",
@@ -67,8 +67,8 @@
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 260,
-      "our_open_jobs": 251,
-      "coverage": 0.965
+      "our_open_jobs": 250,
+      "coverage": 0.962
     },
     {
       "code": "11",
@@ -81,9 +81,9 @@
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 70,
+      "days_observed": 71,
       "complete": false,
-      "avg_open_jobs": 550.0,
+      "avg_open_jobs": 549.7,
       "official_vacancies": null,
       "coverage": null
     }
