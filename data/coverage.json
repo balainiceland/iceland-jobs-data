@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T05:24:06+00:00",
+  "generated_at": "2026-12-27T05:23:58+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 539,
-  "coverage": 0.285,
-  "jobs_without_sector": 13,
+  "our_open_jobs": 534,
+  "coverage": 0.283,
+  "jobs_without_sector": 14,
   "sectors": [
     {
       "code": "1",
@@ -18,8 +18,8 @@
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 170,
-      "our_open_jobs": 60,
-      "coverage": 0.353
+      "our_open_jobs": 59,
+      "coverage": 0.347
     },
     {
       "code": "4",
@@ -32,15 +32,15 @@
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 600,
-      "our_open_jobs": 90,
-      "coverage": 0.15
+      "our_open_jobs": 87,
+      "coverage": 0.145
     },
     {
       "code": "6",
       "sector": "Information and communication",
       "official_vacancies": 30,
-      "our_open_jobs": 35,
-      "coverage": 1.167
+      "our_open_jobs": 33,
+      "coverage": 1.1
     },
     {
       "code": "7",
@@ -81,9 +81,9 @@
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 71,
+      "days_observed": 72,
       "complete": false,
-      "avg_open_jobs": 549.7,
+      "avg_open_jobs": 549.4,
       "official_vacancies": null,
       "coverage": null
     }

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26T05:24:06+00:00",
-  "open_postings": 539,
-  "open_postings_before_merging": 590,
-  "classified_open_postings": 519,
+  "generated_at": "2026-12-27T05:23:58+00:00",
+  "open_postings": 534,
+  "open_postings_before_merging": 585,
+  "classified_open_postings": 513,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 187
+      "postings": 185
     },
     {
       "code": "5",
       "title": "Service and Sales Workers",
-      "postings": 86
+      "postings": 83
     },
     {
       "code": "3",
       "title": "Technicians and Associate Professionals",
-      "postings": 82
+      "postings": 81
     },
     {
       "code": "1",
@@ -61,7 +61,7 @@
     },
     {
       "gradient": "Exposed: Gradient 3",
-      "postings": 52
+      "postings": 50
     },
     {
       "gradient": "Exposed: Gradient 2",
@@ -69,7 +69,7 @@
     },
     {
       "gradient": "Exposed: Gradient 1",
-      "postings": 35
+      "postings": 31
     },
     {
       "gradient": "Exposed: Gradient 4",
@@ -85,18 +85,18 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "5223",
-      "title": "Shop Sales Assistants",
-      "postings": 19,
-      "genai_exposure_2025": 0.38,
-      "gradient_2025": "Exposed: Gradient 1"
-    },
-    {
       "isco_code": "5322",
       "title": "Home-based Personal Care Workers",
       "postings": 18,
       "genai_exposure_2025": 0.25,
       "gradient_2025": "Minimal Exposure"
+    },
+    {
+      "isco_code": "5223",
+      "title": "Shop Sales Assistants",
+      "postings": 16,
+      "genai_exposure_2025": 0.38,
+      "gradient_2025": "Exposed: Gradient 1"
     },
     {
       "isco_code": "2342",
@@ -127,13 +127,6 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "2512",
-      "title": "Software Developers",
-      "postings": 11,
-      "genai_exposure_2025": 0.53,
-      "gradient_2025": "Exposed: Gradient 3"
-    },
-    {
       "isco_code": "5312",
       "title": "Teachers' Aides",
       "postings": 10,
@@ -145,6 +138,13 @@
       "title": "Advertising and Marketing Professionals",
       "postings": 10,
       "genai_exposure_2025": 0.55,
+      "gradient_2025": "Exposed: Gradient 3"
+    },
+    {
+      "isco_code": "2512",
+      "title": "Software Developers",
+      "postings": 9,
+      "genai_exposure_2025": 0.53,
       "gradient_2025": "Exposed: Gradient 3"
     },
     {
@@ -219,8 +219,8 @@
     }
   ],
   "ai": {
-    "postings_mentioning_ai": 30,
-    "share_mentioning_ai": 0.056,
+    "postings_mentioning_ai": 29,
+    "share_mentioning_ai": 0.054,
     "ai_roles": 4,
     "top_ai_skills": [
       {
