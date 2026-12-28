@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T05:23:58+00:00",
+  "generated_at": "2026-12-28T05:23:55+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 534,
-  "coverage": 0.283,
-  "jobs_without_sector": 14,
+  "our_open_jobs": 532,
+  "coverage": 0.281,
+  "jobs_without_sector": 15,
   "sectors": [
     {
       "code": "1",
@@ -18,8 +18,8 @@
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 170,
-      "our_open_jobs": 59,
-      "coverage": 0.347
+      "our_open_jobs": 58,
+      "coverage": 0.341
     },
     {
       "code": "4",
@@ -67,8 +67,8 @@
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 260,
-      "our_open_jobs": 250,
-      "coverage": 0.962
+      "our_open_jobs": 248,
+      "coverage": 0.954
     },
     {
       "code": "11",
@@ -81,9 +81,9 @@
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 72,
+      "days_observed": 73,
       "complete": false,
-      "avg_open_jobs": 549.4,
+      "avg_open_jobs": 549.1,
       "official_vacancies": null,
       "coverage": null
     }

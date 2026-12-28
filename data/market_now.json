@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T05:23:58+00:00",
-  "open_postings": 534,
-  "open_postings_before_merging": 585,
-  "classified_open_postings": 513,
+  "generated_at": "2026-12-28T05:23:55+00:00",
+  "open_postings": 532,
+  "open_postings_before_merging": 583,
+  "classified_open_postings": 510,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 185
+      "postings": 184
     },
     {
       "code": "5",
@@ -22,7 +22,7 @@
     {
       "code": "1",
       "title": "Managers",
-      "postings": 66
+      "postings": 65
     },
     {
       "code": "7",
@@ -32,7 +32,7 @@
     {
       "code": "9",
       "title": "Elementary Occupations",
-      "postings": 21
+      "postings": 20
     },
     {
       "code": "4",
@@ -53,11 +53,11 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 249
+      "postings": 248
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 124
+      "postings": 122
     },
     {
       "gradient": "Exposed: Gradient 3",
@@ -219,8 +219,8 @@
     }
   ],
   "ai": {
-    "postings_mentioning_ai": 29,
-    "share_mentioning_ai": 0.054,
+    "postings_mentioning_ai": 28,
+    "share_mentioning_ai": 0.053,
     "ai_roles": 4,
     "top_ai_skills": [
       {

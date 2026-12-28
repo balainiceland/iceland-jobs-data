@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T05:23:58+00:00",
+  "generated_at": "2026-12-28T05:23:55+00:00",
   "sources": [
     {
       "id": "alfred",
       "name": "Alfreð",
       "url": "https://alfred.is",
-      "postings": 2364,
+      "postings": 2365,
       "open": 460
     },
     {
@@ -41,7 +41,7 @@
       "name": "Reykjavíkurborg",
       "url": "https://reykjavik.is/storf",
       "postings": 32,
-      "open": 23
+      "open": 21
     },
     {
       "id": "intellecta",
