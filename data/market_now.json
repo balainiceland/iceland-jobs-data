@@ -1,13 +1,18 @@
 {
-  "generated_at": "2026-12-28T17:19:27+00:00",
-  "open_postings": 540,
-  "open_postings_before_merging": 593,
-  "classified_open_postings": 511,
+  "generated_at": "2026-12-29T05:24:13+00:00",
+  "open_postings": 533,
+  "open_postings_before_merging": 580,
+  "classified_open_postings": 528,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 187
+      "postings": 191
+    },
+    {
+      "code": "5",
+      "title": "Service and Sales Workers",
+      "postings": 87
     },
     {
       "code": "3",
@@ -15,34 +20,29 @@
       "postings": 82
     },
     {
-      "code": "5",
-      "title": "Service and Sales Workers",
-      "postings": 81
-    },
-    {
       "code": "1",
       "title": "Managers",
-      "postings": 63
+      "postings": 64
     },
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 46
+      "postings": 48
     },
     {
       "code": "9",
       "title": "Elementary Occupations",
-      "postings": 18
+      "postings": 19
     },
     {
       "code": "4",
       "title": "Clerical Support Workers",
-      "postings": 15
+      "postings": 17
     },
     {
       "code": "8",
       "title": "Plant and Machine Operators, and Assemblers",
-      "postings": 13
+      "postings": 14
     },
     {
       "code": "6",
@@ -53,23 +53,23 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 245
+      "postings": 250
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 122
+      "postings": 125
     },
     {
       "gradient": "Exposed: Gradient 3",
-      "postings": 54
+      "postings": 57
     },
     {
       "gradient": "Exposed: Gradient 2",
-      "postings": 50
+      "postings": 55
     },
     {
       "gradient": "Exposed: Gradient 1",
-      "postings": 30
+      "postings": 31
     },
     {
       "gradient": "Exposed: Gradient 4",
@@ -80,7 +80,7 @@
     {
       "isco_code": "2221",
       "title": "Nursing Professionals",
-      "postings": 29,
+      "postings": 25,
       "genai_exposure_2025": 0.25,
       "gradient_2025": "Not Exposed"
     },
@@ -92,6 +92,13 @@
       "gradient_2025": "Minimal Exposure"
     },
     {
+      "isco_code": "5223",
+      "title": "Shop Sales Assistants",
+      "postings": 16,
+      "genai_exposure_2025": 0.38,
+      "gradient_2025": "Exposed: Gradient 1"
+    },
+    {
       "isco_code": "2342",
       "title": "Early Childhood Educators",
       "postings": 16,
@@ -101,16 +108,9 @@
     {
       "isco_code": "3221",
       "title": "Nursing Associate Professionals",
-      "postings": 15,
+      "postings": 14,
       "genai_exposure_2025": 0.22,
       "gradient_2025": "Minimal Exposure"
-    },
-    {
-      "isco_code": "5223",
-      "title": "Shop Sales Assistants",
-      "postings": 15,
-      "genai_exposure_2025": 0.38,
-      "gradient_2025": "Exposed: Gradient 1"
     },
     {
       "isco_code": "2211",
@@ -127,6 +127,20 @@
       "gradient_2025": "Not Exposed"
     },
     {
+      "isco_code": "5312",
+      "title": "Teachers' Aides",
+      "postings": 12,
+      "genai_exposure_2025": 0.24,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2512",
+      "title": "Software Developers",
+      "postings": 10,
+      "genai_exposure_2025": 0.53,
+      "gradient_2025": "Exposed: Gradient 3"
+    },
+    {
       "isco_code": "2431",
       "title": "Advertising and Marketing Professionals",
       "postings": 10,
@@ -134,17 +148,10 @@
       "gradient_2025": "Exposed: Gradient 3"
     },
     {
-      "isco_code": "2512",
-      "title": "Software Developers",
-      "postings": 9,
-      "genai_exposure_2025": 0.53,
-      "gradient_2025": "Exposed: Gradient 3"
-    },
-    {
-      "isco_code": "5312",
-      "title": "Teachers' Aides",
-      "postings": 9,
-      "genai_exposure_2025": 0.24,
+      "isco_code": "9112",
+      "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
+      "postings": 8,
+      "genai_exposure_2025": 0.12,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -155,25 +162,25 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "2634",
-      "title": "Psychologists",
-      "postings": 7,
-      "genai_exposure_2025": 0.39,
-      "gradient_2025": "Exposed: Gradient 1"
-    },
-    {
-      "isco_code": "9112",
-      "title": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
-      "postings": 7,
-      "genai_exposure_2025": 0.12,
-      "gradient_2025": "Not Exposed"
-    },
-    {
       "isco_code": "2635",
       "title": "Social Work and Counselling Professionals",
-      "postings": 7,
+      "postings": 8,
       "genai_exposure_2025": 0.28,
       "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "5321",
+      "title": "Health Care Assistants",
+      "postings": 8,
+      "genai_exposure_2025": 0.14,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2634",
+      "title": "Psychologists",
+      "postings": 6,
+      "genai_exposure_2025": 0.39,
+      "gradient_2025": "Exposed: Gradient 1"
     },
     {
       "isco_code": "2212",
@@ -190,17 +197,17 @@
       "gradient_2025": "Not Exposed"
     },
     {
+      "isco_code": "2423",
+      "title": "Personnel and Careers Professionals",
+      "postings": 6,
+      "genai_exposure_2025": 0.45,
+      "gradient_2025": "Exposed: Gradient 2"
+    },
+    {
       "isco_code": "5120",
       "title": "Cooks",
       "postings": 6,
       "genai_exposure_2025": 0.18,
-      "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "5321",
-      "title": "Health Care Assistants",
-      "postings": 6,
-      "genai_exposure_2025": 0.14,
       "gradient_2025": "Not Exposed"
     },
     {
@@ -209,13 +216,6 @@
       "postings": 6,
       "genai_exposure_2025": 0.28,
       "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "1324",
-      "title": "Supply, Distribution and Related Managers",
-      "postings": 5,
-      "genai_exposure_2025": 0.38,
-      "gradient_2025": "Minimal Exposure"
     }
   ],
   "ai": {
@@ -229,7 +229,7 @@
       },
       {
         "skill": "experience with ai tools",
-        "postings": 2
+        "postings": 3
       },
       {
         "skill": "ai coding and analysis tools",
