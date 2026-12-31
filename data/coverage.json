@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-30T05:25:13+00:00",
+  "generated_at": "2026-12-31T05:24:34+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 532,
-  "coverage": 0.281,
-  "jobs_without_sector": 10,
+  "our_open_jobs": 542,
+  "coverage": 0.287,
+  "jobs_without_sector": 11,
   "sectors": [
     {
       "code": "1",
       "sector": "Agriculture, forestry and fishing",
       "official_vacancies": 70,
-      "our_open_jobs": 9,
-      "coverage": 0.129
+      "our_open_jobs": 10,
+      "coverage": 0.143
     },
     {
       "code": "2",
@@ -25,15 +25,15 @@
       "code": "4",
       "sector": "Construction",
       "official_vacancies": 400,
-      "our_open_jobs": 25,
-      "coverage": 0.062
+      "our_open_jobs": 26,
+      "coverage": 0.065
     },
     {
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 600,
-      "our_open_jobs": 89,
-      "coverage": 0.148
+      "our_open_jobs": 92,
+      "coverage": 0.153
     },
     {
       "code": "6",
@@ -60,30 +60,30 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 190,
-      "our_open_jobs": 31,
-      "coverage": 0.163
+      "our_open_jobs": 33,
+      "coverage": 0.174
     },
     {
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 260,
-      "our_open_jobs": 246,
-      "coverage": 0.946
+      "our_open_jobs": 249,
+      "coverage": 0.958
     },
     {
       "code": "11",
       "sector": "Arts, recreation and other services",
       "official_vacancies": 140,
-      "our_open_jobs": 21,
-      "coverage": 0.15
+      "our_open_jobs": 20,
+      "coverage": 0.143
     }
   ],
   "same_period": [
     {
       "quarter": "2026Q4",
-      "days_observed": 75,
+      "days_observed": 76,
       "complete": false,
-      "avg_open_jobs": 547.3,
+      "avg_open_jobs": 547.1,
       "official_vacancies": null,
       "coverage": null
     }
