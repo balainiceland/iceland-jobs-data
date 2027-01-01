@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-31T05:24:34+00:00",
+  "generated_at": "2027-01-01T05:23:57+00:00",
   "available": true,
   "official_quarter": "2026Q3",
   "official_total_vacancies": 1890,
-  "our_open_jobs": 542,
-  "coverage": 0.287,
+  "our_open_jobs": 514,
+  "coverage": 0.272,
   "jobs_without_sector": 11,
   "sectors": [
     {
       "code": "1",
       "sector": "Agriculture, forestry and fishing",
       "official_vacancies": 70,
-      "our_open_jobs": 10,
-      "coverage": 0.143
+      "our_open_jobs": 9,
+      "coverage": 0.129
     },
     {
       "code": "2",
       "sector": "Industry, energy and utilities",
       "official_vacancies": 170,
-      "our_open_jobs": 58,
-      "coverage": 0.341
+      "our_open_jobs": 53,
+      "coverage": 0.312
     },
     {
       "code": "4",
@@ -32,15 +32,15 @@
       "code": "5",
       "sector": "Trade, transport, hotels and restaurants",
       "official_vacancies": 600,
-      "our_open_jobs": 92,
-      "coverage": 0.153
+      "our_open_jobs": 86,
+      "coverage": 0.143
     },
     {
       "code": "6",
       "sector": "Information and communication",
       "official_vacancies": 30,
-      "our_open_jobs": 34,
-      "coverage": 1.133
+      "our_open_jobs": 30,
+      "coverage": 1.0
     },
     {
       "code": "7",
@@ -60,15 +60,15 @@
       "code": "9",
       "sector": "Professional and administrative services",
       "official_vacancies": 190,
-      "our_open_jobs": 33,
-      "coverage": 0.174
+      "our_open_jobs": 32,
+      "coverage": 0.168
     },
     {
       "code": "10",
       "sector": "Public administration, education and health",
       "official_vacancies": 260,
-      "our_open_jobs": 249,
-      "coverage": 0.958
+      "our_open_jobs": 238,
+      "coverage": 0.915
     },
     {
       "code": "11",
@@ -84,6 +84,14 @@
       "days_observed": 76,
       "complete": false,
       "avg_open_jobs": 547.1,
+      "official_vacancies": null,
+      "coverage": null
+    },
+    {
+      "quarter": "2027Q1",
+      "days_observed": 1,
+      "complete": false,
+      "avg_open_jobs": 505.0,
       "official_vacancies": null,
       "coverage": null
     }

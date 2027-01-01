@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T05:24:34+00:00",
+  "generated_at": "2027-01-01T05:23:57+00:00",
   "sources": [
     {
       "id": "alfred",
       "name": "Alfreð",
       "url": "https://alfred.is",
-      "postings": 2437,
-      "open": 482
+      "postings": 2441,
+      "open": 465
     },
     {
       "id": "tvinna",
@@ -20,7 +20,7 @@
       "name": "Starfatorg",
       "url": "https://island.is/starfatorg",
       "postings": 593,
-      "open": 155
+      "open": 154
     },
     {
       "id": "startupiceland_board",
@@ -34,14 +34,14 @@
       "name": "Hagvangur",
       "url": "https://www.hagvangur.is/jobs/",
       "postings": 52,
-      "open": 12
+      "open": 11
     },
     {
       "id": "reykjavik",
       "name": "Reykjavíkurborg",
       "url": "https://reykjavik.is/storf",
       "postings": 38,
-      "open": 21
+      "open": 20
     },
     {
       "id": "intellecta",
@@ -55,10 +55,10 @@
       "name": "Vinnumálastofnun",
       "url": "https://island.is/s/vinnumalastofnun/laus-storf",
       "postings": 26,
-      "open": 22
+      "open": 13
     }
   ],
-  "classified_share": 0.994,
+  "classified_share": 0.999,
   "duplicates_merged": 462,
   "methods": {
     "collected_by": "Startup Iceland jobs research database",
