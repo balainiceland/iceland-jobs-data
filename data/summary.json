@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T05:23:57+00:00",
+  "generated_at": "2027-01-02T05:23:55+00:00",
   "sources": [
     {
       "id": "alfred",
       "name": "Alfreð",
       "url": "https://alfred.is",
       "postings": 2441,
-      "open": 465
+      "open": 435
     },
     {
       "id": "tvinna",
@@ -41,7 +41,7 @@
       "name": "Reykjavíkurborg",
       "url": "https://reykjavik.is/storf",
       "postings": 38,
-      "open": 20
+      "open": 19
     },
     {
       "id": "intellecta",
@@ -58,7 +58,7 @@
       "open": 13
     }
   ],
-  "classified_share": 0.999,
+  "classified_share": 1.0,
   "duplicates_merged": 462,
   "methods": {
     "collected_by": "Startup Iceland jobs research database",

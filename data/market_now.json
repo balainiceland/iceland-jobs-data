@@ -1,43 +1,43 @@
 {
-  "generated_at": "2027-01-01T05:23:57+00:00",
-  "open_postings": 514,
-  "open_postings_before_merging": 566,
-  "classified_open_postings": 510,
+  "generated_at": "2027-01-02T05:23:55+00:00",
+  "open_postings": 483,
+  "open_postings_before_merging": 535,
+  "classified_open_postings": 483,
   "by_major_group": [
     {
       "code": "2",
       "title": "Professionals",
-      "postings": 181
+      "postings": 175
     },
     {
       "code": "3",
       "title": "Technicians and Associate Professionals",
-      "postings": 85
+      "postings": 82
     },
     {
       "code": "5",
       "title": "Service and Sales Workers",
-      "postings": 81
+      "postings": 75
     },
     {
       "code": "1",
       "title": "Managers",
-      "postings": 63
+      "postings": 62
     },
     {
       "code": "7",
       "title": "Craft and Related Trades Workers",
-      "postings": 47
+      "postings": 40
     },
     {
       "code": "9",
       "title": "Elementary Occupations",
-      "postings": 18
+      "postings": 16
     },
     {
       "code": "4",
       "title": "Clerical Support Workers",
-      "postings": 16
+      "postings": 14
     },
     {
       "code": "8",
@@ -53,27 +53,27 @@
   "by_exposure_gradient": [
     {
       "gradient": "Not Exposed",
-      "postings": 246
+      "postings": 232
     },
     {
       "gradient": "Minimal Exposure",
-      "postings": 118
-    },
-    {
-      "gradient": "Exposed: Gradient 2",
-      "postings": 52
+      "postings": 114
     },
     {
       "gradient": "Exposed: Gradient 3",
-      "postings": 51
+      "postings": 50
+    },
+    {
+      "gradient": "Exposed: Gradient 2",
+      "postings": 48
     },
     {
       "gradient": "Exposed: Gradient 1",
-      "postings": 34
+      "postings": 31
     },
     {
       "gradient": "Exposed: Gradient 4",
-      "postings": 9
+      "postings": 8
     }
   ],
   "top_occupations": [
@@ -87,23 +87,16 @@
     {
       "isco_code": "5322",
       "title": "Home-based Personal Care Workers",
-      "postings": 18,
+      "postings": 16,
       "genai_exposure_2025": 0.25,
       "gradient_2025": "Minimal Exposure"
     },
     {
       "isco_code": "5223",
       "title": "Shop Sales Assistants",
-      "postings": 17,
+      "postings": 15,
       "genai_exposure_2025": 0.38,
       "gradient_2025": "Exposed: Gradient 1"
-    },
-    {
-      "isco_code": "2342",
-      "title": "Early Childhood Educators",
-      "postings": 16,
-      "genai_exposure_2025": 0.21,
-      "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "3221",
@@ -111,6 +104,13 @@
       "postings": 14,
       "genai_exposure_2025": 0.22,
       "gradient_2025": "Minimal Exposure"
+    },
+    {
+      "isco_code": "2342",
+      "title": "Early Childhood Educators",
+      "postings": 13,
+      "genai_exposure_2025": 0.21,
+      "gradient_2025": "Not Exposed"
     },
     {
       "isco_code": "2211",
@@ -122,7 +122,7 @@
     {
       "isco_code": "7231",
       "title": "Motor Vehicle Mechanics and Repairers",
-      "postings": 11,
+      "postings": 10,
       "genai_exposure_2025": 0.18,
       "gradient_2025": "Not Exposed"
     },
@@ -141,11 +141,11 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "5312",
-      "title": "Teachers' Aides",
-      "postings": 9,
-      "genai_exposure_2025": 0.24,
-      "gradient_2025": "Not Exposed"
+      "isco_code": "1221",
+      "title": "Sales and Marketing Managers",
+      "postings": 8,
+      "genai_exposure_2025": 0.41,
+      "gradient_2025": "Exposed: Gradient 2"
     },
     {
       "isco_code": "2512",
@@ -162,25 +162,11 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "1221",
-      "title": "Sales and Marketing Managers",
+      "isco_code": "5312",
+      "title": "Teachers' Aides",
       "postings": 7,
-      "genai_exposure_2025": 0.41,
-      "gradient_2025": "Exposed: Gradient 2"
-    },
-    {
-      "isco_code": "7233",
-      "title": "Agricultural and Industrial Machinery Mechanics and Repairers",
-      "postings": 7,
-      "genai_exposure_2025": 0.17,
+      "genai_exposure_2025": 0.24,
       "gradient_2025": "Not Exposed"
-    },
-    {
-      "isco_code": "2431",
-      "title": "Advertising and Marketing Professionals",
-      "postings": 7,
-      "genai_exposure_2025": 0.55,
-      "gradient_2025": "Exposed: Gradient 3"
     },
     {
       "isco_code": "2634",
@@ -197,13 +183,6 @@
       "gradient_2025": "Not Exposed"
     },
     {
-      "isco_code": "2423",
-      "title": "Personnel and Careers Professionals",
-      "postings": 6,
-      "genai_exposure_2025": 0.45,
-      "gradient_2025": "Exposed: Gradient 2"
-    },
-    {
       "isco_code": "1324",
       "title": "Supply, Distribution and Related Managers",
       "postings": 6,
@@ -211,16 +190,37 @@
       "gradient_2025": "Minimal Exposure"
     },
     {
-      "isco_code": "7115",
-      "title": "Carpenters and Joiners",
+      "isco_code": "3434",
+      "title": "Chefs",
       "postings": 6,
-      "genai_exposure_2025": 0.13,
+      "genai_exposure_2025": 0.25,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "5120",
+      "title": "Cooks",
+      "postings": 6,
+      "genai_exposure_2025": 0.18,
+      "gradient_2025": "Not Exposed"
+    },
+    {
+      "isco_code": "2431",
+      "title": "Advertising and Marketing Professionals",
+      "postings": 6,
+      "genai_exposure_2025": 0.55,
+      "gradient_2025": "Exposed: Gradient 3"
+    },
+    {
+      "isco_code": "5321",
+      "title": "Health Care Assistants",
+      "postings": 6,
+      "genai_exposure_2025": 0.14,
       "gradient_2025": "Not Exposed"
     }
   ],
   "ai": {
-    "postings_mentioning_ai": 29,
-    "share_mentioning_ai": 0.056,
+    "postings_mentioning_ai": 26,
+    "share_mentioning_ai": 0.054,
     "ai_roles": 4,
     "top_ai_skills": [
       {
@@ -279,10 +279,6 @@
       },
       {
         "tool": "Copilot",
-        "postings": 1
-      },
-      {
-        "tool": "AI Defender",
         "postings": 1
       },
       {
